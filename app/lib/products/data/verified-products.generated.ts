@@ -8,15 +8,15 @@ export const verifiedProductFeedSync = {
   "sourceCount": 1,
   "parsedSourceCount": 1,
   "importedCount": 500,
-  "skippedCount": 702,
+  "skippedCount": 692,
   "feedLimit": 500,
   "minimumImport": 100,
-  "generatedAt": "2026-12-10T18:00:22.073Z",
+  "generatedAt": "2026-12-11T19:22:33.398Z",
   "skippedSampleRows": [],
   "sourceSummaries": [
     {
       "sourceType": "url",
-      "rawRowCount": 1202
+      "rawRowCount": 1192
     }
   ]
 } as const;
@@ -66,8 +66,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984563&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -124,8 +124,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984564&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -183,8 +183,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984566&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -242,8 +242,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984571&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -301,8 +301,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984573&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -360,8 +360,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984574&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -419,8 +419,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984575&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -477,8 +477,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984576&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -535,8 +535,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984577&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -593,8 +593,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984588&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -651,8 +651,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984589&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -710,8 +710,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984593&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -769,8 +769,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45294984594&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -827,8 +827,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45287729211&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -885,8 +885,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45287729213&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -943,8 +943,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45287729214&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1001,8 +1001,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45287729227&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1059,8 +1059,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45287729229&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1117,8 +1117,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45351775537&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1176,8 +1176,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45363909985&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1235,8 +1235,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45363909999&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1294,8 +1294,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45363910018&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1354,8 +1354,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45363910025&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1414,8 +1414,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45363910026&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1474,8 +1474,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45363910027&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1533,8 +1533,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45363910028&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1592,8 +1592,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45363910030&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1651,8 +1651,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45363910031&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1709,8 +1709,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45365883995&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1768,8 +1768,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45365884005&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1827,8 +1827,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657446&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1886,8 +1886,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46731342282&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -1945,8 +1945,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46731342283&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2004,8 +2004,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46731342284&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2062,8 +2062,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657458&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2120,8 +2120,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657460&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2179,8 +2179,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657468&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2238,8 +2238,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657478&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2296,8 +2296,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657485&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2355,8 +2355,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657486&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2414,8 +2414,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657487&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2473,8 +2473,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657488&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2532,8 +2532,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657490&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2591,8 +2591,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657492&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2650,8 +2650,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657493&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2708,8 +2708,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657495&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2766,8 +2766,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657496&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2825,8 +2825,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657500&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2883,8 +2883,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657508&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -2896,65 +2896,6 @@ export const verifiedProducts: Product[] = [
     "compareAtPrice": 90,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-supernova-stride-2-running-trainers-core-black-size-7-406815370"
-  },
-  {
-    "id": 424635041,
-    "brand": "Adidas",
-    "name": "adidas Women's Terrex Soulstride Flow Gore-Tex Trainers - Core Black | Size: 6.5",
-    "description": "Waterproof trail running shoes made in part with recycled materials.No terrain is out of bounds in these adidas Terrex trail running shoes. They're designed to take you from street to trailhead and beyond with confidence. The comfort of REPETITOR foam underfo...",
-    "price": 64.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTerrex_Soulstride_Flow_Gore-Tex_Shoes_Black_JI1675_db01_00_standard.jpg%3Fv%3D1784841863&feedId=114294&k=a73ea7d76795a8411270cd87d1be167e249a2061",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTerrex_Soulstride_Flow_Gore-Tex_Shoes_Black_JI1675_db01_00_standard.jpg%3Fv%3D1784841863&feedId=114294&k=a73ea7d76795a8411270cd87d1be167e249a2061"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "footwear",
-    "subcategory": "General Clothing",
-    "colors": [
-      "black"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "women",
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46943096636&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46943096636&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 80,
-    "compareAtPrice": 140,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-women-s-terrex-soulstride-flow-gore-tex-trainers-core-black-size-6-5-424635041"
   },
   {
     "id": 390184846,
@@ -3000,8 +2941,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657513&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3009,7 +2950,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 79,
+    "popularityScore": 80,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-ozweego-trainers-collegiate-green-size-4-390184846"
@@ -3059,8 +3000,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657516&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3068,7 +3009,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 78,
+    "popularityScore": 79,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-atlanta-trainers-wonder-white-size-7-474072941"
@@ -3118,8 +3059,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657517&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3127,7 +3068,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 77,
+    "popularityScore": 78,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-atlanta-trainers-off-white-size-6-5-457295322"
@@ -3177,8 +3118,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45366657518&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3186,7 +3127,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 77,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-atlanta-trainers-off-white-size-7-239186275"
@@ -3236,8 +3177,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45369174789&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3245,7 +3186,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 75,
+    "popularityScore": 76,
     "compareAtPrice": 80,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-court-24-trainers-crystal-sand-size-7-5-493071900"
@@ -3294,8 +3235,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45369174791&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3303,7 +3244,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 74,
+    "popularityScore": 75,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-75th-anniversary-sl-72-t-shirt-black-size-s-560035281"
@@ -3353,8 +3294,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45369174794&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3362,7 +3303,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
+    "popularityScore": 74,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-rivalry-86-low-trainers-grey-size-4-610368138"
@@ -3412,8 +3353,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45369174796&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3421,7 +3362,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 73,
     "compareAtPrice": 150,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-terrex-swift-r2-mid-gore-tex-hiking-trainers-olive-strata-size-4-5-576812900"
@@ -3470,8 +3411,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45369174805&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3479,7 +3420,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
+    "popularityScore": 72,
     "compareAtPrice": 38,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-select-summer-basketball-shorts-shadow-red-size-s-371665637"
@@ -3528,8 +3469,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45369174808&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3537,7 +3478,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 71,
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-sst-superstar-bonded-track-pants-blue-size-m-421998494"
@@ -3586,8 +3527,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45369174809&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3595,7 +3536,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
+    "popularityScore": 70,
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-sst-superstar-bonded-track-pants-blue-size-xs-438776113"
@@ -3644,8 +3585,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45369174813&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3653,7 +3594,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 99,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-rod-laver-trainers-ftwr-white-size-5-657935906"
@@ -3702,8 +3643,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45458173471&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3711,7 +3652,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 98,
     "compareAtPrice": 30,
     "brandSlug": "nike",
     "productSlug": "nike-nike-training-legend-dri-fit-t-shirt-blue-size-s-797988636"
@@ -3760,8 +3701,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45458173473&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3769,7 +3710,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
+    "popularityScore": 97,
     "compareAtPrice": 30,
     "brandSlug": "nike",
     "productSlug": "nike-nike-training-legend-dri-fit-t-shirt-blue-size-xl-31543874"
@@ -3818,8 +3759,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45670062762&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3827,7 +3768,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
+    "popularityScore": 96,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-adicolor-heritage-now-funnel-velour-top-brown-size-xs-290843774"
   },
@@ -3875,8 +3816,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45841144105&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3884,7 +3825,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 95,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-reflect-in-the-dark-polar-fleece-1-4-zip-top-shadow-green-size-xs-536642000"
@@ -3933,8 +3874,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45841144111&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -3942,7 +3883,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
+    "popularityScore": 94,
     "compareAtPrice": 110,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-terrex-ax4-gore-tex-hiking-shoes-grey-size-5-5-536494905"
@@ -3992,8 +3933,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45841144112&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4001,7 +3942,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 93,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-astir-sn-shoes-white-size-6-5-486162048"
@@ -4051,8 +3992,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45841144115&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4060,7 +4001,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 91,
+    "popularityScore": 92,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-rivalry-low-86-shoes-white-size-4-603605381"
@@ -4110,8 +4051,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45841144117&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4119,7 +4060,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 90,
+    "popularityScore": 91,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-zx-9020-shoes-white-size-4-5-570050143"
@@ -4169,8 +4110,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45841144121&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4178,7 +4119,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 89,
+    "popularityScore": 90,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-astir-shoes-white-size-7-686442730"
@@ -4228,8 +4169,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45841144122&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4237,7 +4178,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 88,
+    "popularityScore": 89,
     "compareAtPrice": 90,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-supernova-2-0-shoes-silver-size-5-669665111"
@@ -4287,8 +4228,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45841144123&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4296,7 +4237,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 87,
+    "popularityScore": 88,
     "compareAtPrice": 65,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-advantage-shoes-white-size-5-652887492"
@@ -4345,8 +4286,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45842100096&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4354,7 +4295,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 86,
+    "popularityScore": 87,
     "compareAtPrice": 28,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-essentials-made-with-hemp-tank-top-green-size-2xl-79561702"
@@ -4403,8 +4344,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45842100099&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4412,7 +4353,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 85,
+    "popularityScore": 86,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-fc-bayern-munich-icon-shorts-green-size-l-264115511"
@@ -4461,8 +4402,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45842100100&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4470,7 +4411,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
+    "popularityScore": 85,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-fc-bayern-munich-icon-shorts-green-size-2xl-757240418"
@@ -4519,8 +4460,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45842100104&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4528,7 +4469,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
+    "popularityScore": 84,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-adicolor-classics-sst-track-jacket-black-size-xs-690129942"
@@ -4577,8 +4518,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45842100111&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4586,7 +4527,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 82,
+    "popularityScore": 83,
     "compareAtPrice": 50,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-trefoil-essentials-hoodie-pink-size-xs-41275608"
@@ -4635,8 +4576,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45842100116&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4644,7 +4585,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
+    "popularityScore": 82,
     "compareAtPrice": 38,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-designed-to-move-3-stripes-polo-shirt-burgundy-size-2xl-158718941"
@@ -4693,8 +4634,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45842100118&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4702,7 +4643,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 80,
+    "popularityScore": 81,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-premium-essentials-cargo-pants-black-size-s-723832275"
@@ -4752,8 +4693,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45842100119&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4761,7 +4702,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 79,
+    "popularityScore": 80,
     "compareAtPrice": 25,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-essentials-rib-tank-top-black-size-l-707054656"
@@ -4811,8 +4752,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45852604258&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4820,7 +4761,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 78,
+    "popularityScore": 79,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-dungarees-black-size-l-52671244"
@@ -4869,8 +4810,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45852604264&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4878,7 +4819,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 77,
+    "popularityScore": 78,
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-seasonal-archive-colorado-hoodie-red-size-xs-137904275"
@@ -4927,8 +4868,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45852604271&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4936,7 +4877,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 77,
     "compareAtPrice": 40,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-as-roma-originals-tee-red-size-xs-120979561"
@@ -4985,8 +4926,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45852604274&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -4994,7 +4935,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 75,
+    "popularityScore": 76,
     "compareAtPrice": 75,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-adicolor-adibreak-full-zip-hoodie-navy-size-s-171312418"
@@ -5043,8 +4984,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45852604278&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5052,7 +4993,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 74,
+    "popularityScore": 75,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-adizero-running-quarter-zip-long-sleeve-tee-blue-size-s-238422894"
@@ -5101,8 +5042,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45859452632&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5110,7 +5051,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
+    "popularityScore": 74,
     "compareAtPrice": 55,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-adicolor-classics-beckenbauer-track-pants-green-size-xs-143838146"
@@ -5160,8 +5101,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45859452635&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5169,7 +5110,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 73,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-classics-loose-firebird-track-top-green-size-xs-59950051"
@@ -5219,8 +5160,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45859452637&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5228,7 +5169,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
+    "popularityScore": 72,
     "compareAtPrice": 33,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-satin-sprint-shorts-green-size-l-93505289"
@@ -5278,8 +5219,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45859452638&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5287,7 +5228,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 71,
     "compareAtPrice": 33,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-satin-sprint-shorts-green-size-xl-244503860"
@@ -5336,8 +5277,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45859452640&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5345,7 +5286,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
+    "popularityScore": 70,
     "compareAtPrice": 45,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-terrex-multi-shorts-green-size-xl-9470099"
@@ -5394,8 +5335,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45859452642&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5403,7 +5344,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 99,
     "compareAtPrice": 60,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-adicolor-sweatshirt-brown-size-xs-43025337"
@@ -5452,8 +5393,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45859452643&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5461,7 +5402,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 98,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-premium-essentials-1-2-zip-sweatshirt-black-size-2xl-26247718"
@@ -5510,8 +5451,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45859452644&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5519,7 +5460,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
+    "popularityScore": 97,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-trefoil-essentials-shorts-blue-size-2xl-76580575"
@@ -5568,8 +5509,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45859452647&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5577,7 +5518,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
+    "popularityScore": 96,
     "compareAtPrice": 55,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-rugby-polo-shirt-brown-size-xs-93358194"
@@ -5626,8 +5567,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45859452649&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5635,7 +5576,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 95,
     "compareAtPrice": 55,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-rugby-polo-shirt-brown-size-2xl-126913432"
@@ -5685,8 +5626,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45859452663&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5694,7 +5635,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
+    "popularityScore": 94,
     "compareAtPrice": 65,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-city-escape-cargo-pants-brown-size-l-546860200"
@@ -5743,8 +5684,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45863611871&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5752,7 +5693,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 93,
     "compareAtPrice": 60,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-manchester-united-seasonal-track-pants-navy-size-m-5717357"
@@ -5802,8 +5743,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45863611872&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5811,7 +5752,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 91,
+    "popularityScore": 92,
     "compareAtPrice": 65,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-tennis-pro-pleated-aeroready-skirt-white-size-xl-250351796"
@@ -5861,8 +5802,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45863611876&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5870,7 +5811,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 90,
+    "popularityScore": 91,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-island-club-mini-skirt-blue-size-s-183241320"
@@ -5919,8 +5860,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45863611879&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5928,7 +5869,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 89,
+    "popularityScore": 90,
     "compareAtPrice": 38,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-essentials-solid-swim-shorts-blue-size-2xl-166463701"
@@ -5977,8 +5918,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45863611880&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -5986,7 +5927,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 88,
+    "popularityScore": 89,
     "compareAtPrice": 40,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-pinstripe-sprinter-shorts-blue-size-s-569191565"
@@ -6035,8 +5976,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45863611885&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6044,7 +5985,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 87,
+    "popularityScore": 88,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-argentina-travel-shorts-blue-size-xl-485303470"
@@ -6093,8 +6034,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45863611886&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6102,7 +6043,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 86,
+    "popularityScore": 87,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-argentina-travel-shorts-blue-size-2xl-468525851"
@@ -6151,8 +6092,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45863611887&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6160,7 +6101,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 85,
+    "popularityScore": 86,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-adicolor-3-stripes-shorts-grey-size-s-451748232"
@@ -6210,8 +6151,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45863611888&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6219,7 +6160,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
+    "popularityScore": 85,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-trefoil-bra-black-size-xl-434970613"
@@ -6268,8 +6209,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45863611890&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6277,7 +6218,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
+    "popularityScore": 84,
     "compareAtPrice": 45,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-graphics-camo-stripe-shorts-beige-size-xs-215810820"
@@ -6326,8 +6267,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45864521627&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6335,7 +6276,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 82,
+    "popularityScore": 83,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-river-plate-1994-track-top-red-size-2xl-451267747"
@@ -6384,8 +6325,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45864521628&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6393,7 +6334,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
+    "popularityScore": 82,
     "compareAtPrice": 85,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-river-plate-1994-track-pants-black-size-s-669376794"
@@ -6442,8 +6383,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45864521630&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6451,7 +6392,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 80,
+    "popularityScore": 81,
     "compareAtPrice": 30,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-racket-sport-rebels-graphic-t-shirt-grey-size-2xl-635968651"
@@ -6501,8 +6442,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45872702757&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6510,69 +6451,10 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 79,
+    "popularityScore": 80,
     "compareAtPrice": 40,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-team-ethiopia-training-t-shirt-red-size-xl-586720067"
-  },
-  {
-    "id": 21606733,
-    "brand": "Adidas",
-    "name": "adidas Women's Future Icons 3-Stripes Sweatshirt - Multi colour | Size: M",
-    "description": "Bring retro style into the now with this loose-fit adidas sweatshirt. Iconic 3-Stripes wrap around the arms for a look that transcends trends. Whether you wear it for leisure or transitioning between activities, this sweatshirt lets you move comfortably throu...",
-    "price": 29.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FFuture_Icons_3-Stripes_Sweatshirt_Multicolor_IW5297_01_laydown.jpg%3Fv%3D1788422483&feedId=114294&k=1df2137df9c041e035f5e8d1495d9de033ad18f3",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FFuture_Icons_3-Stripes_Sweatshirt_Multicolor_IW5297_01_laydown.jpg%3Fv%3D1788422483&feedId=114294&k=1df2137df9c041e035f5e8d1495d9de033ad18f3"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "blazer",
-    "subcategory": "General Clothing",
-    "colors": [
-      "multicolor"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "winter"
-    ],
-    "gender": [
-      "women",
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=45872702759&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=45872702759&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 78,
-    "compareAtPrice": 50,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-women-s-future-icons-3-stripes-sweatshirt-multi-colour-size-m-21606733"
   },
   {
     "id": 216414608,
@@ -6618,8 +6500,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45872702770&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6627,7 +6509,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 77,
+    "popularityScore": 79,
     "compareAtPrice": 23,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-tiro-24-training-shorts-blue-size-m-216414608"
@@ -6676,8 +6558,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45877006392&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6685,7 +6567,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 78,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-yoga-cover-up-beige-size-s-62250880"
@@ -6734,8 +6616,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45877006393&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6743,7 +6625,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 75,
+    "popularityScore": 77,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-yoga-cover-up-purple-size-s-79028499"
@@ -6793,8 +6675,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45877006394&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6802,7 +6684,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 74,
+    "popularityScore": 76,
     "compareAtPrice": 28,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-aeroknit-training-tank-top-purple-size-l-162916594"
@@ -6851,8 +6733,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45877006395&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6860,7 +6742,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
+    "popularityScore": 75,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-train-essentials-camo-training-pants-green-size-l-179694213"
@@ -6909,8 +6791,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45877006399&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6918,7 +6800,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 74,
     "compareAtPrice": 55,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-adicolor-70s-track-joggers-green-size-xs-246804689"
@@ -6967,8 +6849,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45877006401&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -6976,7 +6858,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
+    "popularityScore": 73,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-david-beckham-originals-jersey-beige-size-xs-522627209"
@@ -7025,8 +6907,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45877006402&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7034,7 +6916,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 72,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-david-beckham-originals-jersey-beige-size-m-472294352"
@@ -7084,8 +6966,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45877006403&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7093,7 +6975,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
+    "popularityScore": 71,
     "compareAtPrice": 89.95,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-eqt-support-rf-women-s-trainers-red-size-5-489071971"
@@ -7142,8 +7024,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45885069997&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7151,7 +7033,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 70,
     "compareAtPrice": 63,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-3-stripes-hoodie-black-size-xs-249561441"
@@ -7201,8 +7083,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45887597152&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7210,7 +7092,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 99,
     "compareAtPrice": 100,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-nite-jogger-women-s-shoes-pink-size-6-747523574"
@@ -7260,8 +7142,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45863611898&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7269,7 +7151,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
+    "popularityScore": 98,
     "compareAtPrice": 110,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-adizero-adios-6-women-s-running-shoes-green-size-5-81589868"
@@ -7319,8 +7201,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45863611910&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7328,7 +7210,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
+    "popularityScore": 97,
     "compareAtPrice": 120,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-adizero-adios-7-shoes-green-size-5-173958387"
@@ -7377,8 +7259,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45887597156&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7386,7 +7268,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 96,
     "compareAtPrice": 60,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-advantage-shoes-white-size-7-14634050"
@@ -7436,8 +7318,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45887597157&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7445,7 +7327,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
+    "popularityScore": 95,
     "compareAtPrice": 165,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-ultraboost-22-women-s-running-shoes-black-size-4-31411669"
@@ -7495,8 +7377,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45887597158&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7504,7 +7386,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 94,
     "compareAtPrice": 110,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-zx-2k-boost-2-0-shoes-white-size-6-5-48189288"
@@ -7554,8 +7436,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45887597161&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7563,7 +7445,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 91,
+    "popularityScore": 93,
     "compareAtPrice": 130,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-zx-5k-boost-shoes-grey-size-4-452197080"
@@ -7613,8 +7495,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45887597173&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7622,7 +7504,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 90,
+    "popularityScore": 92,
     "compareAtPrice": 110,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-zx-2k-boost-2-0-women-s-shoes-green-size-6-351384271"
@@ -7671,8 +7553,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45887597174&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7680,7 +7562,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 89,
+    "popularityScore": 91,
     "compareAtPrice": 120,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-orketro-shoes-white-size-8-301051414"
@@ -7729,8 +7611,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45887597178&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7738,7 +7620,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 88,
+    "popularityScore": 90,
     "compareAtPrice": 75,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-court-tourino-shoes-white-size-5-5-502382842"
@@ -7787,8 +7669,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45887597180&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7796,7 +7678,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 87,
+    "popularityScore": 89,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-national-tennis-og-shoes-white-size-8-5-150973573"
@@ -7846,8 +7728,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45887597181&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7855,7 +7737,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 86,
+    "popularityScore": 88,
     "compareAtPrice": 75,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-court-tourino-shoes-white-size-6-134195954"
@@ -7905,8 +7787,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45887597182&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7914,7 +7796,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 85,
+    "popularityScore": 87,
     "compareAtPrice": 75,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-court-tourino-shoes-white-size-7-5-117418335"
@@ -7963,8 +7845,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638922&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -7972,7 +7854,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
+    "popularityScore": 86,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-house-of-tiro-woven-track-top-grey-size-3xl-763475095"
@@ -8021,8 +7903,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638923&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8030,7 +7912,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
+    "popularityScore": 85,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-teamgeist-jersey-green-size-s-746697476"
@@ -8080,8 +7962,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638926&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8089,7 +7971,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 82,
+    "popularityScore": 84,
     "compareAtPrice": 40,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-linear-logo-bodysuit-orange-size-m-696364619"
@@ -8139,8 +8021,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638927&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8148,7 +8030,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
+    "popularityScore": 83,
     "compareAtPrice": 40,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-linear-logo-bodysuit-orange-size-2xl-679587000"
@@ -8198,8 +8080,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638931&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8207,7 +8089,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 80,
+    "popularityScore": 82,
     "compareAtPrice": 33,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-3-stripes-long-sleeve-crop-long-sleeve-top-pink-size-s-712995143"
@@ -8257,8 +8139,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638932&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8266,7 +8148,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 79,
+    "popularityScore": 81,
     "compareAtPrice": 33,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-3-stripes-long-sleeve-crop-long-sleeve-top-pink-size-m-729772762"
@@ -8316,8 +8198,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638933&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8325,7 +8207,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 78,
+    "popularityScore": 80,
     "compareAtPrice": 33,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-3-stripes-long-sleeve-crop-long-sleeve-top-pink-size-l-746550381"
@@ -8374,8 +8256,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638935&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8383,7 +8265,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 77,
+    "popularityScore": 79,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-kareem-abdul-jabbar-lo-shoes-white-size-5-645884667"
@@ -8432,8 +8314,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638936&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8441,7 +8323,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 78,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-kareem-abdul-jabbar-lo-shoes-white-size-5-5-662662286"
@@ -8490,8 +8372,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638937&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8499,7 +8381,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 75,
+    "popularityScore": 77,
     "compareAtPrice": 50,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-summer-knit-shorts-grey-size-2xl-679439905"
@@ -8548,8 +8430,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638938&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8557,7 +8439,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 74,
+    "popularityScore": 76,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-adicolor-2000s-woven-track-tracksuit-bottoms-grey-size-xs-561996572"
@@ -8606,8 +8488,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638939&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8615,7 +8497,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
+    "popularityScore": 75,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-adicolor-2000s-woven-track-tracksuit-bottoms-grey-size-m-578774191"
@@ -8664,8 +8546,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638940&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8673,7 +8555,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 74,
     "compareAtPrice": 55,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-adicolor-classics-beckenbauer-track-pants-grey-size-xs-595404715"
@@ -8723,8 +8605,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638943&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8732,7 +8614,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
+    "popularityScore": 73,
     "compareAtPrice": 94.6,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-moveboost-running-shoes-white-size-4-5-612182334"
@@ -8782,8 +8664,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638944&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8791,7 +8673,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 72,
     "compareAtPrice": 94.6,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-moveboost-running-shoes-white-size-5-662515191"
@@ -8840,8 +8722,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638948&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8849,7 +8731,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
+    "popularityScore": 71,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-climacool-training-shorts-orange-size-m-461183763"
@@ -8898,8 +8780,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=45894638949&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8907,7 +8789,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 70,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-climacool-training-shorts-orange-size-l-444406144"
@@ -8956,8 +8838,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192333&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -8965,7 +8847,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 99,
     "compareAtPrice": 55,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-camo-shorts-magic-beige-size-xs-469937414"
@@ -9014,8 +8896,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192335&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9023,7 +8905,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
+    "popularityScore": 98,
     "compareAtPrice": 50,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-trefoil-essentials-hoodie-shadow-brown-size-xs-503492652"
@@ -9073,8 +8955,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192337&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9082,7 +8964,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
+    "popularityScore": 97,
     "compareAtPrice": 60,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-terrex-multi-large-logo-hoodie-putty-mauve-size-xl-537047890"
@@ -9131,8 +9013,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192338&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9140,7 +9022,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 96,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-game-and-go-training-hoodie-shadow-navy-size-s-587380747"
@@ -9189,8 +9071,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192343&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9198,7 +9080,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
+    "popularityScore": 95,
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-archive-track-top-white-black-size-s-56873397"
@@ -9248,8 +9130,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192549&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9257,7 +9139,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 94,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-3-stripes-french-terry-shorts-magic-beige-size-m-320540793"
@@ -9307,8 +9189,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192550&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9316,7 +9198,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 91,
+    "popularityScore": 93,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-3-stripes-french-terry-shorts-magic-beige-size-l-538796935"
@@ -9366,8 +9248,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192551&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9375,7 +9257,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 90,
+    "popularityScore": 92,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-sst-superstar-track-pants-preloved-purple-size-m-522019316"
@@ -9425,8 +9307,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192554&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9434,7 +9316,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 89,
+    "popularityScore": 91,
     "compareAtPrice": 23,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-essentials-slim-tee-shadow-brown-size-l-471686459"
@@ -9483,8 +9365,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192555&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9492,7 +9374,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 88,
+    "popularityScore": 90,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-essentials-french-terry-shorts-olive-green-size-s-454908840"
@@ -9541,8 +9423,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192556&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9550,7 +9432,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 87,
+    "popularityScore": 89,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-tonal-puffer-vest-jacket-night-indigo-size-s-505241697"
@@ -9599,8 +9481,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192557&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9608,7 +9490,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 86,
+    "popularityScore": 88,
     "compareAtPrice": 45,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-all-szn-french-terry-hoodie-morado-size-m-488464078"
@@ -9657,8 +9539,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192559&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9666,7 +9548,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 85,
+    "popularityScore": 87,
     "compareAtPrice": 60,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-firebird-loose-track-pants-preloved-purple-size-xs-387798364"
@@ -9716,8 +9598,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192560&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9725,7 +9607,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
+    "popularityScore": 86,
     "compareAtPrice": 25,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-3-stripes-baby-tee-mineral-green-size-xl-783790572"
@@ -9774,8 +9656,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192561&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9783,7 +9665,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
+    "popularityScore": 85,
     "compareAtPrice": 28,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-colourblocked-3-stripes-tee-cloud-white-night-indigo-size-xs-568191"
@@ -9832,8 +9714,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192562&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9841,7 +9723,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 82,
+    "popularityScore": 84,
     "compareAtPrice": 28,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-colourblocked-3-stripes-tee-cloud-white-night-indigo-size-2xl-17345810"
@@ -9891,8 +9773,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192563&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9900,7 +9782,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
+    "popularityScore": 83,
     "compareAtPrice": 45,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-essentials-french-terry-joggers-semi-cobalt-blue-size-s-34123429"
@@ -9950,8 +9832,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192566&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -9959,7 +9841,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 80,
+    "popularityScore": 82,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-firebird-shorts-dark-blue-white-size-m-750235334"
@@ -10008,8 +9890,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192572&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10017,7 +9899,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 79,
+    "popularityScore": 81,
     "compareAtPrice": 38,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-atlanta-cut-line-nylon-shorts-wonder-beige-size-s-303616079"
@@ -10066,8 +9948,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192573&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10075,7 +9957,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 78,
+    "popularityScore": 80,
     "compareAtPrice": 38,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-atlanta-cut-line-nylon-shorts-wonder-beige-size-l-286838460"
@@ -10125,8 +10007,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192574&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10134,7 +10016,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 77,
+    "popularityScore": 79,
     "compareAtPrice": 45,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-essentials-fleece-loose-joggers-semi-cobalt-blue-size-xs-270060841"
@@ -10184,8 +10066,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192575&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10193,7 +10075,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 78,
     "compareAtPrice": 45,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-essentials-fleece-loose-joggers-shadow-brown-size-xs-253283222"
@@ -10242,8 +10124,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192577&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10251,7 +10133,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 75,
+    "popularityScore": 77,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-classics-sst-superstar-track-jacket-legacy-teal-size-m-219727984"
@@ -10300,8 +10182,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192578&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10309,7 +10191,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 74,
+    "popularityScore": 76,
     "compareAtPrice": 55,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-classics-sst-superstar-track-pants-night-indigo-better-scarlet-size-xs-471392269"
@@ -10358,8 +10240,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192581&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10367,7 +10249,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
+    "popularityScore": 75,
     "compareAtPrice": 25,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-mock-eyelet-vest-black-size-xs-318569317"
@@ -10416,8 +10298,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192582&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10425,7 +10307,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 74,
     "compareAtPrice": 25,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-mock-eyelet-vest-black-size-s-268236460"
@@ -10475,8 +10357,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192585&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10484,7 +10366,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
+    "popularityScore": 73,
     "compareAtPrice": 28,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-classics-3-stripes-t-shirt-preloved-yellow-size-xs-251458841"
@@ -10533,8 +10415,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192586&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10542,7 +10424,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 72,
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-woven-firebird-track-top-legacy-teal-size-xs-201125984"
@@ -10591,8 +10473,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192590&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10600,7 +10482,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
+    "popularityScore": 71,
     "compareAtPrice": 38,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-mock-eyelet-shorts-green-size-xs-150139739"
@@ -10649,8 +10531,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192591&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10658,7 +10540,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 70,
     "compareAtPrice": 38,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-mock-eyelet-shorts-green-size-2xl-133362120"
@@ -10707,8 +10589,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192592&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10716,7 +10598,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 99,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-training-supply-sport-tee-spezial-3-off-white-size-xs-183694977"
@@ -10765,8 +10647,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192593&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10774,7 +10656,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
+    "popularityScore": 98,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-training-supply-sport-tee-spezial-3-off-white-size-2xl-166917358"
@@ -10823,8 +10705,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192594&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10832,7 +10714,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
+    "popularityScore": 97,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-rolling-links-polo-shirt-bold-green-size-l-217250215"
@@ -10881,8 +10763,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192596&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10890,7 +10772,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 96,
     "compareAtPrice": 60,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-woven-firebird-track-pants-legacy-teal-size-xs-250805453"
@@ -10939,8 +10821,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192600&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -10948,7 +10830,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
+    "popularityScore": 95,
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-sst-superstar-jacket-track-top-black-size-xs-574409103"
@@ -10997,8 +10879,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192601&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -11006,7 +10888,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 94,
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-sst-superstar-jacket-track-top-black-size-s-557631484"
@@ -11055,8 +10937,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192602&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -11064,7 +10946,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 91,
+    "popularityScore": 93,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-skateboarding-gatsele-track-pants-black-white-size-xs-607964341"
@@ -11113,8 +10995,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192605&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -11122,7 +11004,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 90,
+    "popularityScore": 92,
     "compareAtPrice": 33,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-gym-climacool-training-t-shirt-green-size-2xl-490521008"
@@ -11172,8 +11054,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192610&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -11181,7 +11063,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 89,
+    "popularityScore": 91,
     "compareAtPrice": 33,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-80s-short-shorts-multicolor-collegiate-green-size-xl-221028358"
@@ -11230,8 +11112,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192611&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -11239,7 +11121,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 88,
+    "popularityScore": 90,
     "compareAtPrice": 60,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-premium-cali-tee-black-size-l-237805977"
@@ -11289,8 +11171,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192612&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -11298,7 +11180,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 87,
+    "popularityScore": 89,
     "compareAtPrice": 25,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-3-stripes-baby-tee-light-orchid-size-xl-187473120"
@@ -11347,8 +11229,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192613&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -11356,7 +11238,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 86,
+    "popularityScore": 88,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-80s-loose-striped-tee-off-white-size-xs-204250739"
@@ -11405,8 +11287,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192615&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -11414,7 +11296,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 85,
+    "popularityScore": 87,
     "compareAtPrice": 45,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-heritage-crew-neck-tennis-tee-collegiate-green-size-s-9949157"
@@ -11464,8 +11346,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192616&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -11473,10 +11355,67 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
+    "popularityScore": 86,
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-skateboarding-pintuck-pants-unisex-putty-beige-size-s-254583596"
+  },
+  {
+    "id": 208255867,
+    "brand": "Adidas",
+    "name": "adidas FC Schalke 04 3rd Kit Shorts - Green | Size: S",
+    "description": "adidasSchalke 043rd Kit ShortsDrawcord on WaistClub Crest on Right LegGreenAA2449",
+    "price": 7.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_FC_Schalke_04_3rd_Kit_Shorts_-_Green_-_ViaductClothing_-_-_-225248.jpg%3Fv%3D1717026398&feedId=114294&k=fe55f0f27e75fbe059668696d508289d719d65f2",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_FC_Schalke_04_3rd_Kit_Shorts_-_Green_-_ViaductClothing_-_-_-225248.jpg%3Fv%3D1717026398&feedId=114294&k=fe55f0f27e75fbe059668696d508289d719d65f2"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "green"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325570&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325570&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 85,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-fc-schalke-04-3rd-kit-shorts-green-size-s-208255867"
   },
   {
     "id": 271361215,
@@ -11522,8 +11461,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192617&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -11531,10 +11470,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
+    "popularityScore": 84,
     "compareAtPrice": 35,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-house-of-tiro-nations-pack-shorts-white-size-s-271361215"
+  },
+  {
+    "id": 241811105,
+    "brand": "adidas Originals",
+    "name": "adidas Originas Grover Piqué Shirt - Green | Size: S",
+    "description": "Casual and comfortable, this t-shirt features colourful stripes. It's made of cotton piqué that gives it the thickness and durability of a classic polo. This tee has short sleeves, a ribbed crewneck and a regular fit.. Regular fit is wider at the body, with a...",
+    "price": 14.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originas_Grover_Pique_Shirt_-_Green_-_ViaductClothing_-_-_-281278.jpg%3Fv%3D1717084438&feedId=114294&k=efc5a38ff6d43ffb022ce2b939f8f721bff1cb8a",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originas_Grover_Pique_Shirt_-_Green_-_ViaductClothing_-_-_-281278.jpg%3Fv%3D1717084438&feedId=114294&k=efc5a38ff6d43ffb022ce2b939f8f721bff1cb8a"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "multicolor"
+    ],
+    "materials": [
+      "cotton"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325572&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325572&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 83,
+    "compareAtPrice": 45,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originas-grover-pique-shirt-green-size-s-241811105"
   },
   {
     "id": 77059633,
@@ -11581,8 +11578,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192619&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -11594,6 +11591,64 @@ export const verifiedProducts: Product[] = [
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-classic-firebird-loose-track-top-grey-two-size-2xs-77059633"
+  },
+  {
+    "id": 258588724,
+    "brand": "Puma",
+    "name": "Puma Graphic Logo Block T Shirt - Navy | Size: M",
+    "description": "With cool colour contrasting, bold PUMA branding and a sleek, semi-slim fit, this T-shirt is perfect for everyday wear.Relaxed fit. Ribbed crew neck. PUMA Wordmark and branding at chest. Short Sleeve. 100% Cotton. 577126 06",
+    "price": 9.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPuma_Graphic_Logo_Block_T_Shirt_-_Navy_-_ViaductClothing_-_-_-295776.jpg%3Fv%3D1717102909&feedId=114294&k=4cf1d70bed057c2e1ef61493ece6e7b61e0afd2e",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPuma_Graphic_Logo_Block_T_Shirt_-_Navy_-_ViaductClothing_-_-_-295776.jpg%3Fv%3D1717102909&feedId=114294&k=4cf1d70bed057c2e1ef61493ece6e7b61e0afd2e"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "navy"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325575&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325575&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 81,
+    "compareAtPrice": 28,
+    "brandSlug": "puma",
+    "productSlug": "puma-puma-graphic-logo-block-t-shirt-navy-size-m-258588724"
   },
   {
     "id": 328576823,
@@ -11640,67 +11695,9 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192622&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 81,
-    "compareAtPrice": 65,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-classics-firebird-track-top-light-orchid-size-xs-328576823"
-  },
-  {
-    "id": 295021585,
-    "brand": "adidas Originals",
-    "name": "adidas Originals 3-Stripes Track Top - Aurora Ink | Size: XS",
-    "description": "This adidas track top brings back an iconic look so you can make it yours all over again. It's made from cotton-blend piqué fabric and cut for a loose fit to keep you comfortable. With ribbed cuffs and the familiar 3-Stripes down the sleeves, this piece calls...",
-    "price": 44.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTrack_Top_Blue_JC8361_01_laydown_hover.jpg%3Fv%3D1790756898&feedId=114294&k=7d44d1a25b59858402c8077c5d17c862da9dfa5f",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTrack_Top_Blue_JC8361_01_laydown_hover.jpg%3Fv%3D1790756898&feedId=114294&k=7d44d1a25b59858402c8077c5d17c862da9dfa5f"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "jewellery",
-    "subcategory": "General Clothing",
-    "colors": [
-      "navy"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192624&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192624&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
@@ -11710,529 +11707,7 @@ export const verifiedProducts: Product[] = [
     "popularityScore": 80,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-3-stripes-track-top-aurora-ink-size-xs-295021585"
-  },
-  {
-    "id": 261466347,
-    "brand": "adidas Originals",
-    "name": "adidas Originals 3-Stripes Track Top - Collegiate Green | Size: XS",
-    "description": "This adidas track top brings back an iconic look so you can make it yours all over again. It's made from cotton-blend piqué fabric and cut for a loose fit to keep you comfortable. With ribbed cuffs and the familiar 3-Stripes down the sleeves, this piece calls...",
-    "price": 44.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTrack_Top_Green_JC8362_01_laydown.jpg%3Fv%3D1790757014&feedId=114294&k=05a49fc5c0fdd47d5ef56ce96b945f18bfa2d1ab",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTrack_Top_Green_JC8362_01_laydown.jpg%3Fv%3D1790757014&feedId=114294&k=05a49fc5c0fdd47d5ef56ce96b945f18bfa2d1ab"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "jewellery",
-    "subcategory": "General Clothing",
-    "colors": [
-      "green"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192626&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192626&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 79,
-    "compareAtPrice": 65,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-3-stripes-track-top-collegiate-green-size-xs-261466347"
-  },
-  {
-    "id": 227911109,
-    "brand": "adidas Originals",
-    "name": "adidas Originals \"Voulez-vous courir avec moi\" Graphic Tee - Black | Size: XS",
-    "description": "The words \"Voulez-vous courir avec moi\" above an image of a retro adidas trainer pop on the front of this graphic tee from adidas. Made from soft cotton in a regular fit, this shirt keeps you comfortable all day. Pair it with joggers or shorts for a fun, easy...",
-    "price": 19.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGraphic_Tee_Black_JC8366_01_laydown_1.jpg%3Fv%3D1790757119&feedId=114294&k=3b82fb32d3f1a7a8bf4d0f239911d5af7b4c9a54",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGraphic_Tee_Black_JC8366_01_laydown_1.jpg%3Fv%3D1790757119&feedId=114294&k=3b82fb32d3f1a7a8bf4d0f239911d5af7b4c9a54"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "black"
-    ],
-    "materials": [
-      "cotton"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192628&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192628&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 78,
-    "compareAtPrice": 30,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-voulez-vous-courir-avec-moi-graphic-tee-black-size-xs-227911109"
-  },
-  {
-    "id": 208255867,
-    "brand": "Adidas",
-    "name": "adidas FC Schalke 04 3rd Kit Shorts - Green | Size: S",
-    "description": "adidasSchalke 043rd Kit ShortsDrawcord on WaistClub Crest on Right LegGreenAA2449",
-    "price": 7.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_FC_Schalke_04_3rd_Kit_Shorts_-_Green_-_ViaductClothing_-_-_-225248.jpg%3Fv%3D1717026398&feedId=114294&k=fe55f0f27e75fbe059668696d508289d719d65f2",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_FC_Schalke_04_3rd_Kit_Shorts_-_Green_-_ViaductClothing_-_-_-225248.jpg%3Fv%3D1717026398&feedId=114294&k=fe55f0f27e75fbe059668696d508289d719d65f2"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "green"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325570&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325570&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 77,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-fc-schalke-04-3rd-kit-shorts-green-size-s-208255867"
-  },
-  {
-    "id": 211133490,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Graphic Tee - White | Size: XS",
-    "description": "This tee brings together the best of adidas heritage and modern style. Made from soft cotton jersey fabric, it's perfect for everyday wear. The front graphic shows off a stylised linear adidas logo that gives off retro vibes.Product type: T-shirts. Product co...",
-    "price": 17.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC8379_01_laydown_1.jpg%3Fv%3D1790757826&feedId=114294&k=3bd560c8628b15c94b058d8abe9e489c51fbecab",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC8379_01_laydown_1.jpg%3Fv%3D1790757826&feedId=114294&k=3bd560c8628b15c94b058d8abe9e489c51fbecab"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "white"
-    ],
-    "materials": [
-      "cotton"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192629&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192629&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 76,
-    "compareAtPrice": 25,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-graphic-tee-white-size-xs-211133490"
-  },
-  {
-    "id": 261319252,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Contrast Retro Ringer Tee - White | Size: S",
-    "description": "This adidas tee lets you represent the brand with a retro vibe. The contrast-colour collar and cuffs and a classic Trefoil logo on the chest pay homage to our athletic heritage. Made from soft single jersey fabric, this t-shirt is perfect for casual comfort.P...",
-    "price": 24.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FContrast_Tee_White_JC8384_01_laydown.jpg%3Fv%3D1790757948&feedId=114294&k=2bb2d153c5ffee6dc9eff6307a5f0ac0d2c5d048",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FContrast_Tee_White_JC8384_01_laydown.jpg%3Fv%3D1790757948&feedId=114294&k=2bb2d153c5ffee6dc9eff6307a5f0ac0d2c5d048"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "white"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192630&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192630&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 75,
-    "compareAtPrice": 35,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-contrast-retro-ringer-tee-white-size-s-261319252"
-  },
-  {
-    "id": 241811105,
-    "brand": "adidas Originals",
-    "name": "adidas Originas Grover Piqué Shirt - Green | Size: S",
-    "description": "Casual and comfortable, this t-shirt features colourful stripes. It's made of cotton piqué that gives it the thickness and durability of a classic polo. This tee has short sleeves, a ribbed crewneck and a regular fit.. Regular fit is wider at the body, with a...",
-    "price": 14.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originas_Grover_Pique_Shirt_-_Green_-_ViaductClothing_-_-_-281278.jpg%3Fv%3D1717084438&feedId=114294&k=efc5a38ff6d43ffb022ce2b939f8f721bff1cb8a",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originas_Grover_Pique_Shirt_-_Green_-_ViaductClothing_-_-_-281278.jpg%3Fv%3D1717084438&feedId=114294&k=efc5a38ff6d43ffb022ce2b939f8f721bff1cb8a"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "multicolor"
-    ],
-    "materials": [
-      "cotton"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325572&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325572&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 74,
-    "compareAtPrice": 45,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originas-grover-pique-shirt-green-size-s-241811105"
-  },
-  {
-    "id": 278096871,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Women's Retro Sprinter Shorts - Shadow Navy | Size: 2XL",
-    "description": "Inspired by retro track and field style and '80s disco vibes, these loose-fit satin shorts from adidas move with a sense of elegance and ease. Contrast-colour 3-Stripes and piping add to the heritage sport look. A linear adidas logo signs off on the classic s...",
-    "price": 24.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC8895_1.jpg%3Fv%3D1790758041&feedId=114294&k=48a99c1b106d4909b70203172ef283c7445ba440",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC8895_1.jpg%3Fv%3D1790758041&feedId=114294&k=48a99c1b106d4909b70203172ef283c7445ba440"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "navy"
-    ],
-    "materials": [
-      "satin"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "women",
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192631&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192631&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 73,
-    "compareAtPrice": 33,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-women-s-retro-sprinter-shorts-shadow-navy-size-2xl-278096871"
-  },
-  {
-    "id": 258588724,
-    "brand": "Puma",
-    "name": "Puma Graphic Logo Block T Shirt - Navy | Size: M",
-    "description": "With cool colour contrasting, bold PUMA branding and a sleek, semi-slim fit, this T-shirt is perfect for everyday wear.Relaxed fit. Ribbed crew neck. PUMA Wordmark and branding at chest. Short Sleeve. 100% Cotton. 577126 06",
-    "price": 9.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPuma_Graphic_Logo_Block_T_Shirt_-_Navy_-_ViaductClothing_-_-_-295776.jpg%3Fv%3D1717102909&feedId=114294&k=4cf1d70bed057c2e1ef61493ece6e7b61e0afd2e",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPuma_Graphic_Logo_Block_T_Shirt_-_Navy_-_ViaductClothing_-_-_-295776.jpg%3Fv%3D1717102909&feedId=114294&k=4cf1d70bed057c2e1ef61493ece6e7b61e0afd2e"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "navy"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325575&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325575&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 72,
-    "compareAtPrice": 28,
-    "brandSlug": "puma",
-    "productSlug": "puma-puma-graphic-logo-block-t-shirt-navy-size-m-258588724"
-  },
-  {
-    "id": 294874490,
-    "brand": "Adidas",
-    "name": "adidas Heritage Tennis Shorts - Dark Blue | Size: S",
-    "description": "Putting a modern spin on classic tennis apparel, these adidas shorts keep you comfortable in soft French terry. Their curved hem and contrast piping evoke a retro feel. Pockets on the front give you somewhere to store spare tennis balls. Whether you're playin...",
-    "price": 29.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Heritage_Tennis_Shorts_Blue_JC9293_HM1.jpg%3Fv%3D1790758180&feedId=114294&k=46a3946ce4d77d89c56159f3c201e2220138e1f5",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Heritage_Tennis_Shorts_Blue_JC9293_HM1.jpg%3Fv%3D1790758180&feedId=114294&k=46a3946ce4d77d89c56159f3c201e2220138e1f5"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "navy"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192632&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192632&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 71,
-    "compareAtPrice": 40,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-heritage-tennis-shorts-dark-blue-size-s-294874490"
+    "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-classics-firebird-track-top-light-orchid-size-xs-328576823"
   },
   {
     "id": 292143962,
@@ -12278,8 +11753,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325577&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -12287,27 +11762,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 79,
     "compareAtPrice": 25,
     "brandSlug": "puma",
     "productSlug": "puma-puma-energy-triblend-graphic-running-t-shirt-white-size-s-292143962"
   },
   {
-    "id": 311652109,
-    "brand": "Adidas",
-    "name": "adidas Men's House of Tiro Nations Pack Track Pants - Black / True Pink / White | Size: 2XL",
-    "description": "These adidas pants bring pitch-inspired style with bold colourblocking that shows your love of football. Zip side pockets keep essentials secure, while ankle zips make them easy to pull on and off even over shoes. Choosing recycled materials allows existing m...",
-    "price": 34.99,
+    "id": 295021585,
+    "brand": "adidas Originals",
+    "name": "adidas Originals 3-Stripes Track Top - Aurora Ink | Size: XS",
+    "description": "This adidas track top brings back an iconic look so you can make it yours all over again. It's made from cotton-blend piqué fabric and cut for a loose fit to keep you comfortable. With ribbed cuffs and the familiar 3-Stripes down the sleeves, this piece calls...",
+    "price": 44.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9446_21_model_1.jpg%3Fv%3D1790758364&feedId=114294&k=7684206d0ccad3a145c04ac1d46aa2bdfb00dd2a",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTrack_Top_Blue_JC8361_01_laydown_hover.jpg%3Fv%3D1790756898&feedId=114294&k=7d44d1a25b59858402c8077c5d17c862da9dfa5f",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9446_21_model_1.jpg%3Fv%3D1790758364&feedId=114294&k=7684206d0ccad3a145c04ac1d46aa2bdfb00dd2a"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTrack_Top_Blue_JC8361_01_laydown_hover.jpg%3Fv%3D1790756898&feedId=114294&k=7d44d1a25b59858402c8077c5d17c862da9dfa5f"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
+    "category": "jewellery",
     "subcategory": "General Clothing",
     "colors": [
-      "black"
+      "navy"
     ],
     "materials": [
       "mixed material"
@@ -12325,30 +11800,30 @@ export const verifiedProducts: Product[] = [
       "all season"
     ],
     "gender": [
-      "men"
+      "unisex"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192633&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192624&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192633&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192624&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
-    "compareAtPrice": 50,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-men-s-house-of-tiro-nations-pack-track-pants-black-true-pink-white-size-2xl-311652109"
+    "popularityScore": 78,
+    "compareAtPrice": 65,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-3-stripes-track-top-aurora-ink-size-xs-295021585"
   },
   {
     "id": 606219551,
@@ -12394,8 +11869,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325581&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -12403,10 +11878,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 77,
     "compareAtPrice": 55,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-daily-chino-shorts-beige-size-xs-606219551"
+  },
+  {
+    "id": 261466347,
+    "brand": "adidas Originals",
+    "name": "adidas Originals 3-Stripes Track Top - Collegiate Green | Size: XS",
+    "description": "This adidas track top brings back an iconic look so you can make it yours all over again. It's made from cotton-blend piqué fabric and cut for a loose fit to keep you comfortable. With ribbed cuffs and the familiar 3-Stripes down the sleeves, this piece calls...",
+    "price": 44.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTrack_Top_Green_JC8362_01_laydown.jpg%3Fv%3D1790757014&feedId=114294&k=05a49fc5c0fdd47d5ef56ce96b945f18bfa2d1ab",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTrack_Top_Green_JC8362_01_laydown.jpg%3Fv%3D1790757014&feedId=114294&k=05a49fc5c0fdd47d5ef56ce96b945f18bfa2d1ab"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "jewellery",
+    "subcategory": "General Clothing",
+    "colors": [
+      "green"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192626&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192626&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 76,
+    "compareAtPrice": 65,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-3-stripes-track-top-collegiate-green-size-xs-261466347"
   },
   {
     "id": 539109075,
@@ -12452,8 +11985,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325585&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -12461,10 +11994,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 75,
     "compareAtPrice": 50,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-flamestrk-shorts-orange-size-xs-539109075"
+  },
+  {
+    "id": 227911109,
+    "brand": "adidas Originals",
+    "name": "adidas Originals \"Voulez-vous courir avec moi\" Graphic Tee - Black | Size: XS",
+    "description": "The words \"Voulez-vous courir avec moi\" above an image of a retro adidas trainer pop on the front of this graphic tee from adidas. Made from soft cotton in a regular fit, this shirt keeps you comfortable all day. Pair it with joggers or shorts for a fun, easy...",
+    "price": 19.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGraphic_Tee_Black_JC8366_01_laydown_1.jpg%3Fv%3D1790757119&feedId=114294&k=3b82fb32d3f1a7a8bf4d0f239911d5af7b4c9a54",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGraphic_Tee_Black_JC8366_01_laydown_1.jpg%3Fv%3D1790757119&feedId=114294&k=3b82fb32d3f1a7a8bf4d0f239911d5af7b4c9a54"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "black"
+    ],
+    "materials": [
+      "cotton"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192628&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192628&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 74,
+    "compareAtPrice": 30,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-voulez-vous-courir-avec-moi-graphic-tee-black-size-xs-227911109"
   },
   {
     "id": 572664313,
@@ -12510,8 +12101,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325587&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -12519,29 +12110,29 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
+    "popularityScore": 73,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-x-palace-juventus-goalkeeper-shorts-multi-size-s-572664313"
   },
   {
-    "id": 194208776,
-    "brand": "Adidas",
-    "name": "adidas Men's Tiro Track Pants - Black | Size: 3XL",
-    "description": "Tiro pants made in part with a blend of recycled and renewable materials.Product type: Track pants. Regular fit. Drawcord on elastic waist. 70% recycled polyester, 30% cotton. Side zip pockets. Leg zips. Contains a minimum of 70% recycled and renewable conten...",
-    "price": 34.99,
+    "id": 211133490,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Graphic Tee - White | Size: XS",
+    "description": "This tee brings together the best of adidas heritage and modern style. Made from soft cotton jersey fabric, it's perfect for everyday wear. The front graphic shows off a stylised linear adidas logo that gives off retro vibes.Product type: T-shirts. Product co...",
+    "price": 17.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9452_1.jpg%3Fv%3D1790758499&feedId=114294&k=6219aa68ec46c6054c81a7ec52b1f2052954a592",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC8379_01_laydown_1.jpg%3Fv%3D1790757826&feedId=114294&k=3bd560c8628b15c94b058d8abe9e489c51fbecab",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9452_1.jpg%3Fv%3D1790758499&feedId=114294&k=6219aa68ec46c6054c81a7ec52b1f2052954a592"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC8379_01_laydown_1.jpg%3Fv%3D1790757826&feedId=114294&k=3bd560c8628b15c94b058d8abe9e489c51fbecab"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
+    "category": "tshirt",
     "subcategory": "General Clothing",
     "colors": [
-      "black"
+      "white"
     ],
     "materials": [
-      "mixed material"
+      "cotton"
     ],
     "vibe": [
       "contemporary"
@@ -12556,30 +12147,30 @@ export const verifiedProducts: Product[] = [
       "all season"
     ],
     "gender": [
-      "men"
+      "unisex"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192634&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192629&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192634&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192629&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
-    "compareAtPrice": 50,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-men-s-tiro-track-pants-black-size-3xl-194208776"
+    "popularityScore": 72,
+    "compareAtPrice": 25,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-graphic-tee-white-size-xs-211133490"
   },
   {
     "id": 740440503,
@@ -12626,8 +12217,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325589&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -12635,10 +12226,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 71,
     "compareAtPrice": 35,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-basketball-graphic-t-shirt-purple-size-s-740440503"
+  },
+  {
+    "id": 261319252,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Contrast Retro Ringer Tee - White | Size: S",
+    "description": "This adidas tee lets you represent the brand with a retro vibe. The contrast-colour collar and cuffs and a classic Trefoil logo on the chest pay homage to our athletic heritage. Made from soft single jersey fabric, this t-shirt is perfect for casual comfort.P...",
+    "price": 24.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FContrast_Tee_White_JC8384_01_laydown.jpg%3Fv%3D1790757948&feedId=114294&k=2bb2d153c5ffee6dc9eff6307a5f0ac0d2c5d048",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FContrast_Tee_White_JC8384_01_laydown.jpg%3Fv%3D1790757948&feedId=114294&k=2bb2d153c5ffee6dc9eff6307a5f0ac0d2c5d048"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "white"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192630&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192630&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 70,
+    "compareAtPrice": 35,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-contrast-retro-ringer-tee-white-size-s-261319252"
   },
   {
     "id": 656699503,
@@ -12684,8 +12333,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325592&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -12693,10 +12342,475 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
+    "popularityScore": 99,
     "compareAtPrice": 45,
     "brandSlug": "kappa",
     "productSlug": "kappa-kappa-auth-esmio-overhead-hoodie-black-gold-size-xs-656699503"
+  },
+  {
+    "id": 278096871,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Women's Retro Sprinter Shorts - Shadow Navy | Size: 2XL",
+    "description": "Inspired by retro track and field style and '80s disco vibes, these loose-fit satin shorts from adidas move with a sense of elegance and ease. Contrast-colour 3-Stripes and piping add to the heritage sport look. A linear adidas logo signs off on the classic s...",
+    "price": 24.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC8895_1.jpg%3Fv%3D1790758041&feedId=114294&k=48a99c1b106d4909b70203172ef283c7445ba440",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC8895_1.jpg%3Fv%3D1790758041&feedId=114294&k=48a99c1b106d4909b70203172ef283c7445ba440"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "navy"
+    ],
+    "materials": [
+      "satin"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "women",
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192631&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192631&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 98,
+    "compareAtPrice": 33,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-women-s-retro-sprinter-shorts-shadow-navy-size-2xl-278096871"
+  },
+  {
+    "id": 623144265,
+    "brand": "Kappa",
+    "name": "Kappa Auth Esmio Overhead Hoodie - Black/Gold | Size: S",
+    "description": "Blending Kappa’s key codes with the comfort of classic sportswear, this Esmio hoody presents the label’s ‘70s-fuelled Omini logo with graphic influence reigning supreme. Lined with soft loopback jersey for a breathable finish, the bright white hoody promises...",
+    "price": 14.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGold_-_ViaductClothing_-_-_-292909.jpg%3Fv%3D1717099229&feedId=114294&k=b279f73f5f35bfded92e792bf3713ee0c78a523c",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGold_-_ViaductClothing_-_-_-292909.jpg%3Fv%3D1717099229&feedId=114294&k=b279f73f5f35bfded92e792bf3713ee0c78a523c"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "hoodie",
+    "subcategory": "General Clothing",
+    "colors": [
+      "black"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325594&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325594&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 97,
+    "compareAtPrice": 45,
+    "brandSlug": "kappa",
+    "productSlug": "kappa-kappa-auth-esmio-overhead-hoodie-black-gold-size-s-623144265"
+  },
+  {
+    "id": 294874490,
+    "brand": "Adidas",
+    "name": "adidas Heritage Tennis Shorts - Dark Blue | Size: S",
+    "description": "Putting a modern spin on classic tennis apparel, these adidas shorts keep you comfortable in soft French terry. Their curved hem and contrast piping evoke a retro feel. Pockets on the front give you somewhere to store spare tennis balls. Whether you're playin...",
+    "price": 29.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Heritage_Tennis_Shorts_Blue_JC9293_HM1.jpg%3Fv%3D1790758180&feedId=114294&k=46a3946ce4d77d89c56159f3c201e2220138e1f5",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Heritage_Tennis_Shorts_Blue_JC9293_HM1.jpg%3Fv%3D1790758180&feedId=114294&k=46a3946ce4d77d89c56159f3c201e2220138e1f5"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "navy"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192632&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192632&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 96,
+    "compareAtPrice": 40,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-heritage-tennis-shorts-dark-blue-size-s-294874490"
+  },
+  {
+    "id": 589589027,
+    "brand": "Luke 1977",
+    "name": "Luke 1977 New Mead Short Sleeved Polo Shirt - Navy | Size: M",
+    "description": "The Luke New Mead Short Sleeved Polo is made from 100% Cotton Pique, contrast cuffs and buttons and embroidered Luke Lion logo on chest.Luke 1977AW20 RangeShort Sleeved Polo ShirtContrast cuffs & buttons100% Cotton PiqueEmbroidered Lion Luke LogoZM451457",
+    "price": 29.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FLuke_1977_New_Mead_Short_Sleeved_Polo_Shirt_-_Navy_-_ViaductClothing_-_-_-293186.jpg%3Fv%3D1717099596&feedId=114294&k=73449525735540526c1ca7f3caf352875a0bd6ff",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FLuke_1977_New_Mead_Short_Sleeved_Polo_Shirt_-_Navy_-_ViaductClothing_-_-_-293186.jpg%3Fv%3D1717099596&feedId=114294&k=73449525735540526c1ca7f3caf352875a0bd6ff"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "shirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "navy"
+    ],
+    "materials": [
+      "cotton"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325596&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325596&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 95,
+    "compareAtPrice": 40,
+    "brandSlug": "luke-1977",
+    "productSlug": "luke-1977-luke-1977-new-mead-short-sleeved-polo-shirt-navy-size-m-589589027"
+  },
+  {
+    "id": 311652109,
+    "brand": "Adidas",
+    "name": "adidas Men's House of Tiro Nations Pack Track Pants - Black / True Pink / White | Size: 2XL",
+    "description": "These adidas pants bring pitch-inspired style with bold colourblocking that shows your love of football. Zip side pockets keep essentials secure, while ankle zips make them easy to pull on and off even over shoes. Choosing recycled materials allows existing m...",
+    "price": 34.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9446_21_model_1.jpg%3Fv%3D1790758364&feedId=114294&k=7684206d0ccad3a145c04ac1d46aa2bdfb00dd2a",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9446_21_model_1.jpg%3Fv%3D1790758364&feedId=114294&k=7684206d0ccad3a145c04ac1d46aa2bdfb00dd2a"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "black"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192633&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192633&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 94,
+    "compareAtPrice": 50,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-men-s-house-of-tiro-nations-pack-track-pants-black-true-pink-white-size-2xl-311652109"
+  },
+  {
+    "id": 24475693,
+    "brand": "Luke 1977",
+    "name": "Luke 1977 Traff Core Crew Neck T Shirt - Rioja | Size: L",
+    "description": "Great T Shirt that can be worn in with casual attire. The Traff Core T Shirt is made from 100% Cotton, Crew Neck and a Golden Lion emblem on the chest.Luke 1977. AW20 Range. Crew Neck T Shirt. 100% Cotton. Rioja Red. Embroidered Lion Luke Logo. ZM280165",
+    "price": 17.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FLuke_1977_Traff_Core_Crew_Neck_T_Shirt_-_Rioja_-_ViaductClothing_-_-_-293233.jpg%3Fv%3D1717099664&feedId=114294&k=0acdf525a0f0155b9a7ea76e29259eb683bc9104",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FLuke_1977_Traff_Core_Crew_Neck_T_Shirt_-_Rioja_-_ViaductClothing_-_-_-293233.jpg%3Fv%3D1717099664&feedId=114294&k=0acdf525a0f0155b9a7ea76e29259eb683bc9104"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "red"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325598&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325598&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 93,
+    "compareAtPrice": 25,
+    "brandSlug": "luke-1977",
+    "productSlug": "luke-1977-luke-1977-traff-core-crew-neck-t-shirt-rioja-size-l-24475693"
+  },
+  {
+    "id": 194208776,
+    "brand": "Adidas",
+    "name": "adidas Men's Tiro Track Pants - Black | Size: 3XL",
+    "description": "Tiro pants made in part with a blend of recycled and renewable materials.Product type: Track pants. Regular fit. Drawcord on elastic waist. 70% recycled polyester, 30% cotton. Side zip pockets. Leg zips. Contains a minimum of 70% recycled and renewable conten...",
+    "price": 34.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9452_1.jpg%3Fv%3D1790758499&feedId=114294&k=6219aa68ec46c6054c81a7ec52b1f2052954a592",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9452_1.jpg%3Fv%3D1790758499&feedId=114294&k=6219aa68ec46c6054c81a7ec52b1f2052954a592"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "black"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192634&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192634&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 92,
+    "compareAtPrice": 50,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-men-s-tiro-track-pants-black-size-3xl-194208776"
+  },
+  {
+    "id": 246656031,
+    "brand": "Luke 1977",
+    "name": "Luke 1977 Carter Johnson Cable Knitted Jumper - Very Dark Navy | Size: 3XL",
+    "description": "Perfect attire for the coming winter months, the Carter Johnson Cable Knitted Jumper is made from 100% Cotton. Wear with a shirt underneath for the percect casaul wear.Luke 1977. Carter Johnson Cable Knitted Jumper. AW20 Range. Regular fit, true to size. 100%...",
+    "price": 39.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FLuke_1977_Carter_Johnson_Cable_Knitted_Jumper_-_Very_Dark_Navy_-_ViaductClothing_-_-_-293108.jpg%3Fv%3D1717099478&feedId=114294&k=ea9294338ced5a91a05678aed969a15d3e4845d3",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FLuke_1977_Carter_Johnson_Cable_Knitted_Jumper_-_Very_Dark_Navy_-_ViaductClothing_-_-_-293108.jpg%3Fv%3D1717099478&feedId=114294&k=ea9294338ced5a91a05678aed969a15d3e4845d3"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "hoodie",
+    "subcategory": "General Clothing",
+    "colors": [
+      "navy"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "winter"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325602&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325602&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 91,
+    "compareAtPrice": 70,
+    "brandSlug": "luke-1977",
+    "productSlug": "luke-1977-luke-1977-carter-johnson-cable-knitted-jumper-very-dark-navy-size-3xl-246656031"
   },
   {
     "id": 210986395,
@@ -12743,8 +12857,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192635&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -12752,416 +12866,10 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 90,
     "compareAtPrice": 33,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-hyperglam-rib-crop-t-shirt-shadow-red-size-s-210986395"
-  },
-  {
-    "id": 623144265,
-    "brand": "Kappa",
-    "name": "Kappa Auth Esmio Overhead Hoodie - Black/Gold | Size: S",
-    "description": "Blending Kappa’s key codes with the comfort of classic sportswear, this Esmio hoody presents the label’s ‘70s-fuelled Omini logo with graphic influence reigning supreme. Lined with soft loopback jersey for a breathable finish, the bright white hoody promises...",
-    "price": 14.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGold_-_ViaductClothing_-_-_-292909.jpg%3Fv%3D1717099229&feedId=114294&k=b279f73f5f35bfded92e792bf3713ee0c78a523c",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGold_-_ViaductClothing_-_-_-292909.jpg%3Fv%3D1717099229&feedId=114294&k=b279f73f5f35bfded92e792bf3713ee0c78a523c"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "hoodie",
-    "subcategory": "General Clothing",
-    "colors": [
-      "black"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325594&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325594&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 91,
-    "compareAtPrice": 45,
-    "brandSlug": "kappa",
-    "productSlug": "kappa-kappa-auth-esmio-overhead-hoodie-black-gold-size-s-623144265"
-  },
-  {
-    "id": 227764014,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Adicolor Classics Sprinter Shorts - Powder Yellow / Pure Sulfur | Size: 3XL",
-    "description": "The world knows who you represent when you rock the 3-Stripes. Refresh your casual wardrobe with these classic adidas sprinter shorts. They're a contemporary take on an archival classic. The feel is lightweight and comfortable, and three pockets provide the p...",
-    "price": 24.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9928_1.jpg%3Fv%3D1790759062&feedId=114294&k=2cae58dd1b7794a931eb73dcbe74b8ec83fdf202",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9928_1.jpg%3Fv%3D1790759062&feedId=114294&k=2cae58dd1b7794a931eb73dcbe74b8ec83fdf202"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "yellow"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192636&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192636&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 90,
-    "compareAtPrice": 40,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-adicolor-classics-sprinter-shorts-powder-yellow-pure-sulfur-size-3xl-227764014"
-  },
-  {
-    "id": 589589027,
-    "brand": "Luke 1977",
-    "name": "Luke 1977 New Mead Short Sleeved Polo Shirt - Navy | Size: M",
-    "description": "The Luke New Mead Short Sleeved Polo is made from 100% Cotton Pique, contrast cuffs and buttons and embroidered Luke Lion logo on chest.Luke 1977AW20 RangeShort Sleeved Polo ShirtContrast cuffs & buttons100% Cotton PiqueEmbroidered Lion Luke LogoZM451457",
-    "price": 29.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FLuke_1977_New_Mead_Short_Sleeved_Polo_Shirt_-_Navy_-_ViaductClothing_-_-_-293186.jpg%3Fv%3D1717099596&feedId=114294&k=73449525735540526c1ca7f3caf352875a0bd6ff",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FLuke_1977_New_Mead_Short_Sleeved_Polo_Shirt_-_Navy_-_ViaductClothing_-_-_-293186.jpg%3Fv%3D1717099596&feedId=114294&k=73449525735540526c1ca7f3caf352875a0bd6ff"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "shirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "navy"
-    ],
-    "materials": [
-      "cotton"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325596&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325596&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 89,
-    "compareAtPrice": 40,
-    "brandSlug": "luke-1977",
-    "productSlug": "luke-1977-luke-1977-new-mead-short-sleeved-polo-shirt-navy-size-m-589589027"
-  },
-  {
-    "id": 24475693,
-    "brand": "Luke 1977",
-    "name": "Luke 1977 Traff Core Crew Neck T Shirt - Rioja | Size: L",
-    "description": "Great T Shirt that can be worn in with casual attire. The Traff Core T Shirt is made from 100% Cotton, Crew Neck and a Golden Lion emblem on the chest.Luke 1977. AW20 Range. Crew Neck T Shirt. 100% Cotton. Rioja Red. Embroidered Lion Luke Logo. ZM280165",
-    "price": 17.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FLuke_1977_Traff_Core_Crew_Neck_T_Shirt_-_Rioja_-_ViaductClothing_-_-_-293233.jpg%3Fv%3D1717099664&feedId=114294&k=0acdf525a0f0155b9a7ea76e29259eb683bc9104",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FLuke_1977_Traff_Core_Crew_Neck_T_Shirt_-_Rioja_-_ViaductClothing_-_-_-293233.jpg%3Fv%3D1717099664&feedId=114294&k=0acdf525a0f0155b9a7ea76e29259eb683bc9104"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "red"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325598&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325598&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 88,
-    "compareAtPrice": 25,
-    "brandSlug": "luke-1977",
-    "productSlug": "luke-1977-luke-1977-traff-core-crew-neck-t-shirt-rioja-size-l-24475693"
-  },
-  {
-    "id": 244541633,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Crew Neck Neuclassics Tee - Cardboard | Size: XS",
-    "description": "Slip into comfort and style with this adidas t-shirt. Crafted from soft cotton jersey, its casual, loose fit moves with you for all-day ease. Subtle branding and 3-Stripes on one sleeve connect you to decades of athletic heritage. Pair with joggers or jeans f...",
-    "price": 19.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9932_1.jpg%3Fv%3D1790759170&feedId=114294&k=26dfff6ac7895a61e527932b26722803a5b167d0",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9932_1.jpg%3Fv%3D1790759170&feedId=114294&k=26dfff6ac7895a61e527932b26722803a5b167d0"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "brown"
-    ],
-    "materials": [
-      "cotton"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192637&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192637&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 87,
-    "compareAtPrice": 30,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-crew-neck-neuclassics-tee-cardboard-size-xs-244541633"
-  },
-  {
-    "id": 246656031,
-    "brand": "Luke 1977",
-    "name": "Luke 1977 Carter Johnson Cable Knitted Jumper - Very Dark Navy | Size: 3XL",
-    "description": "Perfect attire for the coming winter months, the Carter Johnson Cable Knitted Jumper is made from 100% Cotton. Wear with a shirt underneath for the percect casaul wear.Luke 1977. Carter Johnson Cable Knitted Jumper. AW20 Range. Regular fit, true to size. 100%...",
-    "price": 39.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FLuke_1977_Carter_Johnson_Cable_Knitted_Jumper_-_Very_Dark_Navy_-_ViaductClothing_-_-_-293108.jpg%3Fv%3D1717099478&feedId=114294&k=ea9294338ced5a91a05678aed969a15d3e4845d3",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FLuke_1977_Carter_Johnson_Cable_Knitted_Jumper_-_Very_Dark_Navy_-_ViaductClothing_-_-_-293108.jpg%3Fv%3D1717099478&feedId=114294&k=ea9294338ced5a91a05678aed969a15d3e4845d3"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "hoodie",
-    "subcategory": "General Clothing",
-    "colors": [
-      "navy"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "winter"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325602&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325602&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 86,
-    "compareAtPrice": 70,
-    "brandSlug": "luke-1977",
-    "productSlug": "luke-1977-luke-1977-carter-johnson-cable-knitted-jumper-very-dark-navy-size-3xl-246656031"
-  },
-  {
-    "id": 127098300,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Crew Neck Neuclassics Tee - Cardboard | Size: L",
-    "description": "Slip into comfort and style with this adidas t-shirt. Crafted from soft cotton jersey, its casual, loose fit moves with you for all-day ease. Subtle branding and 3-Stripes on one sleeve connect you to decades of athletic heritage. Pair with joggers or jeans f...",
-    "price": 19.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9932_1.jpg%3Fv%3D1790759170&feedId=114294&k=26dfff6ac7895a61e527932b26722803a5b167d0",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9932_1.jpg%3Fv%3D1790759170&feedId=114294&k=26dfff6ac7895a61e527932b26722803a5b167d0"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "brown"
-    ],
-    "materials": [
-      "cotton"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192638&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192638&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 85,
-    "compareAtPrice": 30,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-crew-neck-neuclassics-tee-cardboard-size-l-127098300"
   },
   {
     "id": 213100793,
@@ -13207,8 +12915,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325604&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -13216,10 +12924,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
+    "popularityScore": 89,
     "compareAtPrice": 70,
     "brandSlug": "luke-1977",
     "productSlug": "luke-1977-luke-1977-carter-johnson-knitted-cable-jumper-mid-marl-grey-size-xl-213100793"
+  },
+  {
+    "id": 227764014,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Adicolor Classics Sprinter Shorts - Powder Yellow / Pure Sulfur | Size: 3XL",
+    "description": "The world knows who you represent when you rock the 3-Stripes. Refresh your casual wardrobe with these classic adidas sprinter shorts. They're a contemporary take on an archival classic. The feel is lightweight and comfortable, and three pockets provide the p...",
+    "price": 24.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9928_1.jpg%3Fv%3D1790759062&feedId=114294&k=2cae58dd1b7794a931eb73dcbe74b8ec83fdf202",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9928_1.jpg%3Fv%3D1790759062&feedId=114294&k=2cae58dd1b7794a931eb73dcbe74b8ec83fdf202"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "yellow"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192636&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192636&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 88,
+    "compareAtPrice": 40,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-adicolor-classics-sprinter-shorts-powder-yellow-pure-sulfur-size-3xl-227764014"
   },
   {
     "id": 196323174,
@@ -13265,8 +13031,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325605&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -13274,30 +13040,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
+    "popularityScore": 87,
     "compareAtPrice": 70,
     "brandSlug": "luke-1977",
     "productSlug": "luke-1977-luke-1977-carter-johnson-knitted-cable-jumper-mid-marl-grey-size-2xl-196323174"
   },
   {
-    "id": 741493745,
+    "id": 244541633,
     "brand": "adidas Originals",
-    "name": "adidas Originals Adicolor Teamgeist Cropped Track Top - Semi Flash Aqua | Size: M",
-    "description": "Channel the '00s in this cropped adidas track top. The crinkle fabric and cut lines take inspiration from vintage football shirts. With a slim fit and a mix of matte and shiny finishes, this top is all about sporty style. Pair it with high-waisted jeans or jo...",
-    "price": 39.99,
+    "name": "adidas Originals Crew Neck Neuclassics Tee - Cardboard | Size: XS",
+    "description": "Slip into comfort and style with this adidas t-shirt. Crafted from soft cotton jersey, its casual, loose fit moves with you for all-day ease. Subtle branding and 3-Stripes on one sleeve connect you to decades of athletic heritage. Pair with joggers or jeans f...",
+    "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD0267_2.jpg%3Fv%3D1790759498&feedId=114294&k=1dac149c7d3ef95b1f0c6e05c012a68f15f650a1",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9932_1.jpg%3Fv%3D1790759170&feedId=114294&k=26dfff6ac7895a61e527932b26722803a5b167d0",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD0267_2.jpg%3Fv%3D1790759498&feedId=114294&k=1dac149c7d3ef95b1f0c6e05c012a68f15f650a1"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9932_1.jpg%3Fv%3D1790759170&feedId=114294&k=26dfff6ac7895a61e527932b26722803a5b167d0"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "shirt",
+    "category": "tshirt",
     "subcategory": "General Clothing",
     "colors": [
-      "blue"
+      "brown"
     ],
     "materials": [
-      "mixed material"
+      "cotton"
     ],
     "vibe": [
       "contemporary"
@@ -13317,25 +13083,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192642&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192637&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192642&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192637&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 82,
-    "compareAtPrice": 65,
+    "popularityScore": 86,
+    "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-adicolor-teamgeist-cropped-track-top-semi-flash-aqua-size-m-741493745"
+    "productSlug": "adidas-originals-adidas-originals-crew-neck-neuclassics-tee-cardboard-size-xs-244541633"
   },
   {
     "id": 179545555,
@@ -13381,8 +13147,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325606&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -13390,10 +13156,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
+    "popularityScore": 85,
     "compareAtPrice": 70,
     "brandSlug": "luke-1977",
     "productSlug": "luke-1977-luke-1977-carter-johnson-knitted-cable-jumper-mid-marl-grey-size-3xl-179545555"
+  },
+  {
+    "id": 127098300,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Crew Neck Neuclassics Tee - Cardboard | Size: L",
+    "description": "Slip into comfort and style with this adidas t-shirt. Crafted from soft cotton jersey, its casual, loose fit moves with you for all-day ease. Subtle branding and 3-Stripes on one sleeve connect you to decades of athletic heritage. Pair with joggers or jeans f...",
+    "price": 19.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9932_1.jpg%3Fv%3D1790759170&feedId=114294&k=26dfff6ac7895a61e527932b26722803a5b167d0",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJC9932_1.jpg%3Fv%3D1790759170&feedId=114294&k=26dfff6ac7895a61e527932b26722803a5b167d0"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "brown"
+    ],
+    "materials": [
+      "cotton"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192638&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192638&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 84,
+    "compareAtPrice": 30,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-crew-neck-neuclassics-tee-cardboard-size-l-127098300"
   },
   {
     "id": 119464925,
@@ -13439,8 +13263,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325608&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -13448,10 +13272,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 80,
+    "popularityScore": 83,
     "compareAtPrice": 65,
     "brandSlug": "luke-1977",
     "productSlug": "luke-1977-luke-1977-plated-crew-neck-ribbed-knitted-jumper-solid-black-size-m-119464925"
+  },
+  {
+    "id": 741493745,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Adicolor Teamgeist Cropped Track Top - Semi Flash Aqua | Size: M",
+    "description": "Channel the '00s in this cropped adidas track top. The crinkle fabric and cut lines take inspiration from vintage football shirts. With a slim fit and a mix of matte and shiny finishes, this top is all about sporty style. Pair it with high-waisted jeans or jo...",
+    "price": 39.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD0267_2.jpg%3Fv%3D1790759498&feedId=114294&k=1dac149c7d3ef95b1f0c6e05c012a68f15f650a1",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD0267_2.jpg%3Fv%3D1790759498&feedId=114294&k=1dac149c7d3ef95b1f0c6e05c012a68f15f650a1"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "shirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "blue"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192642&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192642&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 82,
+    "compareAtPrice": 65,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-adicolor-teamgeist-cropped-track-top-semi-flash-aqua-size-m-741493745"
   },
   {
     "id": 102687306,
@@ -13497,8 +13379,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325609&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -13506,7 +13388,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 79,
+    "popularityScore": 81,
     "compareAtPrice": 65,
     "brandSlug": "luke-1977",
     "productSlug": "luke-1977-luke-1977-plated-crew-neck-ribbed-knitted-jumper-solid-black-size-3xl-102687306"
@@ -13555,8 +13437,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192643&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -13564,7 +13446,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 78,
+    "popularityScore": 80,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-teamgeist-cropped-track-top-semi-flash-aqua-size-l-724716126"
@@ -13613,8 +13495,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325611&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -13622,10 +13504,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 77,
+    "popularityScore": 79,
     "compareAtPrice": 63,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-oversize-trefoil-sweatshirt-yellow-size-xs-196176079"
+  },
+  {
+    "id": 212953698,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Trefoil Essentials Pants - Purple | Size: XS",
+    "description": "Launched in 1983, Adicolor represents creativity and self-expression. These pants keep the spirit of Adicolor alive with a simple, slim-fitting look. They're made of cotton French terry for a soft, comfortable feel.adidas OriginalsMen's Trefoil Essentials Tra...",
+    "price": 24.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Trefoil_Essentials_Pants_-_Purple_-_ViaductClothing_-_-_-265405.jpg%3Fv%3D1717070292&feedId=114294&k=784eebcef5062d84c6834c18328f2b98ed0e0d5e",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Trefoil_Essentials_Pants_-_Purple_-_ViaductClothing_-_-_-265405.jpg%3Fv%3D1717070292&feedId=114294&k=784eebcef5062d84c6834c18328f2b98ed0e0d5e"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "purple"
+    ],
+    "materials": [
+      "cotton"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325612&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325612&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 78,
+    "compareAtPrice": 45,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-trefoil-essentials-pants-purple-size-xs-212953698"
   },
   {
     "id": 775048983,
@@ -13672,8 +13612,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192644&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -13681,126 +13621,10 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 77,
     "compareAtPrice": 38,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-3-stripes-mini-skirt-night-indigo-size-s-775048983"
-  },
-  {
-    "id": 212953698,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Trefoil Essentials Pants - Purple | Size: XS",
-    "description": "Launched in 1983, Adicolor represents creativity and self-expression. These pants keep the spirit of Adicolor alive with a simple, slim-fitting look. They're made of cotton French terry for a soft, comfortable feel.adidas OriginalsMen's Trefoil Essentials Tra...",
-    "price": 24.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Trefoil_Essentials_Pants_-_Purple_-_ViaductClothing_-_-_-265405.jpg%3Fv%3D1717070292&feedId=114294&k=784eebcef5062d84c6834c18328f2b98ed0e0d5e",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Trefoil_Essentials_Pants_-_Purple_-_ViaductClothing_-_-_-265405.jpg%3Fv%3D1717070292&feedId=114294&k=784eebcef5062d84c6834c18328f2b98ed0e0d5e"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "purple"
-    ],
-    "materials": [
-      "cotton"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325612&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325612&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 75,
-    "compareAtPrice": 45,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-trefoil-essentials-pants-purple-size-xs-212953698"
-  },
-  {
-    "id": 758271364,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Varsity Cardigan - Off White | Size: M",
-    "description": "Back in the day, prep athletes wore their letters on cardigan sweaters. This cardigan from adidas Originals rekindles that classic look with bold lettering on the chest inspired by letterman sweaters. The sweater is made from versatile cotton French terry and...",
-    "price": 44.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Cardigan_White_JD0684_01_laydown.jpg%3Fv%3D1790760360&feedId=114294&k=f58f69db8108e4c8b686ef5a741be7f181c67d6b",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Cardigan_White_JD0684_01_laydown.jpg%3Fv%3D1790760360&feedId=114294&k=f58f69db8108e4c8b686ef5a741be7f181c67d6b"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "dress",
-    "subcategory": "General Clothing",
-    "colors": [
-      "white"
-    ],
-    "materials": [
-      "cotton"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "winter"
-    ],
-    "gender": [
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192645&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192645&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 74,
-    "compareAtPrice": 80,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-varsity-cardigan-off-white-size-m-758271364"
   },
   {
     "id": 129065603,
@@ -13846,8 +13670,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325615&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -13855,10 +13679,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
+    "popularityScore": 76,
     "compareAtPrice": 90,
     "brandSlug": "reebok",
     "productSlug": "reebok-reebok-classics-club-c-revenge-plus-black-and-red-129065603"
+  },
+  {
+    "id": 758271364,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Varsity Cardigan - Off White | Size: M",
+    "description": "Back in the day, prep athletes wore their letters on cardigan sweaters. This cardigan from adidas Originals rekindles that classic look with bold lettering on the chest inspired by letterman sweaters. The sweater is made from versatile cotton French terry and...",
+    "price": 44.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Cardigan_White_JD0684_01_laydown.jpg%3Fv%3D1790760360&feedId=114294&k=f58f69db8108e4c8b686ef5a741be7f181c67d6b",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Cardigan_White_JD0684_01_laydown.jpg%3Fv%3D1790760360&feedId=114294&k=f58f69db8108e4c8b686ef5a741be7f181c67d6b"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "dress",
+    "subcategory": "General Clothing",
+    "colors": [
+      "white"
+    ],
+    "materials": [
+      "cotton"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "winter"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192645&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192645&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 75,
+    "compareAtPrice": 80,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-varsity-cardigan-off-white-size-m-758271364"
   },
   {
     "id": 162620841,
@@ -13904,8 +13786,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325617&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -13913,7 +13795,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 74,
     "compareAtPrice": 25,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-r-y-v-t-shirt-grey-size-xs-162620841"
@@ -13963,8 +13845,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192647&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -13972,7 +13854,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
+    "popularityScore": 73,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-essentials-high-waisted-cargo-shorts-trace-brown-size-m-791826602"
   },
@@ -14020,8 +13902,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325619&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -14029,7 +13911,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 72,
     "compareAtPrice": 160,
     "brandSlug": "reebok",
     "productSlug": "reebok-reebok-x-kicks-lab-dmx-run-10-sand-beige-35429735"
@@ -14079,8 +13961,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192648&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -14088,7 +13970,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
+    "popularityScore": 71,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-essentials-high-waisted-cargo-shorts-trace-brown-size-l-573717555"
   },
@@ -14136,8 +14018,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46304299814&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -14145,7 +14027,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 70,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-handball-spezial-trainers-light-blue-suede-661234865"
@@ -14195,8 +14077,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192649&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -14204,7 +14086,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 99,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-firebird-shorts-powder-yellow-size-xs-556939936"
@@ -14253,8 +14135,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46304299816&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -14262,7 +14144,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
+    "popularityScore": 98,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-handball-spezial-trainers-light-blue-suede-627679627"
@@ -14312,8 +14194,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192650&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -14321,7 +14203,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
+    "popularityScore": 97,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-firebird-shorts-powder-yellow-size-l-607125698"
@@ -14370,8 +14252,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46304299817&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -14379,10 +14261,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 96,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-handball-spezial-trainers-light-blue-suede-610902008"
+  },
+  {
+    "id": 594124389,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Handball Spezial Trainers – Light Blue Suede",
+    "description": "Light blue adidas Originals Handball Spezial trainers with a pigskin nubuck upper, Cloud White 3-Stripes and a gum rubber sole. Style code: BD7632.The legendary trainers return to Viaduct Clothing. First introduced in 1979 for elite handball players, these sh...",
+    "price": 69.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Handball_Spezial_Trainers_-_Blue_-_ViaductClothing_-_-_-246235.jpg%3Fv%3D1717052342&feedId=114294&k=7a443428416e8d4d1a70645f429eff508f536aea",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Handball_Spezial_Trainers_-_Blue_-_ViaductClothing_-_-_-246235.jpg%3Fv%3D1717052342&feedId=114294&k=7a443428416e8d4d1a70645f429eff508f536aea"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "footwear",
+    "subcategory": "General Clothing",
+    "colors": [
+      "blue"
+    ],
+    "materials": [
+      "suede"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46304299818&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46304299818&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 95,
+    "compareAtPrice": 85,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-handball-spezial-trainers-light-blue-suede-594124389"
   },
   {
     "id": 623903317,
@@ -14429,8 +14369,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192651&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -14438,13 +14378,13 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
+    "popularityScore": 94,
     "compareAtPrice": 25,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-3-stripes-raglan-slim-tee-glow-pink-size-s-623903317"
   },
   {
-    "id": 594124389,
+    "id": 577346770,
     "brand": "adidas Originals",
     "name": "adidas Originals Handball Spezial Trainers – Light Blue Suede",
     "description": "Light blue adidas Originals Handball Spezial trainers with a pigskin nubuck upper, Cloud White 3-Stripes and a gum rubber sole. Style code: BD7632.The legendary trainers return to Viaduct Clothing. First introduced in 1979 for elite handball players, these sh...",
@@ -14481,25 +14421,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46304299818&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46304299819&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46304299818&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46304299819&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 93,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-handball-spezial-trainers-light-blue-suede-594124389"
+    "productSlug": "adidas-originals-adidas-originals-handball-spezial-trainers-light-blue-suede-577346770"
   },
   {
     "id": 573570460,
@@ -14546,8 +14486,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192652&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -14555,68 +14495,10 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 91,
+    "popularityScore": 92,
     "compareAtPrice": 25,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-3-stripes-raglan-slim-tee-glow-pink-size-xl-573570460"
-  },
-  {
-    "id": 577346770,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Handball Spezial Trainers – Light Blue Suede",
-    "description": "Light blue adidas Originals Handball Spezial trainers with a pigskin nubuck upper, Cloud White 3-Stripes and a gum rubber sole. Style code: BD7632.The legendary trainers return to Viaduct Clothing. First introduced in 1979 for elite handball players, these sh...",
-    "price": 69.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Handball_Spezial_Trainers_-_Blue_-_ViaductClothing_-_-_-246235.jpg%3Fv%3D1717052342&feedId=114294&k=7a443428416e8d4d1a70645f429eff508f536aea",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Handball_Spezial_Trainers_-_Blue_-_ViaductClothing_-_-_-246235.jpg%3Fv%3D1717052342&feedId=114294&k=7a443428416e8d4d1a70645f429eff508f536aea"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "footwear",
-    "subcategory": "General Clothing",
-    "colors": [
-      "blue"
-    ],
-    "materials": [
-      "suede"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46304299819&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46304299819&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 90,
-    "compareAtPrice": 85,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-handball-spezial-trainers-light-blue-suede-577346770"
   },
   {
     "id": 590348079,
@@ -14662,8 +14544,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192653&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -14671,10 +14553,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 89,
+    "popularityScore": 91,
     "compareAtPrice": 38,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-3-stripes-raglan-short-sleeve-dress-clear-sky-night-indigo-size-xs-590348079"
+  },
+  {
+    "id": 135403901,
+    "brand": "Reebok",
+    "name": "Reebok Classics Meet You There Jersey - Turquoise | Size: S",
+    "description": "Inspired by hockey uniforms, this men's jersey has a relaxed fit for easy layering. Blocks of color and Reebok graphics on the front and back give it a bold look.100% polyesterRelaxed fitShallow V-neckLong sleevesReebok graphic on center chest and backProduct...",
+    "price": 19.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FReebok_Classics_Meet_You_There_Jersey_-_Turquoise_-_ViaductClothing_-_-_-297567.jpg%3Fv%3D1739353917&feedId=114294&k=1f948e94aa4362ee362f1977a1194dae7c29c7dc",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FReebok_Classics_Meet_You_There_Jersey_-_Turquoise_-_ViaductClothing_-_-_-297567.jpg%3Fv%3D1739353917&feedId=114294&k=1f948e94aa4362ee362f1977a1194dae7c29c7dc"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "jewellery",
+    "subcategory": "General Clothing",
+    "colors": [
+      "green"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325657&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325657&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 90,
+    "compareAtPrice": 35,
+    "brandSlug": "reebok",
+    "productSlug": "reebok-reebok-classics-meet-you-there-jersey-turquoise-size-s-135403901"
   },
   {
     "id": 540015222,
@@ -14720,8 +14660,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192654&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -14729,31 +14669,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 88,
+    "popularityScore": 89,
     "compareAtPrice": 38,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-3-stripes-raglan-short-sleeve-dress-clear-sky-night-indigo-size-s-540015222"
   },
   {
-    "id": 23031955,
+    "id": 195484531,
     "brand": "adidas Originals",
-    "name": "adidas Originals Samba OG Trainers - Black",
-    "description": "Retaining the classic look and feel of the authentic samba, adidas issue this timeless icon that was born on the soccer field. Staying true to their legacy with soft leather uppers and suede overlays, this pair host a contrast T-toe design in signature Samba...",
-    "price": 69.99,
+    "name": "adidas Originals Adiplore Woven Baggies Shorts - Energy Pink | Size: S",
+    "description": "Push the needle forward while still looking backward. Heritage adidas DNA is strong in these shorts with a retro outdoor influence. Minimalism means versatility, and this laid-back style is all about both.Regular fitDrawcord waist100% recycled polyester twill...",
+    "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Samba_OG_Trainers_-_Black_-_ViaductClothing_-_-_-255419.jpg%3Fv%3D1717062148&feedId=114294&k=94b197022e54c7f4324342ff50c29bf2a21fb60a",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Adiplore_Woven_Baggies_Shorts_-_Energy_Pink_-_ViaductClothing_-_-_-236155.jpg%3Fv%3D1717038048&feedId=114294&k=5c1367247c3d3782f3d105cb86008a3a9b818985",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Samba_OG_Trainers_-_Black_-_ViaductClothing_-_-_-255419.jpg%3Fv%3D1717062148&feedId=114294&k=94b197022e54c7f4324342ff50c29bf2a21fb60a"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Adiplore_Woven_Baggies_Shorts_-_Energy_Pink_-_ViaductClothing_-_-_-236155.jpg%3Fv%3D1717038048&feedId=114294&k=5c1367247c3d3782f3d105cb86008a3a9b818985"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "footwear",
+    "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "black"
+      "pink"
     ],
     "materials": [
-      "leather",
-      "suede"
+      "polyester"
     ],
     "vibe": [
       "contemporary"
@@ -14773,25 +14712,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46304299823&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325659&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46304299823&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325659&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 87,
-    "compareAtPrice": 90,
+    "popularityScore": 88,
+    "compareAtPrice": 40,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-samba-og-trainers-black-23031955"
+    "productSlug": "adidas-originals-adidas-originals-adiplore-woven-baggies-shorts-energy-pink-size-s-195484531"
   },
   {
     "id": 556792841,
@@ -14837,9 +14776,67 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192655&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 87,
+    "compareAtPrice": 38,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-adicolor-3-stripes-raglan-short-sleeve-dress-clear-sky-night-indigo-size-xl-556792841"
+  },
+  {
+    "id": 347828038,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Pride Freestyle Woven Shorts - Yellow | Size: S",
+    "description": "Pride comes in many forms. You'll feel comfortable in these adidas shorts no matter what form you choose. Wear them with joy.Regular fitDrawcord on elastic waist100% nylon plain weaveColour blocked Pride shortsSide zip pocketsPlain weaveProduct colour: Yellow...",
+    "price": 19.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Pride_Freestyle_Woven_Shorts_-_Yellow_-_ViaductClothing_-_-_-252402.jpg%3Fv%3D1717059263&feedId=114294&k=fc864c831488c1df19fca3b92303670061fa0627",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Pride_Freestyle_Woven_Shorts_-_Yellow_-_ViaductClothing_-_-_-252402.jpg%3Fv%3D1717059263&feedId=114294&k=fc864c831488c1df19fca3b92303670061fa0627"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "yellow"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325663&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325663&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
@@ -14849,7 +14846,7 @@ export const verifiedProducts: Product[] = [
     "popularityScore": 86,
     "compareAtPrice": 38,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-adicolor-3-stripes-raglan-short-sleeve-dress-clear-sky-night-indigo-size-xl-556792841"
+    "productSlug": "adidas-originals-adidas-originals-pride-freestyle-woven-shorts-yellow-size-s-347828038"
   },
   {
     "id": 506459984,
@@ -14896,8 +14893,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192656&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -14911,24 +14908,24 @@ export const verifiedProducts: Product[] = [
     "productSlug": "adidas-originals-adidas-originals-women-s-adibreak-track-pants-collegiate-green-size-2xs-506459984"
   },
   {
-    "id": 135403901,
-    "brand": "Reebok",
-    "name": "Reebok Classics Meet You There Jersey - Turquoise | Size: S",
-    "description": "Inspired by hockey uniforms, this men's jersey has a relaxed fit for easy layering. Blocks of color and Reebok graphics on the front and back give it a bold look.100% polyesterRelaxed fitShallow V-neckLong sleevesReebok graphic on center chest and backProduct...",
-    "price": 19.99,
+    "id": 381383276,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Jeans Trainers - Grey Two / Hi-Res Blue | Size: 7",
+    "description": "This '80s leisurewear look was originally designed to go with denim jeans. With a relaxed low-profile design, these shoes offer the plush feel of supple textured suede. A soft gum rubber outsole completes the distinctive retro style.Lace closureSuede upperrub...",
+    "price": 69.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FReebok_Classics_Meet_You_There_Jersey_-_Turquoise_-_ViaductClothing_-_-_-297567.jpg%3Fv%3D1739353917&feedId=114294&k=1f948e94aa4362ee362f1977a1194dae7c29c7dc",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FHi-Res_Blue_-_ViaductClothing_-_-_-246736.jpg%3Fv%3D1717053023&feedId=114294&k=fe9919e139b8355161320291cd315fce86d59067",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FReebok_Classics_Meet_You_There_Jersey_-_Turquoise_-_ViaductClothing_-_-_-297567.jpg%3Fv%3D1739353917&feedId=114294&k=1f948e94aa4362ee362f1977a1194dae7c29c7dc"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FHi-Res_Blue_-_ViaductClothing_-_-_-246736.jpg%3Fv%3D1717053023&feedId=114294&k=fe9919e139b8355161320291cd315fce86d59067"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "jewellery",
+    "category": "jeans",
     "subcategory": "General Clothing",
     "colors": [
-      "green"
+      "grey"
     ],
     "materials": [
-      "mixed material"
+      "denim"
     ],
     "vibe": [
       "contemporary"
@@ -14943,20 +14940,20 @@ export const verifiedProducts: Product[] = [
       "all season"
     ],
     "gender": [
-      "men"
+      "unisex"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325657&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325665&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325657&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325665&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
@@ -14964,9 +14961,9 @@ export const verifiedProducts: Product[] = [
     "inStock": true,
     "featured": false,
     "popularityScore": 84,
-    "compareAtPrice": 35,
-    "brandSlug": "reebok",
-    "productSlug": "reebok-reebok-classics-meet-you-there-jersey-turquoise-size-s-135403901"
+    "compareAtPrice": 85,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-jeans-trainers-grey-two-hi-res-blue-size-7-381383276"
   },
   {
     "id": 741346650,
@@ -15013,8 +15010,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192658&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -15026,357 +15023,6 @@ export const verifiedProducts: Product[] = [
     "compareAtPrice": 75,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-satin-track-top-black-size-l-741346650"
-  },
-  {
-    "id": 195484531,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Adiplore Woven Baggies Shorts - Energy Pink | Size: S",
-    "description": "Push the needle forward while still looking backward. Heritage adidas DNA is strong in these shorts with a retro outdoor influence. Minimalism means versatility, and this laid-back style is all about both.Regular fitDrawcord waist100% recycled polyester twill...",
-    "price": 19.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Adiplore_Woven_Baggies_Shorts_-_Energy_Pink_-_ViaductClothing_-_-_-236155.jpg%3Fv%3D1717038048&feedId=114294&k=5c1367247c3d3782f3d105cb86008a3a9b818985",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Adiplore_Woven_Baggies_Shorts_-_Energy_Pink_-_ViaductClothing_-_-_-236155.jpg%3Fv%3D1717038048&feedId=114294&k=5c1367247c3d3782f3d105cb86008a3a9b818985"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "pink"
-    ],
-    "materials": [
-      "polyester"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325659&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325659&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 82,
-    "compareAtPrice": 40,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-adiplore-woven-baggies-shorts-energy-pink-size-s-195484531"
-  },
-  {
-    "id": 758124269,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Women's Adicolor Satin Track Top - Night Indigo | Size: S",
-    "description": "For decades, adidas track tops have brought sport to the centre of culture. This track top continues the legacy with a silky satin build and signature 3-Stripes. Pair it with jeans for a casual look or dress it up with a skirt for a night out.Product type: Tr...",
-    "price": 49.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FAdicolor_Satin_Track_Top_Blue_JD0866_21_model_1.jpg%3Fv%3D1790766335&feedId=114294&k=64ed9b2d3c465236c14aee7997b120536ac05926",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FAdicolor_Satin_Track_Top_Blue_JD0866_21_model_1.jpg%3Fv%3D1790766335&feedId=114294&k=64ed9b2d3c465236c14aee7997b120536ac05926"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "dress",
-    "subcategory": "General Clothing",
-    "colors": [
-      "navy"
-    ],
-    "materials": [
-      "satin"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "women",
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192659&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192659&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 81,
-    "compareAtPrice": 75,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-satin-track-top-night-indigo-size-s-758124269"
-  },
-  {
-    "id": 347828038,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Pride Freestyle Woven Shorts - Yellow | Size: S",
-    "description": "Pride comes in many forms. You'll feel comfortable in these adidas shorts no matter what form you choose. Wear them with joy.Regular fitDrawcord on elastic waist100% nylon plain weaveColour blocked Pride shortsSide zip pocketsPlain weaveProduct colour: Yellow...",
-    "price": 19.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Pride_Freestyle_Woven_Shorts_-_Yellow_-_ViaductClothing_-_-_-252402.jpg%3Fv%3D1717059263&feedId=114294&k=fc864c831488c1df19fca3b92303670061fa0627",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Pride_Freestyle_Woven_Shorts_-_Yellow_-_ViaductClothing_-_-_-252402.jpg%3Fv%3D1717059263&feedId=114294&k=fc864c831488c1df19fca3b92303670061fa0627"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "yellow"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325663&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325663&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 80,
-    "compareAtPrice": 38,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-pride-freestyle-woven-shorts-yellow-size-s-347828038"
-  },
-  {
-    "id": 506312889,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Women's Premium Crochet Track Pants - Wonder White | Size: L",
-    "description": "With a nod to the sporty roots of adidas, these track pants are made from premium crochet fabric that's soft and breathable. Ribbed cuffs give them a slightly tapered fit, and the 3-Stripes down the sides echo archival style. Pair these with the matching croc...",
-    "price": 59.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FOriginals_Premium_Crochet_Track_Joggers_White_JD1080_21_model_1.jpg%3Fv%3D1790766440&feedId=114294&k=bfa1624512431c061f839366dda5ba805364eabf",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FOriginals_Premium_Crochet_Track_Joggers_White_JD1080_21_model_1.jpg%3Fv%3D1790766440&feedId=114294&k=bfa1624512431c061f839366dda5ba805364eabf"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "blazer",
-    "subcategory": "General Clothing",
-    "colors": [
-      "white"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "women",
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192660&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192660&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 79,
-    "compareAtPrice": 120,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-women-s-premium-crochet-track-pants-wonder-white-size-l-506312889"
-  },
-  {
-    "id": 381383276,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Jeans Trainers - Grey Two / Hi-Res Blue | Size: 7",
-    "description": "This '80s leisurewear look was originally designed to go with denim jeans. With a relaxed low-profile design, these shoes offer the plush feel of supple textured suede. A soft gum rubber outsole completes the distinctive retro style.Lace closureSuede upperrub...",
-    "price": 69.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FHi-Res_Blue_-_ViaductClothing_-_-_-246736.jpg%3Fv%3D1717053023&feedId=114294&k=fe9919e139b8355161320291cd315fce86d59067",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FHi-Res_Blue_-_ViaductClothing_-_-_-246736.jpg%3Fv%3D1717053023&feedId=114294&k=fe9919e139b8355161320291cd315fce86d59067"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "jeans",
-    "subcategory": "General Clothing",
-    "colors": [
-      "grey"
-    ],
-    "materials": [
-      "denim"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325665&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325665&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 78,
-    "compareAtPrice": 85,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-jeans-trainers-grey-two-hi-res-blue-size-7-381383276"
-  },
-  {
-    "id": 640533841,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Women's Graphic Sports Sweatshirt - Black | Size: XS",
-    "description": "This adidas crewneck sweatshirt lets you bring the energy of the '80s wherever you go. Made from cosy French terry fabric, it keeps you comfortable while a vibrant graphic on the chest adds a pop of retro style. The loose shape gives it a laid-back vibe that...",
-    "price": 39.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD1810_1.jpg%3Fv%3D1790769044&feedId=114294&k=063bd07cfb433b8d140b486b9b280aed9ab47b74",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD1810_1.jpg%3Fv%3D1790769044&feedId=114294&k=063bd07cfb433b8d140b486b9b280aed9ab47b74"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "hoodie",
-    "subcategory": "General Clothing",
-    "colors": [
-      "black"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "women",
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192668&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192668&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 77,
-    "compareAtPrice": 70,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-women-s-graphic-sports-sweatshirt-black-size-xs-640533841"
   },
   {
     "id": 106920050,
@@ -15423,8 +15069,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46304299824&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -15432,30 +15078,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 82,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-hamburg-suede-trainers-navy-white-106920050"
   },
   {
-    "id": 405500080,
+    "id": 758124269,
     "brand": "adidas Originals",
-    "name": "adidas Originals Trefoil Essentials Hoodie - Silver Green | Size: XS",
-    "description": "When you want to drift into leisure, slip into the familiar comfort of this adidas hoodie. Soft fleece amps up the cosiness, and classic details like ribbed cuffs and an embroidered Trefoil logo ground the look in casual sport style. With a regular fit that's...",
-    "price": 34.99,
+    "name": "adidas Originals Women's Adicolor Satin Track Top - Night Indigo | Size: S",
+    "description": "For decades, adidas track tops have brought sport to the centre of culture. This track top continues the legacy with a silky satin build and signature 3-Stripes. Pair it with jeans for a casual look or dress it up with a skirt for a night out.Product type: Tr...",
+    "price": 49.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD2400_1.jpg%3Fv%3D1790769264&feedId=114294&k=51cc2c61f2e10a90c489a087346eebacd8e6e9f9",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FAdicolor_Satin_Track_Top_Blue_JD0866_21_model_1.jpg%3Fv%3D1790766335&feedId=114294&k=64ed9b2d3c465236c14aee7997b120536ac05926",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD2400_1.jpg%3Fv%3D1790769264&feedId=114294&k=51cc2c61f2e10a90c489a087346eebacd8e6e9f9"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FAdicolor_Satin_Track_Top_Blue_JD0866_21_model_1.jpg%3Fv%3D1790766335&feedId=114294&k=64ed9b2d3c465236c14aee7997b120536ac05926"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "hoodie",
+    "category": "dress",
     "subcategory": "General Clothing",
     "colors": [
-      "green"
+      "navy"
     ],
     "materials": [
-      "silver"
+      "satin"
     ],
     "vibe": [
       "contemporary"
@@ -15470,30 +15116,31 @@ export const verifiedProducts: Product[] = [
       "all season"
     ],
     "gender": [
-      "unisex"
+      "women",
+      "men"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192670&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192659&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192670&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192659&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 75,
-    "compareAtPrice": 50,
+    "popularityScore": 81,
+    "compareAtPrice": 75,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-trefoil-essentials-hoodie-silver-green-size-xs-405500080"
+    "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-satin-track-top-night-indigo-size-s-758124269"
   },
   {
     "id": 491941404,
@@ -15539,8 +15186,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44633494691&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -15548,30 +15195,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 74,
+    "popularityScore": 80,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-hamburg-shoes-black-white-gum-491941404"
   },
   {
-    "id": 455832937,
+    "id": 506312889,
     "brand": "adidas Originals",
-    "name": "adidas Originals Essentials Trefoil Waffle Shorts - Silver Green | Size: XS",
-    "description": "Comfort meets style in these adidas shorts. The doubleknit fabric provides lightweight breathability for kicking back at home or strolling around town. With a regular fit that's relaxed but not loose, these shorts move with you for all-day ease. Pair them wit...",
-    "price": 24.99,
+    "name": "adidas Originals Women's Premium Crochet Track Pants - Wonder White | Size: L",
+    "description": "With a nod to the sporty roots of adidas, these track pants are made from premium crochet fabric that's soft and breathable. Ribbed cuffs give them a slightly tapered fit, and the 3-Stripes down the sides echo archival style. Pair these with the matching croc...",
+    "price": 59.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FEssentials_Trefoil_Waffle_Shorts_Green_JD2450_21_model.jpg%3Fv%3D1790777713&feedId=114294&k=397b4ef71f9d68de59f622c0f2aaba299bceb490",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FOriginals_Premium_Crochet_Track_Joggers_White_JD1080_21_model_1.jpg%3Fv%3D1790766440&feedId=114294&k=bfa1624512431c061f839366dda5ba805364eabf",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FEssentials_Trefoil_Waffle_Shorts_Green_JD2450_21_model.jpg%3Fv%3D1790777713&feedId=114294&k=397b4ef71f9d68de59f622c0f2aaba299bceb490"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FOriginals_Premium_Crochet_Track_Joggers_White_JD1080_21_model_1.jpg%3Fv%3D1790766440&feedId=114294&k=bfa1624512431c061f839366dda5ba805364eabf"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
+    "category": "blazer",
     "subcategory": "General Clothing",
     "colors": [
-      "green"
+      "white"
     ],
     "materials": [
-      "silver"
+      "mixed material"
     ],
     "vibe": [
       "contemporary"
@@ -15583,33 +15230,34 @@ export const verifiedProducts: Product[] = [
       "everyday"
     ],
     "season": [
-      "winter"
+      "all season"
     ],
     "gender": [
-      "unisex"
+      "women",
+      "men"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192673&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192660&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192673&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192660&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
-    "compareAtPrice": 40,
+    "popularityScore": 79,
+    "compareAtPrice": 120,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-essentials-trefoil-waffle-shorts-silver-green-size-xs-455832937"
+    "productSlug": "adidas-originals-adidas-originals-women-s-premium-crochet-track-pants-wonder-white-size-l-506312889"
   },
   {
     "id": 542274261,
@@ -15655,8 +15303,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44633494692&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -15664,24 +15312,24 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 78,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-hamburg-shoes-black-white-gum-542274261"
   },
   {
-    "id": 472610556,
+    "id": 640533841,
     "brand": "adidas Originals",
-    "name": "adidas Originals Trefoil Essentials Woven Cargo Pants - Black | Size: XS",
-    "description": "Wherever the day takes you, these adidas cargo pants are ready for the journey. Multiple pockets keep essentials close, and the smooth plain-weave build provides all-day comfort. A small Trefoil on one pocket signs off the look, connecting you to decades of a...",
-    "price": 34.99,
+    "name": "adidas Originals Women's Graphic Sports Sweatshirt - Black | Size: XS",
+    "description": "This adidas crewneck sweatshirt lets you bring the energy of the '80s wherever you go. Made from cosy French terry fabric, it keeps you comfortable while a vibrant graphic on the chest adds a pop of retro style. The loose shape gives it a laid-back vibe that...",
+    "price": 39.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD2453_21_model_1.jpg%3Fv%3D1790777831&feedId=114294&k=b79eebf53bc8307fed6c1bfed4ef70d534027c39",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD1810_1.jpg%3Fv%3D1790769044&feedId=114294&k=063bd07cfb433b8d140b486b9b280aed9ab47b74",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD2453_21_model_1.jpg%3Fv%3D1790777831&feedId=114294&k=b79eebf53bc8307fed6c1bfed4ef70d534027c39"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD1810_1.jpg%3Fv%3D1790769044&feedId=114294&k=063bd07cfb433b8d140b486b9b280aed9ab47b74"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
+    "category": "hoodie",
     "subcategory": "General Clothing",
     "colors": [
       "black"
@@ -15702,30 +15350,147 @@ export const verifiedProducts: Product[] = [
       "all season"
     ],
     "gender": [
-      "unisex"
+      "women",
+      "men"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192674&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192668&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192674&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192668&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
-    "compareAtPrice": 60,
+    "popularityScore": 77,
+    "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-trefoil-essentials-woven-cargo-pants-black-size-xs-472610556"
+    "productSlug": "adidas-originals-adidas-originals-women-s-graphic-sports-sweatshirt-black-size-xs-640533841"
+  },
+  {
+    "id": 405500080,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Trefoil Essentials Hoodie - Silver Green | Size: XS",
+    "description": "When you want to drift into leisure, slip into the familiar comfort of this adidas hoodie. Soft fleece amps up the cosiness, and classic details like ribbed cuffs and an embroidered Trefoil logo ground the look in casual sport style. With a regular fit that's...",
+    "price": 34.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD2400_1.jpg%3Fv%3D1790769264&feedId=114294&k=51cc2c61f2e10a90c489a087346eebacd8e6e9f9",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD2400_1.jpg%3Fv%3D1790769264&feedId=114294&k=51cc2c61f2e10a90c489a087346eebacd8e6e9f9"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "hoodie",
+    "subcategory": "General Clothing",
+    "colors": [
+      "green"
+    ],
+    "materials": [
+      "silver"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192670&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192670&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 76,
+    "compareAtPrice": 50,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-trefoil-essentials-hoodie-silver-green-size-xs-405500080"
+  },
+  {
+    "id": 455832937,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Essentials Trefoil Waffle Shorts - Silver Green | Size: XS",
+    "description": "Comfort meets style in these adidas shorts. The doubleknit fabric provides lightweight breathability for kicking back at home or strolling around town. With a regular fit that's relaxed but not loose, these shorts move with you for all-day ease. Pair them wit...",
+    "price": 24.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FEssentials_Trefoil_Waffle_Shorts_Green_JD2450_21_model.jpg%3Fv%3D1790777713&feedId=114294&k=397b4ef71f9d68de59f622c0f2aaba299bceb490",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FEssentials_Trefoil_Waffle_Shorts_Green_JD2450_21_model.jpg%3Fv%3D1790777713&feedId=114294&k=397b4ef71f9d68de59f622c0f2aaba299bceb490"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "green"
+    ],
+    "materials": [
+      "silver"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "winter"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192673&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192673&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 75,
+    "compareAtPrice": 40,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-essentials-trefoil-waffle-shorts-silver-green-size-xs-455832937"
   },
   {
     "id": 525496642,
@@ -15771,8 +15536,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44633494693&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -15780,24 +15545,24 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 74,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-hamburg-shoes-black-white-gum-525496642"
   },
   {
-    "id": 489388175,
+    "id": 472610556,
     "brand": "adidas Originals",
-    "name": "adidas Originals Star Wheel T-Shirt (Unisex) - Black | Size: S",
-    "description": "The Star Wheel T-shirt refreshes adidas history with minimalist graphics for a modern touch. A classic fit and familiar materials give this skateboarding staple a creative twist. This item was designed using UNITEFIT, an all-gender fit system created for a sp...",
-    "price": 19.99,
+    "name": "adidas Originals Trefoil Essentials Woven Cargo Pants - Black | Size: XS",
+    "description": "Wherever the day takes you, these adidas cargo pants are ready for the journey. Multiple pockets keep essentials close, and the smooth plain-weave build provides all-day comfort. A small Trefoil on one pocket signs off the look, connecting you to decades of a...",
+    "price": 34.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FStar_Wheel_T-shirt_Uniseks_Zwart_JD2837_42_detail.jpg%3Fv%3D1790778091&feedId=114294&k=fe1ccf8291e73afbccbf401a02f52a42c6d00021",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD2453_21_model_1.jpg%3Fv%3D1790777831&feedId=114294&k=b79eebf53bc8307fed6c1bfed4ef70d534027c39",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FStar_Wheel_T-shirt_Uniseks_Zwart_JD2837_42_detail.jpg%3Fv%3D1790778091&feedId=114294&k=fe1ccf8291e73afbccbf401a02f52a42c6d00021"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJD2453_21_model_1.jpg%3Fv%3D1790777831&feedId=114294&k=b79eebf53bc8307fed6c1bfed4ef70d534027c39"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
+    "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
       "black"
@@ -15823,25 +15588,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192675&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192674&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192675&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192674&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
-    "compareAtPrice": 30,
+    "popularityScore": 73,
+    "compareAtPrice": 60,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-star-wheel-t-shirt-unisex-black-size-s-489388175"
+    "productSlug": "adidas-originals-adidas-originals-trefoil-essentials-woven-cargo-pants-black-size-xs-472610556"
   },
   {
     "id": 424830928,
@@ -15887,8 +15652,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44633494695&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -15896,27 +15661,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 72,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-hamburg-shoes-black-white-gum-424830928"
   },
   {
-    "id": 506165794,
+    "id": 489388175,
     "brand": "adidas Originals",
-    "name": "adidas Originals Premium Essentials Tee - Alumina | Size: S",
-    "description": "The name says it all. This Premium Essentials tee from adidas is crafted from soft, single jersey fabric with a loose, relaxed fit. Perfect for laid-back days or nights out, it pairs just as well with joggers as it does with jeans. A small Trefoil on the ches...",
-    "price": 24.99,
+    "name": "adidas Originals Star Wheel T-Shirt (Unisex) - Black | Size: S",
+    "description": "The Star Wheel T-shirt refreshes adidas history with minimalist graphics for a modern touch. A classic fit and familiar materials give this skateboarding staple a creative twist. This item was designed using UNITEFIT, an all-gender fit system created for a sp...",
+    "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPremium_Essentials_Tee_Beige_JD3277_01_laydown.jpg%3Fv%3D1790778252&feedId=114294&k=68177d1e226d052a943a6105c0e7788c1eee686c",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FStar_Wheel_T-shirt_Uniseks_Zwart_JD2837_42_detail.jpg%3Fv%3D1790778091&feedId=114294&k=fe1ccf8291e73afbccbf401a02f52a42c6d00021",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPremium_Essentials_Tee_Beige_JD3277_01_laydown.jpg%3Fv%3D1790778252&feedId=114294&k=68177d1e226d052a943a6105c0e7788c1eee686c"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FStar_Wheel_T-shirt_Uniseks_Zwart_JD2837_42_detail.jpg%3Fv%3D1790778091&feedId=114294&k=fe1ccf8291e73afbccbf401a02f52a42c6d00021"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "tshirt",
     "subcategory": "General Clothing",
     "colors": [
-      "beige"
+      "black"
     ],
     "materials": [
       "mixed material"
@@ -15939,25 +15704,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192676&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192675&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192676&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192675&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
-    "compareAtPrice": 35,
+    "popularityScore": 71,
+    "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-premium-essentials-tee-alumina-size-s-506165794"
+    "productSlug": "adidas-originals-adidas-originals-star-wheel-t-shirt-unisex-black-size-s-489388175"
   },
   {
     "id": 648839442,
@@ -16003,8 +15768,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325689&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -16012,10 +15777,126 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
+    "popularityScore": 70,
     "compareAtPrice": 125,
     "brandSlug": "nike",
     "productSlug": "nike-nike-air-full-zip-fleece-varsity-tracksuit-navy-size-s-648839442"
+  },
+  {
+    "id": 506165794,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Premium Essentials Tee - Alumina | Size: S",
+    "description": "The name says it all. This Premium Essentials tee from adidas is crafted from soft, single jersey fabric with a loose, relaxed fit. Perfect for laid-back days or nights out, it pairs just as well with joggers as it does with jeans. A small Trefoil on the ches...",
+    "price": 24.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPremium_Essentials_Tee_Beige_JD3277_01_laydown.jpg%3Fv%3D1790778252&feedId=114294&k=68177d1e226d052a943a6105c0e7788c1eee686c",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPremium_Essentials_Tee_Beige_JD3277_01_laydown.jpg%3Fv%3D1790778252&feedId=114294&k=68177d1e226d052a943a6105c0e7788c1eee686c"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "beige"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192676&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192676&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 99,
+    "compareAtPrice": 35,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-premium-essentials-tee-alumina-size-s-506165794"
+  },
+  {
+    "id": 749358061,
+    "brand": "Nike",
+    "name": "Nike Air Full Zip Fleece Varsity Tracksuit - Black | Size: XL",
+    "description": "Straight from the court and into your casual selection, this heather grey hoody is a warming mid-layer from Nike. Ready to move between seasons with ease, the ‘AIR’ branded jersey is fastened with a full-length zipper; while its cuffs are completed with strip...",
+    "price": 89.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FNike_Air_Full_Zip_Fleece_Varsity_Tracksuit_-_Black_-_ViaductClothing_-_-_-295047.jpg%3Fv%3D1717102012&feedId=114294&k=955d64dee9acfa6cbf4b4cef7ab95867e0ce5e76",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FNike_Air_Full_Zip_Fleece_Varsity_Tracksuit_-_Black_-_ViaductClothing_-_-_-295047.jpg%3Fv%3D1717102012&feedId=114294&k=955d64dee9acfa6cbf4b4cef7ab95867e0ce5e76"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "blazer",
+    "subcategory": "General Clothing",
+    "colors": [
+      "black"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "winter"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325693&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325693&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 98,
+    "compareAtPrice": 125,
+    "brandSlug": "nike",
+    "productSlug": "nike-nike-air-full-zip-fleece-varsity-tracksuit-black-size-xl-749358061"
   },
   {
     "id": 522943413,
@@ -16061,8 +15942,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192677&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -16070,7 +15951,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
+    "popularityScore": 97,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-premium-essentials-crew-sweatshirt-alumina-size-m-522943413"
@@ -16119,8 +16000,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44668304091&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -16128,68 +16009,10 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 96,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-3-stripe-swim-short-chalk-coral-size-s-271762342"
-  },
-  {
-    "id": 581581871,
-    "brand": "adidas Originals",
-    "name": "adidas Originals 3 Stripe Swim Short - Black | Size: XS",
-    "description": "You can’t get more classic than adidas’ triple-striped swim shorts. This pair is crafted from jet-black Primegreen — a lightweight recycled nylon material — and, in the German brand’s signature sporty style, accented with outseam tape and a contrasting Trefoi...",
-    "price": 17.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_3_Stripe_Swim_Short_-_Black_-_ViaductClothing_-_-_-228268.jpg%3Fv%3D1717029885&feedId=114294&k=e4f4fbbcf4dccba0c6baf39b2773ea25b1e54c9a",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_3_Stripe_Swim_Short_-_Black_-_ViaductClothing_-_-_-228268.jpg%3Fv%3D1717029885&feedId=114294&k=e4f4fbbcf4dccba0c6baf39b2773ea25b1e54c9a"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "black"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325699&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325699&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 93,
-    "compareAtPrice": 30,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-3-stripe-swim-short-black-size-xs-581581871"
   },
   {
     "id": 539721032,
@@ -16235,8 +16058,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192678&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -16244,7 +16067,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 95,
     "compareAtPrice": 40,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-premium-essentials-shorts-shadow-olive-size-s-539721032"
@@ -16293,8 +16116,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325709&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -16302,7 +16125,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 91,
+    "popularityScore": 94,
     "compareAtPrice": 23,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adv-adventure-t-shirt-white-size-xs-175800437"
@@ -16351,8 +16174,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192679&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -16360,7 +16183,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 90,
+    "popularityScore": 93,
     "compareAtPrice": 130,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-premium-cardigan-off-white-size-l-556498651"
@@ -16409,8 +16232,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325711&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -16418,68 +16241,10 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 89,
+    "popularityScore": 92,
     "compareAtPrice": 23,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adv-adventure-t-shirt-white-size-s-640395152"
-  },
-  {
-    "id": 394415777,
-    "brand": "Kappa",
-    "name": "Kappa Risano Smock Jacket - Black/Green | Size: XL",
-    "description": "The Risano Jacket is from out Kaps collection, with it's simply design you need to have this in your wardrobe.Kappa logo tape to both sleevesMesh linedCut and sew contrast panel detail10% elastane 90% polyesterProduct Colour: Black / GreenProduct Code: 304RVB...",
-    "price": 29.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGreen_-_ViaductClothing_-_-_-293100.jpg%3Fv%3D1717099468&feedId=114294&k=4c31d710d5f0e9f2a2426f66431c617fa8861aec",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGreen_-_ViaductClothing_-_-_-293100.jpg%3Fv%3D1717099468&feedId=114294&k=4c31d710d5f0e9f2a2426f66431c617fa8861aec"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "blazer",
-    "subcategory": "General Clothing",
-    "colors": [
-      "black"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325723&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325723&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 88,
-    "compareAtPrice": 75,
-    "brandSlug": "kappa",
-    "productSlug": "kappa-kappa-risano-smock-jacket-black-green-size-xl-394415777"
   },
   {
     "id": 44130935,
@@ -16525,8 +16290,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192680&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -16534,30 +16299,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 87,
+    "popularityScore": 91,
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-premium-shorts-collegiate-green-size-s-44130935"
   },
   {
-    "id": 226639587,
-    "brand": "Reebok",
-    "name": "Reebok Classics Foundation Crossbody Bag - Beige | Size: One Size",
-    "description": "Keep your essentials close with this comfortable crossbody bag. Two front pockets and an inner zip pocket let you separate and organize your things. The strap adjusts so you can wear it tight or loose.100% cotton twill6 LZip main compartmentsTwo front pocketI...",
-    "price": 11.99,
+    "id": 394415777,
+    "brand": "Kappa",
+    "name": "Kappa Risano Smock Jacket - Black/Green | Size: XL",
+    "description": "The Risano Jacket is from out Kaps collection, with it's simply design you need to have this in your wardrobe.Kappa logo tape to both sleevesMesh linedCut and sew contrast panel detail10% elastane 90% polyesterProduct Colour: Black / GreenProduct Code: 304RVB...",
+    "price": 29.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FReebok_Classics_Foundation_Crossbody_Bag_-_Beige_-_ViaductClothing_-_-_-297367.jpg%3Fv%3D1717104902&feedId=114294&k=85bfad9712a940451a59b6b00d86fed8824e04cd",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGreen_-_ViaductClothing_-_-_-293100.jpg%3Fv%3D1717099468&feedId=114294&k=4c31d710d5f0e9f2a2426f66431c617fa8861aec",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FReebok_Classics_Foundation_Crossbody_Bag_-_Beige_-_ViaductClothing_-_-_-297367.jpg%3Fv%3D1717104902&feedId=114294&k=85bfad9712a940451a59b6b00d86fed8824e04cd"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGreen_-_ViaductClothing_-_-_-293100.jpg%3Fv%3D1717099468&feedId=114294&k=4c31d710d5f0e9f2a2426f66431c617fa8861aec"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "bag",
+    "category": "blazer",
     "subcategory": "General Clothing",
     "colors": [
-      "beige"
+      "black"
     ],
     "materials": [
-      "cotton"
+      "mixed material"
     ],
     "vibe": [
       "contemporary"
@@ -16572,30 +16337,30 @@ export const verifiedProducts: Product[] = [
       "all season"
     ],
     "gender": [
-      "men"
+      "unisex"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325729&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325723&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325729&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325723&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 86,
-    "compareAtPrice": 25,
-    "brandSlug": "reebok",
-    "productSlug": "reebok-reebok-classics-foundation-crossbody-bag-beige-size-one-size-226639587"
+    "popularityScore": 90,
+    "compareAtPrice": 75,
+    "brandSlug": "kappa",
+    "productSlug": "kappa-kappa-risano-smock-jacket-black-green-size-xl-394415777"
   },
   {
     "id": 77686173,
@@ -16641,8 +16406,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192682&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -16650,30 +16415,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 85,
+    "popularityScore": 89,
     "compareAtPrice": 40,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-8-inch-graphic-swim-shorts-cobalt-blue-size-2xl-77686173"
   },
   {
-    "id": 394562872,
-    "brand": "Adidas",
-    "name": "adidas Terrex Insulation Puffer Jacket - Orange | Size: S",
-    "description": "The route is on, the weather changes. With this foldable and durable jacket, you are safe from raid and rapid changes in weather. It can be used as an outer layer, as it is ultra stretchable.Long sleevesZip front pocketsHeat and cooling zones for comfortFitte...",
-    "price": 59.99,
+    "id": 226639587,
+    "brand": "Reebok",
+    "name": "Reebok Classics Foundation Crossbody Bag - Beige | Size: One Size",
+    "description": "Keep your essentials close with this comfortable crossbody bag. Two front pockets and an inner zip pocket let you separate and organize your things. The strap adjusts so you can wear it tight or loose.100% cotton twill6 LZip main compartmentsTwo front pocketI...",
+    "price": 11.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Terrex_Insulation_Puffer_Jacket_-_Orange_-_ViaductClothing_-_-_-286133.jpg%3Fv%3D1739893484&feedId=114294&k=dd6c7d5516a64fc7cc41f395d9348686cc71cc10",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FReebok_Classics_Foundation_Crossbody_Bag_-_Beige_-_ViaductClothing_-_-_-297367.jpg%3Fv%3D1717104902&feedId=114294&k=85bfad9712a940451a59b6b00d86fed8824e04cd",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Terrex_Insulation_Puffer_Jacket_-_Orange_-_ViaductClothing_-_-_-286133.jpg%3Fv%3D1739893484&feedId=114294&k=dd6c7d5516a64fc7cc41f395d9348686cc71cc10"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FReebok_Classics_Foundation_Crossbody_Bag_-_Beige_-_ViaductClothing_-_-_-297367.jpg%3Fv%3D1717104902&feedId=114294&k=85bfad9712a940451a59b6b00d86fed8824e04cd"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "blazer",
+    "category": "bag",
     "subcategory": "General Clothing",
     "colors": [
-      "orange"
+      "beige"
     ],
     "materials": [
-      "mixed material"
+      "cotton"
     ],
     "vibe": [
       "contemporary"
@@ -16688,30 +16453,30 @@ export const verifiedProducts: Product[] = [
       "all season"
     ],
     "gender": [
-      "unisex"
+      "men"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325733&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325729&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325733&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325729&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
-    "compareAtPrice": 130,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-terrex-insulation-puffer-jacket-orange-size-s-394562872"
+    "popularityScore": 88,
+    "compareAtPrice": 25,
+    "brandSlug": "reebok",
+    "productSlug": "reebok-reebok-classics-foundation-crossbody-bag-beige-size-one-size-226639587"
   },
   {
     "id": 760242840,
@@ -16758,8 +16523,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192685&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -16767,30 +16532,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
+    "popularityScore": 87,
     "compareAtPrice": 28,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-3-stripes-tee-collegiate-green-size-2xs-760242840"
   },
   {
-    "id": 709245737,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Tolima-02 Tracksuit Bottoms - Black / Silver | Size: XS",
-    "description": "You'll keep winning your street style game in these adidas track pants. The metallic details make sure of it. A late '90s fashion influence gives you the confidence you need to return that smile at the coffee shop. Adjust the cuffs and elastic waist to stay c...",
-    "price": 19.99,
+    "id": 394562872,
+    "brand": "Adidas",
+    "name": "adidas Terrex Insulation Puffer Jacket - Orange | Size: S",
+    "description": "The route is on, the weather changes. With this foldable and durable jacket, you are safe from raid and rapid changes in weather. It can be used as an outer layer, as it is ultra stretchable.Long sleevesZip front pocketsHeat and cooling zones for comfortFitte...",
+    "price": 59.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FSilver_-_ViaductClothing_-_-_-264632.jpg%3Fv%3D1717069669&feedId=114294&k=716468611e5187ab0842eec6ed5a743774176a6b",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Terrex_Insulation_Puffer_Jacket_-_Orange_-_ViaductClothing_-_-_-286133.jpg%3Fv%3D1739893484&feedId=114294&k=dd6c7d5516a64fc7cc41f395d9348686cc71cc10",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FSilver_-_ViaductClothing_-_-_-264632.jpg%3Fv%3D1717069669&feedId=114294&k=716468611e5187ab0842eec6ed5a743774176a6b"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Terrex_Insulation_Puffer_Jacket_-_Orange_-_ViaductClothing_-_-_-286133.jpg%3Fv%3D1739893484&feedId=114294&k=dd6c7d5516a64fc7cc41f395d9348686cc71cc10"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "blazer",
     "subcategory": "General Clothing",
     "colors": [
-      "black"
+      "orange"
     ],
     "materials": [
-      "silver"
+      "mixed material"
     ],
     "vibe": [
       "contemporary"
@@ -16810,25 +16575,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46248282749&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325733&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46248282749&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325733&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 82,
-    "compareAtPrice": 65,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-tolima-02-tracksuit-bottoms-black-silver-size-xs-709245737"
+    "popularityScore": 86,
+    "compareAtPrice": 130,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-terrex-insulation-puffer-jacket-orange-size-s-394562872"
   },
   {
     "id": 10575697,
@@ -16875,8 +16640,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192686&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -16884,30 +16649,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
+    "popularityScore": 85,
     "compareAtPrice": 28,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-3-stripes-tee-collegiate-green-size-s-10575697"
   },
   {
-    "id": 461673348,
+    "id": 709245737,
     "brand": "adidas Originals",
-    "name": "adidas Originals Tolima-02 Track Pants - Black / Gold | Size: XS",
+    "name": "adidas Originals Tolima-02 Tracksuit Bottoms - Black / Silver | Size: XS",
     "description": "You'll keep winning your street style game in these adidas track pants. The metallic details make sure of it. A late '90s fashion influence gives you the confidence you need to return that smile at the coffee shop. Adjust the cuffs and elastic waist to stay c...",
     "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGold_-_ViaductClothing_-_-_-264513.jpg%3Fv%3D1717069566&feedId=114294&k=e88efe7a7170edfe6f4f7742264c1116bcc79a02",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FSilver_-_ViaductClothing_-_-_-264632.jpg%3Fv%3D1717069669&feedId=114294&k=716468611e5187ab0842eec6ed5a743774176a6b",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGold_-_ViaductClothing_-_-_-264513.jpg%3Fv%3D1717069566&feedId=114294&k=e88efe7a7170edfe6f4f7742264c1116bcc79a02"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FSilver_-_ViaductClothing_-_-_-264632.jpg%3Fv%3D1717069669&feedId=114294&k=716468611e5187ab0842eec6ed5a743774176a6b"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
+    "category": "blazer",
     "subcategory": "General Clothing",
     "colors": [
       "black"
     ],
     "materials": [
-      "gold"
+      "silver"
     ],
     "vibe": [
       "contemporary"
@@ -16927,83 +16692,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325737&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46248282749&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325737&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46248282749&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 80,
+    "popularityScore": 84,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-tolima-02-track-pants-black-gold-size-xs-461673348"
-  },
-  {
-    "id": 428956753,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Lock Up Ripstop Shorts - Yellow | Size: S",
-    "description": "Turns out the '70s are alive and well. Some might even say thriving. The adidas Shorts bring archival inspiration into the present, putting fresh energy onto the streets.Regular fitElastic waist with drawcord100% polyester ripstopCasual ripstop shortsFront po...",
-    "price": 29.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Lock_Up_Ripstop_Shorts_-_Yellow_-_ViaductClothing_-_-_-247390.jpg%3Fv%3D1717053806&feedId=114294&k=ffab28e643d698e5acf4e9af173465e4294b06cb",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Lock_Up_Ripstop_Shorts_-_Yellow_-_ViaductClothing_-_-_-247390.jpg%3Fv%3D1717053806&feedId=114294&k=ffab28e643d698e5acf4e9af173465e4294b06cb"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "yellow"
-    ],
-    "materials": [
-      "polyester"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325741&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325741&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 79,
-    "compareAtPrice": 45,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-lock-up-ripstop-shorts-yellow-size-s-428956753"
+    "productSlug": "adidas-originals-adidas-originals-tolima-02-tracksuit-bottoms-black-silver-size-xs-709245737"
   },
   {
     "id": 793798078,
@@ -17050,8 +16757,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192687&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -17059,30 +16766,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 78,
+    "popularityScore": 83,
     "compareAtPrice": 40,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-flared-leggings-trace-brown-size-s-793798078"
   },
   {
-    "id": 395401515,
-    "brand": "Adidas",
-    "name": "adidas Terrex Explore Knit Joggers - Green | Size: XS",
-    "description": "A way to keep your love for the greater outdoors is by adding new gear for the extra summit-flex. This adidas Terrex pant is the stretchy alternative to what is out there, featuring brushed-knit for freedom of movement, drawcord-adjustable waist, and elastic...",
-    "price": 24.99,
+    "id": 461673348,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Tolima-02 Track Pants - Black / Gold | Size: XS",
+    "description": "You'll keep winning your street style game in these adidas track pants. The metallic details make sure of it. A late '90s fashion influence gives you the confidence you need to return that smile at the coffee shop. Adjust the cuffs and elastic waist to stay c...",
+    "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fc9c6886d-e356-4672-be7b-e19ac956610c_1.jpg%3Fv%3D1739894908&feedId=114294&k=5fd21d06c03b6c75f64fb47b54574039f451cb87",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGold_-_ViaductClothing_-_-_-264513.jpg%3Fv%3D1717069566&feedId=114294&k=e88efe7a7170edfe6f4f7742264c1116bcc79a02",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fc9c6886d-e356-4672-be7b-e19ac956610c_1.jpg%3Fv%3D1739894908&feedId=114294&k=5fd21d06c03b6c75f64fb47b54574039f451cb87"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGold_-_ViaductClothing_-_-_-264513.jpg%3Fv%3D1717069566&feedId=114294&k=e88efe7a7170edfe6f4f7742264c1116bcc79a02"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "hoodie",
+    "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "green"
+      "black"
     ],
     "materials": [
-      "mixed material"
+      "gold"
     ],
     "vibe": [
       "contemporary"
@@ -17094,33 +16801,33 @@ export const verifiedProducts: Product[] = [
       "everyday"
     ],
     "season": [
-      "winter"
+      "all season"
     ],
     "gender": [
-      "men"
+      "unisex"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325743&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325737&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325743&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325737&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 77,
-    "compareAtPrice": 70,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-terrex-explore-knit-joggers-green-size-xs-395401515"
+    "popularityScore": 82,
+    "compareAtPrice": 65,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-tolima-02-track-pants-black-gold-size-xs-461673348"
   },
   {
     "id": 760095745,
@@ -17167,8 +16874,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192691&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -17176,30 +16883,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 81,
     "compareAtPrice": 33,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-3-stripes-long-sleeve-crop-t-shirt-black-size-xl-760095745"
   },
   {
-    "id": 294735801,
-    "brand": "Under Armour",
-    "name": "Under Armour UA Rival Terry AMP Joggers Pants - Black/Pink | Size: XS",
-    "description": "If you want to stay comfy, warmed-up, and ready before the game—or after—this is what you wear. We call it \"Rival Terry.\" You can just call it your new favorite.French Terry has a smooth outer layer & a warm, soft inner layerMaterial wicks sweat & dries reall...",
+    "id": 428956753,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Lock Up Ripstop Shorts - Yellow | Size: S",
+    "description": "Turns out the '70s are alive and well. Some might even say thriving. The adidas Shorts bring archival inspiration into the present, putting fresh energy onto the streets.Regular fitElastic waist with drawcord100% polyester ripstopCasual ripstop shortsFront po...",
     "price": 29.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPink_-_ViaductClothing_-_-_-300474.jpg%3Fv%3D1717108947&feedId=114294&k=542e2aff4231f1ae64ef49bbcb74d60a32dae212",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Lock_Up_Ripstop_Shorts_-_Yellow_-_ViaductClothing_-_-_-247390.jpg%3Fv%3D1717053806&feedId=114294&k=ffab28e643d698e5acf4e9af173465e4294b06cb",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPink_-_ViaductClothing_-_-_-300474.jpg%3Fv%3D1717108947&feedId=114294&k=542e2aff4231f1ae64ef49bbcb74d60a32dae212"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Lock_Up_Ripstop_Shorts_-_Yellow_-_ViaductClothing_-_-_-247390.jpg%3Fv%3D1717053806&feedId=114294&k=ffab28e643d698e5acf4e9af173465e4294b06cb"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "black"
+      "yellow"
     ],
     "materials": [
-      "mixed material"
+      "polyester"
     ],
     "vibe": [
       "contemporary"
@@ -17219,25 +16926,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325749&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325741&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325749&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325741&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 75,
-    "compareAtPrice": 60,
-    "brandSlug": "under-armour",
-    "productSlug": "under-armour-under-armour-ua-rival-terry-amp-joggers-pants-black-pink-size-xs-294735801"
+    "popularityScore": 80,
+    "compareAtPrice": 45,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-lock-up-ripstop-shorts-yellow-size-s-428956753"
   },
   {
     "id": 709762888,
@@ -17284,8 +16991,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192692&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -17293,27 +17000,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 74,
+    "popularityScore": 79,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-3-stripes-bodysuit-better-scarlet-size-s-709762888"
   },
   {
-    "id": 81600576,
-    "brand": "Under Armour",
-    "name": "Under Armour UA Rival Terry AMP Joggers Pants - Black/Pink | Size: S",
-    "description": "If you want to stay comfy, warmed-up, and ready before the game—or after—this is what you wear. We call it \"Rival Terry.\" You can just call it your new favorite.French Terry has a smooth outer layer & a warm, soft inner layerMaterial wicks sweat & dries reall...",
-    "price": 29.99,
+    "id": 395401515,
+    "brand": "Adidas",
+    "name": "adidas Terrex Explore Knit Joggers - Green | Size: XS",
+    "description": "A way to keep your love for the greater outdoors is by adding new gear for the extra summit-flex. This adidas Terrex pant is the stretchy alternative to what is out there, featuring brushed-knit for freedom of movement, drawcord-adjustable waist, and elastic...",
+    "price": 24.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPink_-_ViaductClothing_-_-_-300474.jpg%3Fv%3D1717108947&feedId=114294&k=542e2aff4231f1ae64ef49bbcb74d60a32dae212",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fc9c6886d-e356-4672-be7b-e19ac956610c_1.jpg%3Fv%3D1739894908&feedId=114294&k=5fd21d06c03b6c75f64fb47b54574039f451cb87",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPink_-_ViaductClothing_-_-_-300474.jpg%3Fv%3D1717108947&feedId=114294&k=542e2aff4231f1ae64ef49bbcb74d60a32dae212"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fc9c6886d-e356-4672-be7b-e19ac956610c_1.jpg%3Fv%3D1739894908&feedId=114294&k=5fd21d06c03b6c75f64fb47b54574039f451cb87"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
+    "category": "hoodie",
     "subcategory": "General Clothing",
     "colors": [
-      "black"
+      "green"
     ],
     "materials": [
       "mixed material"
@@ -17328,33 +17035,33 @@ export const verifiedProducts: Product[] = [
       "everyday"
     ],
     "season": [
-      "all season"
+      "winter"
     ],
     "gender": [
-      "unisex"
+      "men"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44404632583&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325743&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44404632583&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325743&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
-    "compareAtPrice": 60,
-    "brandSlug": "under-armour",
-    "productSlug": "under-armour-under-armour-ua-rival-terry-amp-joggers-pants-black-pink-size-s-81600576"
+    "popularityScore": 78,
+    "compareAtPrice": 70,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-terrex-explore-knit-joggers-green-size-xs-395401515"
   },
   {
     "id": 10428602,
@@ -17400,8 +17107,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192694&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -17409,27 +17116,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 77,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-future-icons-3-stripes-woven-pants-groen-size-m-10428602"
   },
   {
-    "id": 496214324,
+    "id": 294735801,
     "brand": "Under Armour",
-    "name": "Under Armour Rival Fleece Signature Joggers - Blue | Size: S",
-    "description": "This gear keeps you warmed up and ready for pretty much everything you do—it's light, comfy, and super-soft on the inside.Ultra-soft, mid-weight cotton-blend fleece with brushed interior for extra warmthEncased elastic waistband with external drawcordOpen han...",
+    "name": "Under Armour UA Rival Terry AMP Joggers Pants - Black/Pink | Size: XS",
+    "description": "If you want to stay comfy, warmed-up, and ready before the game—or after—this is what you wear. We call it \"Rival Terry.\" You can just call it your new favorite.French Terry has a smooth outer layer & a warm, soft inner layerMaterial wicks sweat & dries reall...",
     "price": 29.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Rival_Fleece_Signature_Joggers_-_Blue_-_ViaductClothing_-_-_-300122.jpg%3Fv%3D1717108517&feedId=114294&k=b8c4e557c5a7c10c0ec36796ffea1f985ebee970",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPink_-_ViaductClothing_-_-_-300474.jpg%3Fv%3D1717108947&feedId=114294&k=542e2aff4231f1ae64ef49bbcb74d60a32dae212",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Rival_Fleece_Signature_Joggers_-_Blue_-_ViaductClothing_-_-_-300122.jpg%3Fv%3D1717108517&feedId=114294&k=b8c4e557c5a7c10c0ec36796ffea1f985ebee970"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPink_-_ViaductClothing_-_-_-300474.jpg%3Fv%3D1717108947&feedId=114294&k=542e2aff4231f1ae64ef49bbcb74d60a32dae212"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
+    "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "blue"
+      "black"
     ],
     "materials": [
       "mixed material"
@@ -17452,25 +17159,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325751&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325749&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325751&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325749&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
-    "compareAtPrice": 45,
+    "popularityScore": 76,
+    "compareAtPrice": 60,
     "brandSlug": "under-armour",
-    "productSlug": "under-armour-under-armour-rival-fleece-signature-joggers-blue-size-s-496214324"
+    "productSlug": "under-armour-under-armour-ua-rival-terry-amp-joggers-pants-black-pink-size-xs-294735801"
   },
   {
     "id": 27206221,
@@ -17516,8 +17223,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192695&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -17525,27 +17232,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 75,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-future-icons-3-stripes-woven-pants-groen-size-2xl-27206221"
   },
   {
-    "id": 429103848,
+    "id": 81600576,
     "brand": "Under Armour",
-    "name": "Under Armour Men's UA DNA Hoodie - Blue | Size: S",
-    "description": "Every detail—from the ribbed panels for mobility to the stay-put bungee drawcords—was thought-out, considered, tested, and proven. What you get is simply the best hoodie you've ever put on.Grid-textured, 2-layer fleece with brushed interior is extremely warm...",
-    "price": 59.99,
+    "name": "Under Armour UA Rival Terry AMP Joggers Pants - Black/Pink | Size: S",
+    "description": "If you want to stay comfy, warmed-up, and ready before the game—or after—this is what you wear. We call it \"Rival Terry.\" You can just call it your new favorite.French Terry has a smooth outer layer & a warm, soft inner layerMaterial wicks sweat & dries reall...",
+    "price": 29.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Men_s_UA_DNA_Hoodie_-_Blue_-_ViaductClothing_-_-_-299966.jpg%3Fv%3D1717108319&feedId=114294&k=934e501f3996326874cb578efaceece1e103f3db",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPink_-_ViaductClothing_-_-_-300474.jpg%3Fv%3D1717108947&feedId=114294&k=542e2aff4231f1ae64ef49bbcb74d60a32dae212",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Men_s_UA_DNA_Hoodie_-_Blue_-_ViaductClothing_-_-_-299966.jpg%3Fv%3D1717108319&feedId=114294&k=934e501f3996326874cb578efaceece1e103f3db"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FPink_-_ViaductClothing_-_-_-300474.jpg%3Fv%3D1717108947&feedId=114294&k=542e2aff4231f1ae64ef49bbcb74d60a32dae212"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "hoodie",
+    "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "blue"
+      "black"
     ],
     "materials": [
       "mixed material"
@@ -17563,88 +17270,30 @@ export const verifiedProducts: Product[] = [
       "all season"
     ],
     "gender": [
-      "men"
+      "unisex"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325755&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44404632583&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325755&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44404632583&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
-    "compareAtPrice": 120,
+    "popularityScore": 74,
+    "compareAtPrice": 60,
     "brandSlug": "under-armour",
-    "productSlug": "under-armour-under-armour-men-s-ua-dna-hoodie-blue-size-s-429103848"
-  },
-  {
-    "id": 462659086,
-    "brand": "Under Armour",
-    "name": "Under Armour Men's UA DNA Hoodie - Blue | Size: 2XL",
-    "description": "Every detail—from the ribbed panels for mobility to the stay-put bungee drawcords—was thought-out, considered, tested, and proven. What you get is simply the best hoodie you've ever put on.Grid-textured, 2-layer fleece with brushed interior is extremely warm...",
-    "price": 59.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Men_s_UA_DNA_Hoodie_-_Blue_-_ViaductClothing_-_-_-299966.jpg%3Fv%3D1717108319&feedId=114294&k=934e501f3996326874cb578efaceece1e103f3db",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Men_s_UA_DNA_Hoodie_-_Blue_-_ViaductClothing_-_-_-299966.jpg%3Fv%3D1717108319&feedId=114294&k=934e501f3996326874cb578efaceece1e103f3db"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "hoodie",
-    "subcategory": "General Clothing",
-    "colors": [
-      "blue"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325757&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325757&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 98,
-    "compareAtPrice": 120,
-    "brandSlug": "under-armour",
-    "productSlug": "under-armour-under-armour-men-s-ua-dna-hoodie-blue-size-2xl-462659086"
+    "productSlug": "under-armour-under-armour-ua-rival-terry-amp-joggers-pants-black-pink-size-s-81600576"
   },
   {
     "id": 776873364,
@@ -17691,8 +17340,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192696&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -17700,24 +17349,24 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 73,
     "compareAtPrice": 60,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-3-stripes-slim-track-top-night-indigo-size-m-776873364"
   },
   {
-    "id": 774763199,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Taped Shorts - Blue | Size: XS",
-    "description": "Mix up your every day with a pop of colour. Whether you're running the online meeting or running errands, these shorts have a comfortable, easy fit. Bright patterns on distinctive taping run down the sides. Zip pockets keep keys and spare change close.Regular...",
-    "price": 14.99,
+    "id": 496214324,
+    "brand": "Under Armour",
+    "name": "Under Armour Rival Fleece Signature Joggers - Blue | Size: S",
+    "description": "This gear keeps you warmed up and ready for pretty much everything you do—it's light, comfy, and super-soft on the inside.Ultra-soft, mid-weight cotton-blend fleece with brushed interior for extra warmthEncased elastic waistband with external drawcordOpen han...",
+    "price": 29.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Taped_Shorts_-_Blue_-_ViaductClothing_-_-_-263695.jpg%3Fv%3D1717068916&feedId=114294&k=abb6ba48e691338dfdff613799a07e230e696332",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Rival_Fleece_Signature_Joggers_-_Blue_-_ViaductClothing_-_-_-300122.jpg%3Fv%3D1717108517&feedId=114294&k=b8c4e557c5a7c10c0ec36796ffea1f985ebee970",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Taped_Shorts_-_Blue_-_ViaductClothing_-_-_-263695.jpg%3Fv%3D1717068916&feedId=114294&k=abb6ba48e691338dfdff613799a07e230e696332"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Rival_Fleece_Signature_Joggers_-_Blue_-_ViaductClothing_-_-_-300122.jpg%3Fv%3D1717108517&feedId=114294&k=b8c4e557c5a7c10c0ec36796ffea1f985ebee970"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
+    "category": "tshirt",
     "subcategory": "General Clothing",
     "colors": [
       "blue"
@@ -17743,25 +17392,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325761&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325751&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325761&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325751&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
-    "compareAtPrice": 43,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-taped-shorts-blue-size-xs-774763199"
+    "popularityScore": 72,
+    "compareAtPrice": 45,
+    "brandSlug": "under-armour",
+    "productSlug": "under-armour-under-armour-rival-fleece-signature-joggers-blue-size-s-496214324"
   },
   {
     "id": 334873668,
@@ -17807,8 +17456,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192700&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -17816,85 +17465,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
+    "popularityScore": 71,
     "compareAtPrice": 75,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-camo-pant-q1-retro-baggy-trousers-alumina-size-2xl-334873668"
   },
   {
-    "id": 707652723,
-    "brand": "Adidas",
-    "name": "adidas Must Haves Shorts - Black | Size: S",
-    "description": "Backyard BBQs. Living room binge sessions. Walks around the neighbourhood. There's no place the adidas Must Haves Shorts don't belong. Because they're comfortable enough to settle in, but stylish enough to stand out. Anywhere, anytime.Regular fitDrawcord on e...",
-    "price": 19.99,
+    "id": 429103848,
+    "brand": "Under Armour",
+    "name": "Under Armour Men's UA DNA Hoodie - Blue | Size: S",
+    "description": "Every detail—from the ribbed panels for mobility to the stay-put bungee drawcords—was thought-out, considered, tested, and proven. What you get is simply the best hoodie you've ever put on.Grid-textured, 2-layer fleece with brushed interior is extremely warm...",
+    "price": 59.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Must_Haves_Shorts_-_Black_-_ViaductClothing_-_-_-227534.jpg%3Fv%3D1717029105&feedId=114294&k=191577ebc1529e158262da2eb20ff1c402713e41",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Men_s_UA_DNA_Hoodie_-_Blue_-_ViaductClothing_-_-_-299966.jpg%3Fv%3D1717108319&feedId=114294&k=934e501f3996326874cb578efaceece1e103f3db",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Must_Haves_Shorts_-_Black_-_ViaductClothing_-_-_-227534.jpg%3Fv%3D1717029105&feedId=114294&k=191577ebc1529e158262da2eb20ff1c402713e41"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Men_s_UA_DNA_Hoodie_-_Blue_-_ViaductClothing_-_-_-299966.jpg%3Fv%3D1717108319&feedId=114294&k=934e501f3996326874cb578efaceece1e103f3db"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
+    "category": "hoodie",
     "subcategory": "General Clothing",
     "colors": [
-      "black"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325765&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325765&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 94,
-    "compareAtPrice": 38,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-must-haves-shorts-black-size-s-707652723"
-  },
-  {
-    "id": 294588706,
-    "brand": "Adidas",
-    "name": "adidas Unite Floral Shorts - Hazy Beige | Size: 2XL",
-    "description": "We're one human family. That's the message of these adidas AEROREADY training shorts designed with UNITEFIT. Stretchy fabric and a drop crotch gives you freedom of movement in dance or studio classes. A jacquard floral print adds fresh style.Regular fitDrawco...",
-    "price": 19.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Unite_Floral_Shorts_-_Hazy_Beige_-_ViaductClothing_-_-_-288280.jpg%3Fv%3D1717093281&feedId=114294&k=b284756d6eb47f7d6c6360959b6db93098594f6a",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Unite_Floral_Shorts_-_Hazy_Beige_-_ViaductClothing_-_-_-288280.jpg%3Fv%3D1717093281&feedId=114294&k=b284756d6eb47f7d6c6360959b6db93098594f6a"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "beige"
+      "blue"
     ],
     "materials": [
       "mixed material"
@@ -17917,25 +17508,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325771&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325755&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325771&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325755&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
-    "compareAtPrice": 35,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-unite-floral-shorts-hazy-beige-size-2xl-294588706"
+    "popularityScore": 70,
+    "compareAtPrice": 120,
+    "brandSlug": "under-armour",
+    "productSlug": "under-armour-under-armour-men-s-ua-dna-hoodie-blue-size-s-429103848"
   },
   {
     "id": 267763192,
@@ -17982,8 +17573,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192704&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -17991,88 +17582,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 99,
     "compareAtPrice": 40,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-premium-3-stripes-cali-t-shirt-off-white-size-s-267763192"
   },
   {
-    "id": 275419398,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Regen Blocked Shell Camo Windbreaker - Brown | Size: S",
-    "description": "adidas switches up the usual colour-blocked look on this windbreaker, printing it with an all-over, woodland-inspired camo instead. It’s crafted using recycled polyester, too — adhering to the label’s eco-conscious approach to craft — and is branded, as usual...",
+    "id": 462659086,
+    "brand": "Under Armour",
+    "name": "Under Armour Men's UA DNA Hoodie - Blue | Size: 2XL",
+    "description": "Every detail—from the ribbed panels for mobility to the stay-put bungee drawcords—was thought-out, considered, tested, and proven. What you get is simply the best hoodie you've ever put on.Grid-textured, 2-layer fleece with brushed interior is extremely warm...",
     "price": 59.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Regen_Blocked_Shell_Camo_Windbreaker_-_Brown_-_ViaductClothing_-_-_-253974.jpg%3Fv%3D1717060724&feedId=114294&k=f2affadd114f201ce4785e3eea1f0912aa0bf6d4",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Men_s_UA_DNA_Hoodie_-_Blue_-_ViaductClothing_-_-_-299966.jpg%3Fv%3D1717108319&feedId=114294&k=934e501f3996326874cb578efaceece1e103f3db",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Regen_Blocked_Shell_Camo_Windbreaker_-_Brown_-_ViaductClothing_-_-_-253974.jpg%3Fv%3D1717060724&feedId=114294&k=f2affadd114f201ce4785e3eea1f0912aa0bf6d4"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Men_s_UA_DNA_Hoodie_-_Blue_-_ViaductClothing_-_-_-299966.jpg%3Fv%3D1717108319&feedId=114294&k=934e501f3996326874cb578efaceece1e103f3db"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "jewellery",
+    "category": "hoodie",
     "subcategory": "General Clothing",
     "colors": [
-      "brown"
+      "blue"
     ],
     "materials": [
       "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=45950051668&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=45950051668&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 91,
-    "compareAtPrice": 75,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-regen-blocked-shell-camo-windbreaker-brown-size-s-275419398"
-  },
-  {
-    "id": 428809658,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Pre-Game Shorts - Navy | Size: S",
-    "description": "Easy like Sunday morning. These adidas Pre-Game shorts bring that laid-back mentality into your everyday. So no matter where you are, or what you're doing, you'll do it with comfort.Relaxed fitDrawcord on elastic waist70% cotton, 30% polyester French terryFre...",
-    "price": 24.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Pre-Game_Shorts_-_Navy_-_ViaductClothing_-_-_-252035.jpg%3Fv%3D1717058912&feedId=114294&k=5d9ef746ff702d4ed8bd9c0d61a86edccf25f64e",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Pre-Game_Shorts_-_Navy_-_ViaductClothing_-_-_-252035.jpg%3Fv%3D1717058912&feedId=114294&k=5d9ef746ff702d4ed8bd9c0d61a86edccf25f64e"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "navy"
-    ],
-    "materials": [
-      "polyester"
     ],
     "vibe": [
       "contemporary"
@@ -18092,25 +17625,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325779&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325757&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325779&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325757&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 90,
-    "compareAtPrice": 40,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-pre-game-shorts-navy-size-s-428809658"
+    "popularityScore": 98,
+    "compareAtPrice": 120,
+    "brandSlug": "under-armour",
+    "productSlug": "under-armour-under-armour-men-s-ua-dna-hoodie-blue-size-2xl-462659086"
   },
   {
     "id": 318096049,
@@ -18156,8 +17689,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192707&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -18165,30 +17698,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 89,
+    "popularityScore": 97,
     "compareAtPrice": 38,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-terrex-national-geographic-uf-aeroready-graphic-t-shirt-ivory-size-2xl-318096049"
   },
   {
-    "id": 292764325,
-    "brand": "Adidas",
-    "name": "adidas Essentials Favorites Tee - Blue | Size: M",
-    "description": "Spread the word. This cotton t-shirt feels soft against your skin as you make time to relax. Allover adidas graphics complete the iconic look.Regular fitCrewneck100% cotton single jerseySoft feelColor: Tech Indigo / WhiteProduct code: FM6019",
+    "id": 774763199,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Taped Shorts - Blue | Size: XS",
+    "description": "Mix up your every day with a pop of colour. Whether you're running the online meeting or running errands, these shorts have a comfortable, easy fit. Bright patterns on distinctive taping run down the sides. Zip pockets keep keys and spare change close.Regular...",
     "price": 14.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Essentials_Favorites_Tee_-_Blue_-_ViaductClothing_-_-_-224444.jpg%3Fv%3D1717025451&feedId=114294&k=0351b4d2c464b1e20a7966f6e1e8a6c936325023",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Taped_Shorts_-_Blue_-_ViaductClothing_-_-_-263695.jpg%3Fv%3D1717068916&feedId=114294&k=abb6ba48e691338dfdff613799a07e230e696332",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Essentials_Favorites_Tee_-_Blue_-_ViaductClothing_-_-_-224444.jpg%3Fv%3D1717025451&feedId=114294&k=0351b4d2c464b1e20a7966f6e1e8a6c936325023"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Taped_Shorts_-_Blue_-_ViaductClothing_-_-_-263695.jpg%3Fv%3D1717068916&feedId=114294&k=abb6ba48e691338dfdff613799a07e230e696332"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
+    "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
       "blue"
     ],
     "materials": [
-      "cotton"
+      "mixed material"
     ],
     "vibe": [
       "contemporary"
@@ -18208,83 +17741,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325781&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325761&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325781&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325761&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 88,
-    "compareAtPrice": 28,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-essentials-favorites-tee-blue-size-m-292764325"
-  },
-  {
-    "id": 259209087,
-    "brand": "Adidas",
-    "name": "adidas HEAT.RDY 7-Inch Shorts - Blue | Size: XS",
-    "description": "When the nights are hot and the days are even hotter, these adidas shorts bring some relief. The stretchy fabric air-cools and absorbs moisture, so you stay comfortable as you train. Stash your essentials in the zip pockets, and head out for an outdoor workou...",
-    "price": 26.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_HEAT.RDY_7-Inch_Shorts_-_Blue_-_ViaductClothing_-_-_-225784.jpg%3Fv%3D1717027038&feedId=114294&k=66a5ed53dab015d579760dbfd8c4aa14677ed55b",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_HEAT.RDY_7-Inch_Shorts_-_Blue_-_ViaductClothing_-_-_-225784.jpg%3Fv%3D1717027038&feedId=114294&k=66a5ed53dab015d579760dbfd8c4aa14677ed55b"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "hoodie",
-    "subcategory": "General Clothing",
-    "colors": [
-      "blue"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "winter"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325783&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325783&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 87,
-    "compareAtPrice": 60,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-heat-rdy-7-inch-shorts-blue-size-xs-259209087"
+    "popularityScore": 96,
+    "compareAtPrice": 43,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-taped-shorts-blue-size-xs-774763199"
   },
   {
     "id": 200652716,
@@ -18330,8 +17805,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192708&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -18339,27 +17814,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 86,
+    "popularityScore": 95,
     "compareAtPrice": 110,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-basketball-spacer-hoodie-aurora-ruby-size-xs-200652716"
   },
   {
-    "id": 225653849,
+    "id": 707652723,
     "brand": "Adidas",
-    "name": "adidas HEAT.RDY 7-Inch Shorts - Blue | Size: S",
-    "description": "When the nights are hot and the days are even hotter, these adidas shorts bring some relief. The stretchy fabric air-cools and absorbs moisture, so you stay comfortable as you train. Stash your essentials in the zip pockets, and head out for an outdoor workou...",
-    "price": 26.99,
+    "name": "adidas Must Haves Shorts - Black | Size: S",
+    "description": "Backyard BBQs. Living room binge sessions. Walks around the neighbourhood. There's no place the adidas Must Haves Shorts don't belong. Because they're comfortable enough to settle in, but stylish enough to stand out. Anywhere, anytime.Regular fitDrawcord on e...",
+    "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_HEAT.RDY_7-Inch_Shorts_-_Blue_-_ViaductClothing_-_-_-225784.jpg%3Fv%3D1717027038&feedId=114294&k=66a5ed53dab015d579760dbfd8c4aa14677ed55b",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Must_Haves_Shorts_-_Black_-_ViaductClothing_-_-_-227534.jpg%3Fv%3D1717029105&feedId=114294&k=191577ebc1529e158262da2eb20ff1c402713e41",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_HEAT.RDY_7-Inch_Shorts_-_Blue_-_ViaductClothing_-_-_-225784.jpg%3Fv%3D1717027038&feedId=114294&k=66a5ed53dab015d579760dbfd8c4aa14677ed55b"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Must_Haves_Shorts_-_Black_-_ViaductClothing_-_-_-227534.jpg%3Fv%3D1717029105&feedId=114294&k=191577ebc1529e158262da2eb20ff1c402713e41"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "hoodie",
+    "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "blue"
+      "black"
     ],
     "materials": [
       "mixed material"
@@ -18374,7 +17849,7 @@ export const verifiedProducts: Product[] = [
       "everyday"
     ],
     "season": [
-      "winter"
+      "all season"
     ],
     "gender": [
       "unisex"
@@ -18382,25 +17857,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325785&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325765&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325785&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325765&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 85,
-    "compareAtPrice": 60,
+    "popularityScore": 94,
+    "compareAtPrice": 38,
     "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-heat-rdy-7-inch-shorts-blue-size-s-225653849"
+    "productSlug": "adidas-adidas-must-haves-shorts-black-size-s-707652723"
   },
   {
     "id": 671476794,
@@ -18446,8 +17921,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192711&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -18455,10 +17930,591 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
+    "popularityScore": 93,
     "compareAtPrice": 30,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-f50-history-graphic-tee-white-size-xl-671476794"
+  },
+  {
+    "id": 294588706,
+    "brand": "Adidas",
+    "name": "adidas Unite Floral Shorts - Hazy Beige | Size: 2XL",
+    "description": "We're one human family. That's the message of these adidas AEROREADY training shorts designed with UNITEFIT. Stretchy fabric and a drop crotch gives you freedom of movement in dance or studio classes. A jacquard floral print adds fresh style.Regular fitDrawco...",
+    "price": 19.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Unite_Floral_Shorts_-_Hazy_Beige_-_ViaductClothing_-_-_-288280.jpg%3Fv%3D1717093281&feedId=114294&k=b284756d6eb47f7d6c6360959b6db93098594f6a",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Unite_Floral_Shorts_-_Hazy_Beige_-_ViaductClothing_-_-_-288280.jpg%3Fv%3D1717093281&feedId=114294&k=b284756d6eb47f7d6c6360959b6db93098594f6a"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "beige"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325771&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325771&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 92,
+    "compareAtPrice": 35,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-unite-floral-shorts-hazy-beige-size-2xl-294588706"
+  },
+  {
+    "id": 654699175,
+    "brand": "Adidas",
+    "name": "adidas F50 History Graphic Tee - White | Size: 2XL",
+    "description": "Celebrate the legacy of the iconic adidas F50 by pulling on this eye-catching football tee. A colourful graphic on the back runs through every iteration of the world-famous speed boot since it was unleashed back in 2004. Single jersey fabric keeps you comfort...",
+    "price": 19.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FF50_History_Graphic_Tee_White_JD8219_42_detail.jpg%3Fv%3D1790848660&feedId=114294&k=9e6120e0960aa8872cde260e6c40704a280f25bc",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FF50_History_Graphic_Tee_White_JD8219_42_detail.jpg%3Fv%3D1790848660&feedId=114294&k=9e6120e0960aa8872cde260e6c40704a280f25bc"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "white"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "winter"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192712&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192712&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 91,
+    "compareAtPrice": 30,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-f50-history-graphic-tee-white-size-2xl-654699175"
+  },
+  {
+    "id": 275419398,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Regen Blocked Shell Camo Windbreaker - Brown | Size: S",
+    "description": "adidas switches up the usual colour-blocked look on this windbreaker, printing it with an all-over, woodland-inspired camo instead. It’s crafted using recycled polyester, too — adhering to the label’s eco-conscious approach to craft — and is branded, as usual...",
+    "price": 59.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Regen_Blocked_Shell_Camo_Windbreaker_-_Brown_-_ViaductClothing_-_-_-253974.jpg%3Fv%3D1717060724&feedId=114294&k=f2affadd114f201ce4785e3eea1f0912aa0bf6d4",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Regen_Blocked_Shell_Camo_Windbreaker_-_Brown_-_ViaductClothing_-_-_-253974.jpg%3Fv%3D1717060724&feedId=114294&k=f2affadd114f201ce4785e3eea1f0912aa0bf6d4"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "jewellery",
+    "subcategory": "General Clothing",
+    "colors": [
+      "brown"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=45950051668&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=45950051668&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 90,
+    "compareAtPrice": 75,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-regen-blocked-shell-camo-windbreaker-brown-size-s-275419398"
+  },
+  {
+    "id": 637921556,
+    "brand": "Adidas",
+    "name": "adidas Women's Techfit Printed 7/8 Leggings - Semi Cobalt Blue | Size: XS",
+    "description": "Designed for the dedicated athlete, these adidas leggings energise your training from sun up to sun down. TECHFIT gives you a sleek and compressive feel for distraction-free comfort and optimal all-day support. From yoga at dawn to afternoon sprints, wear the...",
+    "price": 24.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTechfit_Printed_7-8_Leggings_Blue_JE3646_HM3_hover.jpg%3Fv%3D1790930936&feedId=114294&k=d479cd0782ab2dd302cfaf695c77e7950991fd0e",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTechfit_Printed_7-8_Leggings_Blue_JE3646_HM3_hover.jpg%3Fv%3D1790930936&feedId=114294&k=d479cd0782ab2dd302cfaf695c77e7950991fd0e"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "blue"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "women",
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192713&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192713&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 89,
+    "compareAtPrice": 38,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-women-s-techfit-printed-7-8-leggings-semi-cobalt-blue-size-xs-637921556"
+  },
+  {
+    "id": 428809658,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Pre-Game Shorts - Navy | Size: S",
+    "description": "Easy like Sunday morning. These adidas Pre-Game shorts bring that laid-back mentality into your everyday. So no matter where you are, or what you're doing, you'll do it with comfort.Relaxed fitDrawcord on elastic waist70% cotton, 30% polyester French terryFre...",
+    "price": 24.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Pre-Game_Shorts_-_Navy_-_ViaductClothing_-_-_-252035.jpg%3Fv%3D1717058912&feedId=114294&k=5d9ef746ff702d4ed8bd9c0d61a86edccf25f64e",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Pre-Game_Shorts_-_Navy_-_ViaductClothing_-_-_-252035.jpg%3Fv%3D1717058912&feedId=114294&k=5d9ef746ff702d4ed8bd9c0d61a86edccf25f64e"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "navy"
+    ],
+    "materials": [
+      "polyester"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325779&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325779&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 88,
+    "compareAtPrice": 40,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-pre-game-shorts-navy-size-s-428809658"
+  },
+  {
+    "id": 604366318,
+    "brand": "Adidas",
+    "name": "adidas Patrick Mahomes Satin Track Top - Team Collegiate Red | Size: 2XL",
+    "description": "Make a bold statement on game day or any day in this adidas track top. Inspired by the style of quarterback Patrick Mahomes, it's made of satin and features his signature gladiator logo. Jacquard panels on the sleeves signify the field's yard lines. Zip it up...",
+    "price": 39.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FMahomes_Track_Top_Rot_JE4332_01_laydown.jpg%3Fv%3D1790932216&feedId=114294&k=64002d325c0b4c8fd4c0665b5ac2acbf5bd43758",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FMahomes_Track_Top_Rot_JE4332_01_laydown.jpg%3Fv%3D1790932216&feedId=114294&k=64002d325c0b4c8fd4c0665b5ac2acbf5bd43758"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "jewellery",
+    "subcategory": "General Clothing",
+    "colors": [
+      "red"
+    ],
+    "materials": [
+      "satin"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192715&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192715&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 87,
+    "compareAtPrice": 55,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-patrick-mahomes-satin-track-top-team-collegiate-red-size-2xl-604366318"
+  },
+  {
+    "id": 292764325,
+    "brand": "Adidas",
+    "name": "adidas Essentials Favorites Tee - Blue | Size: M",
+    "description": "Spread the word. This cotton t-shirt feels soft against your skin as you make time to relax. Allover adidas graphics complete the iconic look.Regular fitCrewneck100% cotton single jerseySoft feelColor: Tech Indigo / WhiteProduct code: FM6019",
+    "price": 14.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Essentials_Favorites_Tee_-_Blue_-_ViaductClothing_-_-_-224444.jpg%3Fv%3D1717025451&feedId=114294&k=0351b4d2c464b1e20a7966f6e1e8a6c936325023",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Essentials_Favorites_Tee_-_Blue_-_ViaductClothing_-_-_-224444.jpg%3Fv%3D1717025451&feedId=114294&k=0351b4d2c464b1e20a7966f6e1e8a6c936325023"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "blue"
+    ],
+    "materials": [
+      "cotton"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325781&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325781&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 86,
+    "compareAtPrice": 28,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-essentials-favorites-tee-blue-size-m-292764325"
+  },
+  {
+    "id": 252183414,
+    "brand": "Adidas",
+    "name": "adidas Terrex Multi Light Down Jacket - Charcoal Solid Grey | Size: L",
+    "description": "Get ready for the trail or simply enjoy the city. The unbeatable down warmth of this adidas Terrex jacket delivers a lightweight, comfortable feel. Pack it away until you reach the summit or pull it on whenever you need extra warmth outdoors. This product is...",
+    "price": 69.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJE6760_1.jpg%3Fv%3D1791192730&feedId=114294&k=382bd796885399ba9552c596eb8267730be1b8e6",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJE6760_1.jpg%3Fv%3D1791192730&feedId=114294&k=382bd796885399ba9552c596eb8267730be1b8e6"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "blazer",
+    "subcategory": "General Clothing",
+    "colors": [
+      "grey"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "winter"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192720&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192720&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 85,
+    "compareAtPrice": 120,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-terrex-multi-light-down-jacket-charcoal-solid-grey-size-l-252183414"
+  },
+  {
+    "id": 259209087,
+    "brand": "Adidas",
+    "name": "adidas HEAT.RDY 7-Inch Shorts - Blue | Size: XS",
+    "description": "When the nights are hot and the days are even hotter, these adidas shorts bring some relief. The stretchy fabric air-cools and absorbs moisture, so you stay comfortable as you train. Stash your essentials in the zip pockets, and head out for an outdoor workou...",
+    "price": 26.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_HEAT.RDY_7-Inch_Shorts_-_Blue_-_ViaductClothing_-_-_-225784.jpg%3Fv%3D1717027038&feedId=114294&k=66a5ed53dab015d579760dbfd8c4aa14677ed55b",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_HEAT.RDY_7-Inch_Shorts_-_Blue_-_ViaductClothing_-_-_-225784.jpg%3Fv%3D1717027038&feedId=114294&k=66a5ed53dab015d579760dbfd8c4aa14677ed55b"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "hoodie",
+    "subcategory": "General Clothing",
+    "colors": [
+      "blue"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "winter"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325783&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325783&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 84,
+    "compareAtPrice": 60,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-heat-rdy-7-inch-shorts-blue-size-xs-259209087"
+  },
+  {
+    "id": 225653849,
+    "brand": "Adidas",
+    "name": "adidas HEAT.RDY 7-Inch Shorts - Blue | Size: S",
+    "description": "When the nights are hot and the days are even hotter, these adidas shorts bring some relief. The stretchy fabric air-cools and absorbs moisture, so you stay comfortable as you train. Stash your essentials in the zip pockets, and head out for an outdoor workou...",
+    "price": 26.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_HEAT.RDY_7-Inch_Shorts_-_Blue_-_ViaductClothing_-_-_-225784.jpg%3Fv%3D1717027038&feedId=114294&k=66a5ed53dab015d579760dbfd8c4aa14677ed55b",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_HEAT.RDY_7-Inch_Shorts_-_Blue_-_ViaductClothing_-_-_-225784.jpg%3Fv%3D1717027038&feedId=114294&k=66a5ed53dab015d579760dbfd8c4aa14677ed55b"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "hoodie",
+    "subcategory": "General Clothing",
+    "colors": [
+      "blue"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "winter"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325785&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325785&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 83,
+    "compareAtPrice": 60,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-heat-rdy-7-inch-shorts-blue-size-s-225653849"
   },
   {
     "id": 107557128,
@@ -18505,8 +18561,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325791&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -18514,27 +18570,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
+    "popularityScore": 82,
     "compareAtPrice": 35,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-unisex-unite-floral-shorts-pink-size-xs-107557128"
   },
   {
-    "id": 654699175,
+    "id": 268961033,
     "brand": "Adidas",
-    "name": "adidas F50 History Graphic Tee - White | Size: 2XL",
-    "description": "Celebrate the legacy of the iconic adidas F50 by pulling on this eye-catching football tee. A colourful graphic on the back runs through every iteration of the world-famous speed boot since it was unleashed back in 2004. Single jersey fabric keeps you comfort...",
-    "price": 19.99,
+    "name": "adidas Terrex Multi Light Down Puffer Jacket - Black | Size: S",
+    "description": "Hit the trail ready for changing weather, or just zip up around town. The unbeatable warmth of down gives this adidas Terrex down jacket a cosy and lightweight feel. Stow it in your day pack until you reach the summit, or grab it anytime you need extra warmth...",
+    "price": 69.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FF50_History_Graphic_Tee_White_JD8219_42_detail.jpg%3Fv%3D1790848660&feedId=114294&k=9e6120e0960aa8872cde260e6c40704a280f25bc",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJE6761_1.jpg%3Fv%3D1791273888&feedId=114294&k=2f453855b8889076e16d4cb2cedcad77505993cc",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FF50_History_Graphic_Tee_White_JD8219_42_detail.jpg%3Fv%3D1790848660&feedId=114294&k=9e6120e0960aa8872cde260e6c40704a280f25bc"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJE6761_1.jpg%3Fv%3D1791273888&feedId=114294&k=2f453855b8889076e16d4cb2cedcad77505993cc"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
+    "category": "blazer",
     "subcategory": "General Clothing",
     "colors": [
-      "white"
+      "black"
     ],
     "materials": [
       "mixed material"
@@ -18557,25 +18613,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192712&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192721&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192712&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192721&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 82,
-    "compareAtPrice": 30,
+    "popularityScore": 81,
+    "compareAtPrice": 120,
     "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-f50-history-graphic-tee-white-size-2xl-654699175"
+    "productSlug": "adidas-adidas-terrex-multi-light-down-puffer-jacket-black-size-s-268961033"
   },
   {
     "id": 174667604,
@@ -18621,8 +18677,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325795&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -18630,7 +18686,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
+    "popularityScore": 80,
     "compareAtPrice": 50,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-3d-trefoil-3-stripes-track-pants-red-size-xs-174667604"
@@ -18679,8 +18735,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325803&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -18688,69 +18744,10 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 80,
+    "popularityScore": 79,
     "compareAtPrice": 65,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-tango-predator-jersey-black-size-s-7598782"
-  },
-  {
-    "id": 637921556,
-    "brand": "Adidas",
-    "name": "adidas Women's Techfit Printed 7/8 Leggings - Semi Cobalt Blue | Size: XS",
-    "description": "Designed for the dedicated athlete, these adidas leggings energise your training from sun up to sun down. TECHFIT gives you a sleek and compressive feel for distraction-free comfort and optimal all-day support. From yoga at dawn to afternoon sprints, wear the...",
-    "price": 24.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTechfit_Printed_7-8_Leggings_Blue_JE3646_HM3_hover.jpg%3Fv%3D1790930936&feedId=114294&k=d479cd0782ab2dd302cfaf695c77e7950991fd0e",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTechfit_Printed_7-8_Leggings_Blue_JE3646_HM3_hover.jpg%3Fv%3D1790930936&feedId=114294&k=d479cd0782ab2dd302cfaf695c77e7950991fd0e"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "blue"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "women",
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192713&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192713&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 79,
-    "compareAtPrice": 38,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-women-s-techfit-printed-7-8-leggings-semi-cobalt-blue-size-xs-637921556"
   },
   {
     "id": 41154020,
@@ -18796,8 +18793,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325805&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -18809,64 +18806,6 @@ export const verifiedProducts: Product[] = [
     "compareAtPrice": 65,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-tango-predator-jersey-black-size-m-41154020"
-  },
-  {
-    "id": 604366318,
-    "brand": "Adidas",
-    "name": "adidas Patrick Mahomes Satin Track Top - Team Collegiate Red | Size: 2XL",
-    "description": "Make a bold statement on game day or any day in this adidas track top. Inspired by the style of quarterback Patrick Mahomes, it's made of satin and features his signature gladiator logo. Jacquard panels on the sleeves signify the field's yard lines. Zip it up...",
-    "price": 39.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FMahomes_Track_Top_Rot_JE4332_01_laydown.jpg%3Fv%3D1790932216&feedId=114294&k=64002d325c0b4c8fd4c0665b5ac2acbf5bd43758",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FMahomes_Track_Top_Rot_JE4332_01_laydown.jpg%3Fv%3D1790932216&feedId=114294&k=64002d325c0b4c8fd4c0665b5ac2acbf5bd43758"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "jewellery",
-    "subcategory": "General Clothing",
-    "colors": [
-      "red"
-    ],
-    "materials": [
-      "satin"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192715&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192715&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 77,
-    "compareAtPrice": 55,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-patrick-mahomes-satin-track-top-team-collegiate-red-size-2xl-604366318"
   },
   {
     "id": 91486877,
@@ -18912,8 +18851,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325806&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -18921,242 +18860,10 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 77,
     "compareAtPrice": 35,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-saturday-shorts-sharp-blue-size-xs-5-91486877"
-  },
-  {
-    "id": 252183414,
-    "brand": "Adidas",
-    "name": "adidas Terrex Multi Light Down Jacket - Charcoal Solid Grey | Size: L",
-    "description": "Get ready for the trail or simply enjoy the city. The unbeatable down warmth of this adidas Terrex jacket delivers a lightweight, comfortable feel. Pack it away until you reach the summit or pull it on whenever you need extra warmth outdoors. This product is...",
-    "price": 69.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJE6760_1.jpg%3Fv%3D1791192730&feedId=114294&k=382bd796885399ba9552c596eb8267730be1b8e6",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJE6760_1.jpg%3Fv%3D1791192730&feedId=114294&k=382bd796885399ba9552c596eb8267730be1b8e6"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "blazer",
-    "subcategory": "General Clothing",
-    "colors": [
-      "grey"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "winter"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192720&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192720&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 75,
-    "compareAtPrice": 120,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-terrex-multi-light-down-jacket-charcoal-solid-grey-size-l-252183414"
-  },
-  {
-    "id": 622897878,
-    "brand": "Adidas",
-    "name": "adidas Ergo Primeblue Shorts - Orange | Size: XS",
-    "description": "Chase down every point. Ergonomic, and built for maximum freedom of movement, these adidas tennis shorts are stretchy so you can easily track down tough shots. Stash a couple extra balls in the pockets so you can keep hitting winners without interruption.Regu...",
-    "price": 19.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Ergo_Primeblue_Shorts_-_Orange_-_ViaductClothing_-_-_-224074.jpg%3Fv%3D1717025052&feedId=114294&k=db2665d646191d1ae15c6c06364f010e35d14185",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Ergo_Primeblue_Shorts_-_Orange_-_ViaductClothing_-_-_-224074.jpg%3Fv%3D1717025052&feedId=114294&k=db2665d646191d1ae15c6c06364f010e35d14185"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "orange"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325814&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325814&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 74,
-    "compareAtPrice": 43,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-ergo-primeblue-shorts-orange-size-xs-622897878"
-  },
-  {
-    "id": 268961033,
-    "brand": "Adidas",
-    "name": "adidas Terrex Multi Light Down Puffer Jacket - Black | Size: S",
-    "description": "Hit the trail ready for changing weather, or just zip up around town. The unbeatable warmth of down gives this adidas Terrex down jacket a cosy and lightweight feel. Stow it in your day pack until you reach the summit, or grab it anytime you need extra warmth...",
-    "price": 69.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJE6761_1.jpg%3Fv%3D1791273888&feedId=114294&k=2f453855b8889076e16d4cb2cedcad77505993cc",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJE6761_1.jpg%3Fv%3D1791273888&feedId=114294&k=2f453855b8889076e16d4cb2cedcad77505993cc"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "blazer",
-    "subcategory": "General Clothing",
-    "colors": [
-      "black"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "winter"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192721&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192721&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 73,
-    "compareAtPrice": 120,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-terrex-multi-light-down-puffer-jacket-black-size-s-268961033"
-  },
-  {
-    "id": 41660313,
-    "brand": "Adidas",
-    "name": "adidas Run It Graphic Shorts - Blue | Size: S 7\"",
-    "description": "Ever-improving. Urban construction inspired the camo print on these adidas running shorts. The moisture absorbing fabric helps you stay dry and confident while you explore new routes. The elastic waist and inner briefs work together to reduce distractions.Reg...",
-    "price": 19.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Run_It_Graphic_Shorts_-_Blue_-_ViaductClothing_-_-_-282879.jpg%3Fv%3D1717086309&feedId=114294&k=d2ca051ecfaad564a47277b848888424275380d7",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Run_It_Graphic_Shorts_-_Blue_-_ViaductClothing_-_-_-282879.jpg%3Fv%3D1717086309&feedId=114294&k=d2ca051ecfaad564a47277b848888424275380d7"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "blue"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325820&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325820&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 72,
-    "compareAtPrice": 25,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-run-it-graphic-shorts-blue-size-s-7-41660313"
   },
   {
     "id": 336071509,
@@ -19202,8 +18909,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192725&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -19211,27 +18918,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
+    "popularityScore": 76,
     "compareAtPrice": 60,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-originals-cr-flamengo-81-shorts-white-size-2xl-336071509"
   },
   {
-    "id": 58437932,
+    "id": 622897878,
     "brand": "Adidas",
-    "name": "adidas Tiro Primeblue Track Jacket - Purple | Size: XS",
-    "description": "Rooted in football culture, adidas Tiro takes sporty style way beyond the touchline. This track jacket shows off colourblocked details for an uncompromising look. It has a slim fit and moisture-absorbing AEROREADY to keep you fresh and confident. And the best...",
-    "price": 24.99,
+    "name": "adidas Ergo Primeblue Shorts - Orange | Size: XS",
+    "description": "Chase down every point. Ergonomic, and built for maximum freedom of movement, these adidas tennis shorts are stretchy so you can easily track down tough shots. Stash a couple extra balls in the pockets so you can keep hitting winners without interruption.Regu...",
+    "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Tiro_Primeblue_Track_Jacket_-_Purple_-_ViaductClothing_-_-_-287039.jpg%3Fv%3D1717091675&feedId=114294&k=ccf8e5ba996832dd0ab3eedcf2410109c1b0f239",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Ergo_Primeblue_Shorts_-_Orange_-_ViaductClothing_-_-_-224074.jpg%3Fv%3D1717025052&feedId=114294&k=db2665d646191d1ae15c6c06364f010e35d14185",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Tiro_Primeblue_Track_Jacket_-_Purple_-_ViaductClothing_-_-_-287039.jpg%3Fv%3D1717091675&feedId=114294&k=ccf8e5ba996832dd0ab3eedcf2410109c1b0f239"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Ergo_Primeblue_Shorts_-_Orange_-_ViaductClothing_-_-_-224074.jpg%3Fv%3D1717025052&feedId=114294&k=db2665d646191d1ae15c6c06364f010e35d14185"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "blazer",
+    "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "purple"
+      "orange"
     ],
     "materials": [
       "mixed material"
@@ -19246,7 +18953,7 @@ export const verifiedProducts: Product[] = [
       "everyday"
     ],
     "season": [
-      "winter"
+      "all season"
     ],
     "gender": [
       "men"
@@ -19254,25 +18961,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325827&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325814&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325827&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325814&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
-    "compareAtPrice": 50,
+    "popularityScore": 75,
+    "compareAtPrice": 43,
     "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-tiro-primeblue-track-jacket-purple-size-xs-58437932"
+    "productSlug": "adidas-adidas-ergo-primeblue-shorts-orange-size-xs-622897878"
   },
   {
     "id": 386404366,
@@ -19318,8 +19025,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192728&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -19327,30 +19034,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
+    "popularityScore": 74,
     "compareAtPrice": 85,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-originals-fc-bayern-terrace-icons-track-pants-shadow-red-size-l-386404366"
   },
   {
-    "id": 252592419,
+    "id": 41660313,
     "brand": "Adidas",
-    "name": "adidas Terra Love O-Shape Shorts - Brown | Size: XS",
-    "description": "​The shorts were designed with comfort in mind—the soft, lightweight fabric makes them ideal for lounging at home and long walks in nature with a friend alike. Crafted from 100% recycled polyester ripstop in Earth-inspired tones, their relaxed silhouette is g...",
+    "name": "adidas Run It Graphic Shorts - Blue | Size: S 7\"",
+    "description": "Ever-improving. Urban construction inspired the camo print on these adidas running shorts. The moisture absorbing fabric helps you stay dry and confident while you explore new routes. The elastic waist and inner briefs work together to reduce distractions.Reg...",
     "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Terra_Love_O-Shape_Shorts_-_Brown_-_ViaductClothing_-_-_-285405_1.jpg%3Fv%3D1740586126&feedId=114294&k=a5f20bfdb98315d995b2d9649d881cb84905a9db",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Run_It_Graphic_Shorts_-_Blue_-_ViaductClothing_-_-_-282879.jpg%3Fv%3D1717086309&feedId=114294&k=d2ca051ecfaad564a47277b848888424275380d7",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Terra_Love_O-Shape_Shorts_-_Brown_-_ViaductClothing_-_-_-285405_1.jpg%3Fv%3D1740586126&feedId=114294&k=a5f20bfdb98315d995b2d9649d881cb84905a9db"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Run_It_Graphic_Shorts_-_Blue_-_ViaductClothing_-_-_-282879.jpg%3Fv%3D1717086309&feedId=114294&k=d2ca051ecfaad564a47277b848888424275380d7"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "brown"
+      "blue"
     ],
     "materials": [
-      "polyester"
+      "mixed material"
     ],
     "vibe": [
       "contemporary"
@@ -19370,83 +19077,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325831&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325820&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325831&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325820&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
-    "compareAtPrice": 33,
+    "popularityScore": 73,
+    "compareAtPrice": 25,
     "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-terra-love-o-shape-shorts-brown-size-xs-252592419"
-  },
-  {
-    "id": 269370038,
-    "brand": "Adidas",
-    "name": "adidas Terra Love O-Shape Shorts - Brown | Size: S",
-    "description": "​The shorts were designed with comfort in mind—the soft, lightweight fabric makes them ideal for lounging at home and long walks in nature with a friend alike. Crafted from 100% recycled polyester ripstop in Earth-inspired tones, their relaxed silhouette is g...",
-    "price": 19.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Terra_Love_O-Shape_Shorts_-_Brown_-_ViaductClothing_-_-_-285405_1.jpg%3Fv%3D1740586126&feedId=114294&k=a5f20bfdb98315d995b2d9649d881cb84905a9db",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Terra_Love_O-Shape_Shorts_-_Brown_-_ViaductClothing_-_-_-285405_1.jpg%3Fv%3D1740586126&feedId=114294&k=a5f20bfdb98315d995b2d9649d881cb84905a9db"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "brown"
-    ],
-    "materials": [
-      "polyester"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325832&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325832&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 97,
-    "compareAtPrice": 33,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-terra-love-o-shape-shorts-brown-size-s-269370038"
+    "productSlug": "adidas-adidas-run-it-graphic-shorts-blue-size-s-7-41660313"
   },
   {
     "id": 386551461,
@@ -19492,8 +19141,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192732&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -19501,30 +19150,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
+    "popularityScore": 72,
     "compareAtPrice": 100,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-fc-bayern-ubp-windbreaker-team-light-grey-size-3xl-386551461"
   },
   {
-    "id": 243977479,
-    "brand": "Nike",
-    "name": "Nike Tribute Full Zip Polyester Tracksuit - Royal Blue | Size: S",
-    "description": "Revelling in the current retro revival trend, Nike deliver this off-white tracksuit that are trimmed with sporting striped taping down each outseam. Secured with an elasticated waistband, the relaxed pair have a trio of handy pockets and come complete with co...",
-    "price": 89.99,
+    "id": 58437932,
+    "brand": "Adidas",
+    "name": "adidas Tiro Primeblue Track Jacket - Purple | Size: XS",
+    "description": "Rooted in football culture, adidas Tiro takes sporty style way beyond the touchline. This track jacket shows off colourblocked details for an uncompromising look. It has a slim fit and moisture-absorbing AEROREADY to keep you fresh and confident. And the best...",
+    "price": 24.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FNike_Tribute_Full_Zip_Polyester_Tracksuit_-_Royal_Blue_-_ViaductClothing_-_-_-295657.jpg%3Fv%3D1717102760&feedId=114294&k=b66e304e1d8159cf49de94b3810954c1ed584996",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Tiro_Primeblue_Track_Jacket_-_Purple_-_ViaductClothing_-_-_-287039.jpg%3Fv%3D1717091675&feedId=114294&k=ccf8e5ba996832dd0ab3eedcf2410109c1b0f239",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FNike_Tribute_Full_Zip_Polyester_Tracksuit_-_Royal_Blue_-_ViaductClothing_-_-_-295657.jpg%3Fv%3D1717102760&feedId=114294&k=b66e304e1d8159cf49de94b3810954c1ed584996"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Tiro_Primeblue_Track_Jacket_-_Purple_-_ViaductClothing_-_-_-287039.jpg%3Fv%3D1717091675&feedId=114294&k=ccf8e5ba996832dd0ab3eedcf2410109c1b0f239"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "blazer",
     "subcategory": "General Clothing",
     "colors": [
-      "blue"
+      "purple"
     ],
     "materials": [
-      "polyester"
+      "mixed material"
     ],
     "vibe": [
       "contemporary"
@@ -19539,30 +19188,30 @@ export const verifiedProducts: Product[] = [
       "winter"
     ],
     "gender": [
-      "unisex"
+      "men"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325848&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325827&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325848&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325827&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
-    "compareAtPrice": 110,
-    "brandSlug": "nike",
-    "productSlug": "nike-nike-tribute-full-zip-polyester-tracksuit-royal-blue-size-s-243977479"
+    "popularityScore": 71,
+    "compareAtPrice": 50,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-tiro-primeblue-track-jacket-purple-size-xs-58437932"
   },
   {
     "id": 269108128,
@@ -19608,8 +19257,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192735&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -19617,30 +19266,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 70,
     "compareAtPrice": 30,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-terrex-mountain-graphic-t-shirt-green-size-s-269108128"
   },
   {
-    "id": 175669162,
-    "brand": "adidas Originals",
-    "name": "adidas Originals ADV Adventure Archive AOP Shorts - Purple | Size: XS",
-    "description": "Covered with a psychedelic pattern that’s borrowed from the adidas archive, these purple shorts are made using lightweight nylon. They’re inspired by the styles worn by rock climbers in the ‘80s, and completed with embroidered chameleon branding at one thigh....",
-    "price": 29.99,
+    "id": 252592419,
+    "brand": "Adidas",
+    "name": "adidas Terra Love O-Shape Shorts - Brown | Size: XS",
+    "description": "​The shorts were designed with comfort in mind—the soft, lightweight fabric makes them ideal for lounging at home and long walks in nature with a friend alike. Crafted from 100% recycled polyester ripstop in Earth-inspired tones, their relaxed silhouette is g...",
+    "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_ADV_Adventure_Archive_AOP_Shorts_-_Purple_-_ViaductClothing_-_-_-236267.jpg%3Fv%3D1717038159&feedId=114294&k=5f6f76d9c724a41fec33f721ce5db501d85bc024",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Terra_Love_O-Shape_Shorts_-_Brown_-_ViaductClothing_-_-_-285405_1.jpg%3Fv%3D1740586126&feedId=114294&k=a5f20bfdb98315d995b2d9649d881cb84905a9db",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_ADV_Adventure_Archive_AOP_Shorts_-_Purple_-_ViaductClothing_-_-_-236267.jpg%3Fv%3D1717038159&feedId=114294&k=5f6f76d9c724a41fec33f721ce5db501d85bc024"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Terra_Love_O-Shape_Shorts_-_Brown_-_ViaductClothing_-_-_-285405_1.jpg%3Fv%3D1740586126&feedId=114294&k=a5f20bfdb98315d995b2d9649d881cb84905a9db"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "purple"
+      "brown"
     ],
     "materials": [
-      "mixed material"
+      "polyester"
     ],
     "vibe": [
       "contemporary"
@@ -19660,25 +19309,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325861&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325831&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325861&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325831&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
-    "compareAtPrice": 45,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-adv-adventure-archive-aop-shorts-purple-size-xs-175669162"
+    "popularityScore": 99,
+    "compareAtPrice": 33,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-terra-love-o-shape-shorts-brown-size-xs-252592419"
   },
   {
     "id": 319440985,
@@ -19724,8 +19373,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192736&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -19733,30 +19382,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 98,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-3-stripes-flared-firebird-track-pants-ash-pearl-size-xs-319440985"
   },
   {
-    "id": 75003448,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Danketsu Netherlands Retro Jersey - Orange | Size: XS",
-    "description": "Passion for the game isn't limited to the stadium. We cheer for our teams from our homes, from tables, alongside friends and surrounded by strangers. Around the world, it unites us. This adidas Jersey celebrates exactly that. The unmistakable pattern from the...",
-    "price": 39.99,
+    "id": 269370038,
+    "brand": "Adidas",
+    "name": "adidas Terra Love O-Shape Shorts - Brown | Size: S",
+    "description": "​The shorts were designed with comfort in mind—the soft, lightweight fabric makes them ideal for lounging at home and long walks in nature with a friend alike. Crafted from 100% recycled polyester ripstop in Earth-inspired tones, their relaxed silhouette is g...",
+    "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Danketsu_Netherlands_Retro_Jersey_-_Orange_-_ViaductClothing_-_-_-242066.jpg%3Fv%3D1717047117&feedId=114294&k=86bfb0254379c7e0a8688011320a37a739c49810",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Terra_Love_O-Shape_Shorts_-_Brown_-_ViaductClothing_-_-_-285405_1.jpg%3Fv%3D1740586126&feedId=114294&k=a5f20bfdb98315d995b2d9649d881cb84905a9db",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Danketsu_Netherlands_Retro_Jersey_-_Orange_-_ViaductClothing_-_-_-242066.jpg%3Fv%3D1717047117&feedId=114294&k=86bfb0254379c7e0a8688011320a37a739c49810"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Terra_Love_O-Shape_Shorts_-_Brown_-_ViaductClothing_-_-_-285405_1.jpg%3Fv%3D1740586126&feedId=114294&k=a5f20bfdb98315d995b2d9649d881cb84905a9db"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "orange"
+      "brown"
     ],
     "materials": [
-      "mixed material"
+      "polyester"
     ],
     "vibe": [
       "contemporary"
@@ -19776,83 +19425,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325867&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325832&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325867&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325832&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 91,
-    "compareAtPrice": 60,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-danketsu-netherlands-retro-jersey-orange-size-xs-75003448"
-  },
-  {
-    "id": 41448210,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Danketsu Netherlands Retro Jersey - Orange | Size: S",
-    "description": "Passion for the game isn't limited to the stadium. We cheer for our teams from our homes, from tables, alongside friends and surrounded by strangers. Around the world, it unites us. This adidas Jersey celebrates exactly that. The unmistakable pattern from the...",
-    "price": 39.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Danketsu_Netherlands_Retro_Jersey_-_Orange_-_ViaductClothing_-_-_-242066.jpg%3Fv%3D1717047117&feedId=114294&k=86bfb0254379c7e0a8688011320a37a739c49810",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Danketsu_Netherlands_Retro_Jersey_-_Orange_-_ViaductClothing_-_-_-242066.jpg%3Fv%3D1717047117&feedId=114294&k=86bfb0254379c7e0a8688011320a37a739c49810"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "orange"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325869&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325869&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 90,
-    "compareAtPrice": 60,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-danketsu-netherlands-retro-jersey-orange-size-s-41448210"
+    "popularityScore": 97,
+    "compareAtPrice": 33,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-terra-love-o-shape-shorts-brown-size-s-269370038"
   },
   {
     "id": 302663366,
@@ -19898,8 +19489,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192737&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -19907,30 +19498,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 89,
+    "popularityScore": 96,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-3-stripes-flared-firebird-track-pants-ash-pearl-size-m-302663366"
   },
   {
-    "id": 141966829,
-    "brand": "adidas Originals",
-    "name": "adidas Originals R.Y.V. Oversize Tee - Multi | Size: XS",
-    "description": "Brighten up the world. The adidas Reveal Your Voice collection embraces self-expression. This adidas tee shows off a colourful design reminiscent of marbled paint so you can bring some brightness wherever you go.Ribbed crewneck100% cotton single jerseyShort s...",
-    "price": 19.99,
+    "id": 243977479,
+    "brand": "Nike",
+    "name": "Nike Tribute Full Zip Polyester Tracksuit - Royal Blue | Size: S",
+    "description": "Revelling in the current retro revival trend, Nike deliver this off-white tracksuit that are trimmed with sporting striped taping down each outseam. Secured with an elasticated waistband, the relaxed pair have a trio of handy pockets and come complete with co...",
+    "price": 89.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_R.Y.V._Oversize_Tee_-_Multi_-_ViaductClothing_-_-_-253454.jpg%3Fv%3D1740680864&feedId=114294&k=d09d948310efeb38216700b5750a44d64a0e1d12",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FNike_Tribute_Full_Zip_Polyester_Tracksuit_-_Royal_Blue_-_ViaductClothing_-_-_-295657.jpg%3Fv%3D1717102760&feedId=114294&k=b66e304e1d8159cf49de94b3810954c1ed584996",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_R.Y.V._Oversize_Tee_-_Multi_-_ViaductClothing_-_-_-253454.jpg%3Fv%3D1740680864&feedId=114294&k=d09d948310efeb38216700b5750a44d64a0e1d12"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FNike_Tribute_Full_Zip_Polyester_Tracksuit_-_Royal_Blue_-_ViaductClothing_-_-_-295657.jpg%3Fv%3D1717102760&feedId=114294&k=b66e304e1d8159cf49de94b3810954c1ed584996"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
+    "category": "blazer",
     "subcategory": "General Clothing",
     "colors": [
-      "multicolor"
+      "blue"
     ],
     "materials": [
-      "cotton"
+      "polyester"
     ],
     "vibe": [
       "contemporary"
@@ -19942,7 +19533,7 @@ export const verifiedProducts: Product[] = [
       "everyday"
     ],
     "season": [
-      "all season"
+      "winter"
     ],
     "gender": [
       "unisex"
@@ -19950,83 +19541,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325873&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325848&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325873&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325848&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 88,
-    "compareAtPrice": 38,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-r-y-v-oversize-tee-multi-size-xs-141966829"
-  },
-  {
-    "id": 506881568,
-    "brand": "Adidas",
-    "name": "adidas Short Length Colorblock 3 Stripes Swim Shorts - Black / Grey Six | Size: XS",
-    "description": "Relax under a beach umbrella or play catch with the dog in the surf. These adidas swim shorts are made of woven fabric that's lightweight and quick-drying. Blocks of colour and classic 3-Stripes give them a sporty look. This product is made with Primegreen, a...",
-    "price": 14.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGrey_Six_-_ViaductClothing_-_-_-283151.jpg%3Fv%3D1717086702&feedId=114294&k=0ecbf56c4d079f110dc096ddeaacd148c127c299",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGrey_Six_-_ViaductClothing_-_-_-283151.jpg%3Fv%3D1717086702&feedId=114294&k=0ecbf56c4d079f110dc096ddeaacd148c127c299"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "black"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325881&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325881&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 87,
-    "compareAtPrice": 33,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-short-length-colorblock-3-stripes-swim-shorts-black-grey-six-size-xs-506881568"
+    "popularityScore": 95,
+    "compareAtPrice": 110,
+    "brandSlug": "nike",
+    "productSlug": "nike-nike-tribute-full-zip-polyester-tracksuit-royal-blue-size-s-243977479"
   },
   {
     "id": 470439556,
@@ -20073,8 +19606,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192739&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -20082,27 +19615,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 86,
+    "popularityScore": 94,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-knitted-3-stripes-short-tee-cream-white-size-s-470439556"
   },
   {
-    "id": 607547282,
-    "brand": "Adidas",
-    "name": "adidas Classic 3-Stripes Swim Shorts - Power Pink / Team Victory Red | Size: XS",
-    "description": "Surfing, paddleboarding or just floating on a raft. Whatever you do in the water, these adidas swim shorts keep you comfortable. They have a very short length and inner briefs for full coverage. Lightweight, quick-drying fabric lets you transition easily from...",
-    "price": 14.99,
+    "id": 175669162,
+    "brand": "adidas Originals",
+    "name": "adidas Originals ADV Adventure Archive AOP Shorts - Purple | Size: XS",
+    "description": "Covered with a psychedelic pattern that’s borrowed from the adidas archive, these purple shorts are made using lightweight nylon. They’re inspired by the styles worn by rock climbers in the ‘80s, and completed with embroidered chameleon branding at one thigh....",
+    "price": 29.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTeam_Victory_Red_-_ViaductClothing_-_-_-222179-Photoroom.jpg%3Fv%3D1741170857&feedId=114294&k=6ea9e7334eb7b5a01eedbab26086a3b2d2900dcb",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_ADV_Adventure_Archive_AOP_Shorts_-_Purple_-_ViaductClothing_-_-_-236267.jpg%3Fv%3D1717038159&feedId=114294&k=5f6f76d9c724a41fec33f721ce5db501d85bc024",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTeam_Victory_Red_-_ViaductClothing_-_-_-222179-Photoroom.jpg%3Fv%3D1741170857&feedId=114294&k=6ea9e7334eb7b5a01eedbab26086a3b2d2900dcb"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_ADV_Adventure_Archive_AOP_Shorts_-_Purple_-_ViaductClothing_-_-_-236267.jpg%3Fv%3D1717038159&feedId=114294&k=5f6f76d9c724a41fec33f721ce5db501d85bc024"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "pink"
+      "purple"
     ],
     "materials": [
       "mixed material"
@@ -20125,25 +19658,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325887&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325861&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325887&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325861&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 85,
-    "compareAtPrice": 28,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-classic-3-stripes-swim-shorts-power-pink-team-victory-red-size-xs-607547282"
+    "popularityScore": 93,
+    "compareAtPrice": 45,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-adv-adventure-archive-aop-shorts-purple-size-xs-175669162"
   },
   {
     "id": 217642438,
@@ -20190,8 +19723,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192742&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -20199,27 +19732,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
+    "popularityScore": 92,
     "compareAtPrice": 130,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-basketball-long-tee-semi-screaming-green-size-m-217642438"
   },
   {
-    "id": 176507805,
-    "brand": "Adidas",
-    "name": "adidas Knee-Length Graphic Board Shorts - Hazy Blue / Crew Navy | Size: 28\"",
-    "description": "Bring your skateboard, towels and playlist. These adidas skate shorts are made for a day at the beach. The lightweight fast-drying material keeps you comfortable in and out of the water. The print was inspired by the waves of the ocean, which always change co...",
-    "price": 19.99,
+    "id": 75003448,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Danketsu Netherlands Retro Jersey - Orange | Size: XS",
+    "description": "Passion for the game isn't limited to the stadium. We cheer for our teams from our homes, from tables, alongside friends and surrounded by strangers. Around the world, it unites us. This adidas Jersey celebrates exactly that. The unmistakable pattern from the...",
+    "price": 39.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FCrew_Navy_-_ViaductClothing_-_-_-226634.jpg%3Fv%3D1717028076&feedId=114294&k=81c45f8013730ccc28f285a20cc8004f6a6c41c5",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Danketsu_Netherlands_Retro_Jersey_-_Orange_-_ViaductClothing_-_-_-242066.jpg%3Fv%3D1717047117&feedId=114294&k=86bfb0254379c7e0a8688011320a37a739c49810",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FCrew_Navy_-_ViaductClothing_-_-_-226634.jpg%3Fv%3D1717028076&feedId=114294&k=81c45f8013730ccc28f285a20cc8004f6a6c41c5"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Danketsu_Netherlands_Retro_Jersey_-_Orange_-_ViaductClothing_-_-_-242066.jpg%3Fv%3D1717047117&feedId=114294&k=86bfb0254379c7e0a8688011320a37a739c49810"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "blue"
+      "orange"
     ],
     "materials": [
       "mixed material"
@@ -20242,25 +19775,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325891&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325867&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325891&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325867&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
-    "compareAtPrice": 50,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-knee-length-graphic-board-shorts-hazy-blue-crew-navy-size-28-176507805"
+    "popularityScore": 91,
+    "compareAtPrice": 60,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-danketsu-netherlands-retro-jersey-orange-size-xs-75003448"
   },
   {
     "id": 251197676,
@@ -20306,8 +19839,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192744&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -20315,30 +19848,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 82,
+    "popularityScore": 90,
     "compareAtPrice": 35,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-codes-doodle-scooter-graphic-tee-warm-sandstone-size-2xl-251197676"
   },
   {
-    "id": 142952567,
+    "id": 41448210,
     "brand": "adidas Originals",
-    "name": "adidas Originals ADV Adventure Mountain Logo Tee - White | Size: XS",
-    "description": "Get out exploring with adidas and this white tee. The pure cotton construction ensures comfort, whether you’re in the city or on the trails, and is finished with a mountain range graphic that inspires adventure.100% CottonRibbed CrewneckPrinted BrandingProduc...",
-    "price": 16.99,
+    "name": "adidas Originals Danketsu Netherlands Retro Jersey - Orange | Size: S",
+    "description": "Passion for the game isn't limited to the stadium. We cheer for our teams from our homes, from tables, alongside friends and surrounded by strangers. Around the world, it unites us. This adidas Jersey celebrates exactly that. The unmistakable pattern from the...",
+    "price": 39.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_ADV_Adventure_Mountain_Logo_Tee_-_White_-_ViaductClothing_-_-_-236707.jpg%3Fv%3D1717038625&feedId=114294&k=ece84927d3beb5e8242ebc48eaf99806bcede1b0",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Danketsu_Netherlands_Retro_Jersey_-_Orange_-_ViaductClothing_-_-_-242066.jpg%3Fv%3D1717047117&feedId=114294&k=86bfb0254379c7e0a8688011320a37a739c49810",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_ADV_Adventure_Mountain_Logo_Tee_-_White_-_ViaductClothing_-_-_-236707.jpg%3Fv%3D1717038625&feedId=114294&k=ece84927d3beb5e8242ebc48eaf99806bcede1b0"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Danketsu_Netherlands_Retro_Jersey_-_Orange_-_ViaductClothing_-_-_-242066.jpg%3Fv%3D1717047117&feedId=114294&k=86bfb0254379c7e0a8688011320a37a739c49810"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
+    "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "white"
+      "orange"
     ],
     "materials": [
-      "cotton"
+      "mixed material"
     ],
     "vibe": [
       "contemporary"
@@ -20358,25 +19891,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325893&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325869&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325893&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325869&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
-    "compareAtPrice": 28,
+    "popularityScore": 89,
+    "compareAtPrice": 60,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-adv-adventure-mountain-logo-tee-white-size-xs-142952567"
+    "productSlug": "adidas-originals-adidas-originals-danketsu-netherlands-retro-jersey-orange-size-s-41448210"
   },
   {
     "id": 267975295,
@@ -20422,8 +19955,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192745&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -20431,30 +19964,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 80,
+    "popularityScore": 88,
     "compareAtPrice": 35,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-codes-doodle-camp-graphic-t-shirt-night-indigo-size-2xl-267975295"
   },
   {
-    "id": 75842091,
-    "brand": "Adidas",
-    "name": "adidas x Daniel Patrick Hoops Thermal Tee - Grey | Size: XS",
-    "description": "A short sleeve tee designed in collaboration with Daniel Patrick.Off the hardwood and into the outdoors. Slip on this adidas basketball t-shirt made in collaboration with Daniel Patrick, and you'll see why waffle fabric is a common element on outdoor apparel....",
-    "price": 24.99,
+    "id": 141966829,
+    "brand": "adidas Originals",
+    "name": "adidas Originals R.Y.V. Oversize Tee - Multi | Size: XS",
+    "description": "Brighten up the world. The adidas Reveal Your Voice collection embraces self-expression. This adidas tee shows off a colourful design reminiscent of marbled paint so you can bring some brightness wherever you go.Ribbed crewneck100% cotton single jerseyShort s...",
+    "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_x_Daniel_Patrick_Hoops_Thermal_Tee_-_Grey_-_ViaductClothing_-_-_-290367.jpg%3Fv%3D1741256905&feedId=114294&k=d56f061cbc360318ca8cb8e72cefa37b8399cabb",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_R.Y.V._Oversize_Tee_-_Multi_-_ViaductClothing_-_-_-253454.jpg%3Fv%3D1740680864&feedId=114294&k=d09d948310efeb38216700b5750a44d64a0e1d12",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_x_Daniel_Patrick_Hoops_Thermal_Tee_-_Grey_-_ViaductClothing_-_-_-290367.jpg%3Fv%3D1741256905&feedId=114294&k=d56f061cbc360318ca8cb8e72cefa37b8399cabb"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_R.Y.V._Oversize_Tee_-_Multi_-_ViaductClothing_-_-_-253454.jpg%3Fv%3D1740680864&feedId=114294&k=d09d948310efeb38216700b5750a44d64a0e1d12"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "tshirt",
     "subcategory": "General Clothing",
     "colors": [
-      "grey"
+      "multicolor"
     ],
     "materials": [
-      "mixed material"
+      "cotton"
     ],
     "vibe": [
       "contemporary"
@@ -20469,30 +20002,30 @@ export const verifiedProducts: Product[] = [
       "all season"
     ],
     "gender": [
-      "men"
+      "unisex"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325897&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325873&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325897&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325873&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 79,
-    "compareAtPrice": 63,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-x-daniel-patrick-hoops-thermal-tee-grey-size-xs-75842091"
+    "popularityScore": 87,
+    "compareAtPrice": 38,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-r-y-v-oversize-tee-multi-size-xs-141966829"
   },
   {
     "id": 284752914,
@@ -20539,8 +20072,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192746&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -20548,27 +20081,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 78,
+    "popularityScore": 86,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-tiro-cut-3-stripes-summer-woven-pants-preloved-crimson-sandy-pink-size-s-284752914"
   },
   {
-    "id": 42286853,
+    "id": 506881568,
     "brand": "Adidas",
-    "name": "adidas x Daniel Patrick Hoops Thermal Tee - Grey | Size: M",
-    "description": "A short sleeve tee designed in collaboration with Daniel Patrick.Off the hardwood and into the outdoors. Slip on this adidas basketball t-shirt made in collaboration with Daniel Patrick, and you'll see why waffle fabric is a common element on outdoor apparel....",
-    "price": 24.99,
+    "name": "adidas Short Length Colorblock 3 Stripes Swim Shorts - Black / Grey Six | Size: XS",
+    "description": "Relax under a beach umbrella or play catch with the dog in the surf. These adidas swim shorts are made of woven fabric that's lightweight and quick-drying. Blocks of colour and classic 3-Stripes give them a sporty look. This product is made with Primegreen, a...",
+    "price": 14.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_x_Daniel_Patrick_Hoops_Thermal_Tee_-_Grey_-_ViaductClothing_-_-_-290367.jpg%3Fv%3D1741256905&feedId=114294&k=d56f061cbc360318ca8cb8e72cefa37b8399cabb",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGrey_Six_-_ViaductClothing_-_-_-283151.jpg%3Fv%3D1717086702&feedId=114294&k=0ecbf56c4d079f110dc096ddeaacd148c127c299",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_x_Daniel_Patrick_Hoops_Thermal_Tee_-_Grey_-_ViaductClothing_-_-_-290367.jpg%3Fv%3D1741256905&feedId=114294&k=d56f061cbc360318ca8cb8e72cefa37b8399cabb"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FGrey_Six_-_ViaductClothing_-_-_-283151.jpg%3Fv%3D1717086702&feedId=114294&k=0ecbf56c4d079f110dc096ddeaacd148c127c299"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
+    "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "grey"
+      "black"
     ],
     "materials": [
       "mixed material"
@@ -20591,25 +20124,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325899&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325881&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325899&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325881&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 77,
-    "compareAtPrice": 63,
+    "popularityScore": 85,
+    "compareAtPrice": 33,
     "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-x-daniel-patrick-hoops-thermal-tee-grey-size-m-42286853"
+    "productSlug": "adidas-adidas-short-length-colorblock-3-stripes-swim-shorts-black-grey-six-size-xs-506881568"
   },
   {
     "id": 301530533,
@@ -20656,8 +20189,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192747&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -20665,27 +20198,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 84,
     "compareAtPrice": 47.3,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-7-8-training-leggings-black-size-xs-301530533"
   },
   {
-    "id": 350857951,
+    "id": 607547282,
     "brand": "Adidas",
-    "name": "adidas Trae Young Basketball Shorts - Glow Blue / Victory Blue | Size: XS",
-    "description": "Dare to be great. Fuel your hoops dreams in these adidas basketball shorts. Designed in collaboration with Trae Young in celebration of his creative drive and always-ready-to-score energy, they're made of soft cotton-blend French terry so you can make your mo...",
+    "name": "adidas Classic 3-Stripes Swim Shorts - Power Pink / Team Victory Red | Size: XS",
+    "description": "Surfing, paddleboarding or just floating on a raft. Whatever you do in the water, these adidas swim shorts keep you comfortable. They have a very short length and inner briefs for full coverage. Lightweight, quick-drying fabric lets you transition easily from...",
     "price": 14.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FVictory_Blue_-_ViaductClothing_-_-_-287415.jpg%3Fv%3D1717092172&feedId=114294&k=9915af94353cbee390b64800a265210e7a8e53d4",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTeam_Victory_Red_-_ViaductClothing_-_-_-222179-Photoroom.jpg%3Fv%3D1741170857&feedId=114294&k=6ea9e7334eb7b5a01eedbab26086a3b2d2900dcb",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FVictory_Blue_-_ViaductClothing_-_-_-287415.jpg%3Fv%3D1717092172&feedId=114294&k=9915af94353cbee390b64800a265210e7a8e53d4"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FTeam_Victory_Red_-_ViaductClothing_-_-_-222179-Photoroom.jpg%3Fv%3D1741170857&feedId=114294&k=6ea9e7334eb7b5a01eedbab26086a3b2d2900dcb"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "blue"
+      "pink"
     ],
     "materials": [
       "mixed material"
@@ -20708,25 +20241,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325905&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325887&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325905&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325887&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 75,
-    "compareAtPrice": 38,
+    "popularityScore": 83,
+    "compareAtPrice": 28,
     "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-trae-young-basketball-shorts-glow-blue-victory-blue-size-xs-350857951"
+    "productSlug": "adidas-adidas-classic-3-stripes-swim-shorts-power-pink-team-victory-red-size-xs-607547282"
   },
   {
     "id": 318308152,
@@ -20773,8 +20306,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192748&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -20782,21 +20315,21 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 74,
+    "popularityScore": 82,
     "compareAtPrice": 47.3,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-7-8-training-leggings-black-size-s-318308152"
   },
   {
-    "id": 367635570,
+    "id": 176507805,
     "brand": "Adidas",
-    "name": "adidas Trae Young Basketball Shorts - Glow Blue / Victory Blue | Size: S",
-    "description": "Dare to be great. Fuel your hoops dreams in these adidas basketball shorts. Designed in collaboration with Trae Young in celebration of his creative drive and always-ready-to-score energy, they're made of soft cotton-blend French terry so you can make your mo...",
-    "price": 14.99,
+    "name": "adidas Knee-Length Graphic Board Shorts - Hazy Blue / Crew Navy | Size: 28\"",
+    "description": "Bring your skateboard, towels and playlist. These adidas skate shorts are made for a day at the beach. The lightweight fast-drying material keeps you comfortable in and out of the water. The print was inspired by the waves of the ocean, which always change co...",
+    "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FVictory_Blue_-_ViaductClothing_-_-_-287415.jpg%3Fv%3D1717092172&feedId=114294&k=9915af94353cbee390b64800a265210e7a8e53d4",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FCrew_Navy_-_ViaductClothing_-_-_-226634.jpg%3Fv%3D1717028076&feedId=114294&k=81c45f8013730ccc28f285a20cc8004f6a6c41c5",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FVictory_Blue_-_ViaductClothing_-_-_-287415.jpg%3Fv%3D1717092172&feedId=114294&k=9915af94353cbee390b64800a265210e7a8e53d4"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FCrew_Navy_-_ViaductClothing_-_-_-226634.jpg%3Fv%3D1717028076&feedId=114294&k=81c45f8013730ccc28f285a20cc8004f6a6c41c5"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "trousers",
@@ -20825,25 +20358,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325906&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325891&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325906&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325891&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
-    "compareAtPrice": 38,
+    "popularityScore": 81,
+    "compareAtPrice": 50,
     "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-trae-young-basketball-shorts-glow-blue-victory-blue-size-s-367635570"
+    "productSlug": "adidas-adidas-knee-length-graphic-board-shorts-hazy-blue-crew-navy-size-28-176507805"
   },
   {
     "id": 335085771,
@@ -20889,8 +20422,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192749&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -20898,30 +20431,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 80,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-sporty-and-rich-cap-chalk-white-green-size-one-size-fits-most-335085771"
   },
   {
-    "id": 334227427,
-    "brand": "Under Armour",
-    "name": "Under Armour Women's HeatGear Armour Bike Shorts - Pink | Size: XS",
-    "description": "HeatGear® Armour is our original performance baselayer—the one you put on first and take off last. So we made it extra comfortable by wicking sweat and stretching so you can move no matter what.Super-light HeatGear® fabric delivers superior coverage without w...",
-    "price": 22.99,
+    "id": 142952567,
+    "brand": "adidas Originals",
+    "name": "adidas Originals ADV Adventure Mountain Logo Tee - White | Size: XS",
+    "description": "Get out exploring with adidas and this white tee. The pure cotton construction ensures comfort, whether you’re in the city or on the trails, and is finished with a mountain range graphic that inspires adventure.100% CottonRibbed CrewneckPrinted BrandingProduc...",
+    "price": 16.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Women_s_HeatGear_Armour_Bike_Shorts_-_Pink_-_ViaductClothing_-_-_-300743.jpg%3Fv%3D1717109302&feedId=114294&k=5369ff758ee1062261b0584d3e2d64f8c11b2dc3",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_ADV_Adventure_Mountain_Logo_Tee_-_White_-_ViaductClothing_-_-_-236707.jpg%3Fv%3D1717038625&feedId=114294&k=ece84927d3beb5e8242ebc48eaf99806bcede1b0",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Women_s_HeatGear_Armour_Bike_Shorts_-_Pink_-_ViaductClothing_-_-_-300743.jpg%3Fv%3D1717109302&feedId=114294&k=5369ff758ee1062261b0584d3e2d64f8c11b2dc3"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_ADV_Adventure_Mountain_Logo_Tee_-_White_-_ViaductClothing_-_-_-236707.jpg%3Fv%3D1717038625&feedId=114294&k=ece84927d3beb5e8242ebc48eaf99806bcede1b0"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
+    "category": "tshirt",
     "subcategory": "General Clothing",
     "colors": [
-      "pink"
+      "white"
     ],
     "materials": [
-      "mixed material"
+      "cotton"
     ],
     "vibe": [
       "contemporary"
@@ -20936,31 +20469,30 @@ export const verifiedProducts: Product[] = [
       "all season"
     ],
     "gender": [
-      "women",
-      "men"
+      "unisex"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325912&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325893&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325912&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325893&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
-    "compareAtPrice": 30,
-    "brandSlug": "under-armour",
-    "productSlug": "under-armour-under-armour-women-s-heatgear-armour-bike-shorts-pink-size-xs-334227427"
+    "popularityScore": 79,
+    "compareAtPrice": 28,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-adv-adventure-mountain-logo-tee-white-size-xs-142952567"
   },
   {
     "id": 15657622,
@@ -21006,8 +20538,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192751&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -21015,27 +20547,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 78,
     "compareAtPrice": 80,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-los-angeles-fc-x-nts-ubp-track-pants-grey-size-s-15657622"
   },
   {
-    "id": 434893141,
-    "brand": "Under Armour",
-    "name": "Under Armour Women's Mid Crossback Printed Sports Bra - Pink | Size: XS",
-    "description": "Bras shouldn't be complicated. They should be comfortable and they should be supportive. So we went straight to the source and asked real women how to make their favorite UA bra even better. And it worked.Delivers strategic support, tailored for medium-suppor...",
-    "price": 19.99,
+    "id": 75842091,
+    "brand": "Adidas",
+    "name": "adidas x Daniel Patrick Hoops Thermal Tee - Grey | Size: XS",
+    "description": "A short sleeve tee designed in collaboration with Daniel Patrick.Off the hardwood and into the outdoors. Slip on this adidas basketball t-shirt made in collaboration with Daniel Patrick, and you'll see why waffle fabric is a common element on outdoor apparel....",
+    "price": 24.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Women_s_Mid_Crossback_Printed_Sports_Bra_-_Pink_-_ViaductClothing_-_-_-300869.jpg%3Fv%3D1717109467&feedId=114294&k=9b43a5ce26e9cf2a0d71d643ec0df0e99cf77a65",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_x_Daniel_Patrick_Hoops_Thermal_Tee_-_Grey_-_ViaductClothing_-_-_-290367.jpg%3Fv%3D1741256905&feedId=114294&k=d56f061cbc360318ca8cb8e72cefa37b8399cabb",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Women_s_Mid_Crossback_Printed_Sports_Bra_-_Pink_-_ViaductClothing_-_-_-300869.jpg%3Fv%3D1717109467&feedId=114294&k=9b43a5ce26e9cf2a0d71d643ec0df0e99cf77a65"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_x_Daniel_Patrick_Hoops_Thermal_Tee_-_Grey_-_ViaductClothing_-_-_-290367.jpg%3Fv%3D1741256905&feedId=114294&k=d56f061cbc360318ca8cb8e72cefa37b8399cabb"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "jewellery",
+    "category": "tshirt",
     "subcategory": "General Clothing",
     "colors": [
-      "pink"
+      "grey"
     ],
     "materials": [
       "mixed material"
@@ -21053,31 +20585,30 @@ export const verifiedProducts: Product[] = [
       "all season"
     ],
     "gender": [
-      "women",
       "men"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325914&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325897&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325914&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325897&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
-    "compareAtPrice": 34,
-    "brandSlug": "under-armour",
-    "productSlug": "under-armour-under-armour-women-s-mid-crossback-printed-sports-bra-pink-size-xs-434893141"
+    "popularityScore": 77,
+    "compareAtPrice": 63,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-x-daniel-patrick-hoops-thermal-tee-grey-size-xs-75842091"
   },
   {
     "id": 782102384,
@@ -21124,8 +20655,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192753&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -21133,10 +20664,592 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 76,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-adicolor-70s-montreal-track-top-shadow-brown-size-xs-782102384"
+  },
+  {
+    "id": 42286853,
+    "brand": "Adidas",
+    "name": "adidas x Daniel Patrick Hoops Thermal Tee - Grey | Size: M",
+    "description": "A short sleeve tee designed in collaboration with Daniel Patrick.Off the hardwood and into the outdoors. Slip on this adidas basketball t-shirt made in collaboration with Daniel Patrick, and you'll see why waffle fabric is a common element on outdoor apparel....",
+    "price": 24.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_x_Daniel_Patrick_Hoops_Thermal_Tee_-_Grey_-_ViaductClothing_-_-_-290367.jpg%3Fv%3D1741256905&feedId=114294&k=d56f061cbc360318ca8cb8e72cefa37b8399cabb",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_x_Daniel_Patrick_Hoops_Thermal_Tee_-_Grey_-_ViaductClothing_-_-_-290367.jpg%3Fv%3D1741256905&feedId=114294&k=d56f061cbc360318ca8cb8e72cefa37b8399cabb"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "grey"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325899&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325899&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 75,
+    "compareAtPrice": 63,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-x-daniel-patrick-hoops-thermal-tee-grey-size-m-42286853"
+  },
+  {
+    "id": 82768098,
+    "brand": "adidas Originals",
+    "name": "adidas Originals 90s Graphic Print T-Shirt - Black | Size: XS",
+    "description": "We're bringing back the '90s one gritty, grunge-worthy style at a time. This adidas graphic tee digs deep through the archives for a look that's begging for recreation. Made from all cotton with a loose, laid-back fit, it has an embroidered Trefoil on the che...",
+    "price": 24.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJN1279_3.jpg%3Fv%3D1791278360&feedId=114294&k=989f5532cb4f3c6de4e55143f384655b69325c79",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJN1279_3.jpg%3Fv%3D1791278360&feedId=114294&k=989f5532cb4f3c6de4e55143f384655b69325c79"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "black"
+    ],
+    "materials": [
+      "cotton"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192755&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192755&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 74,
+    "compareAtPrice": 38,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-90s-graphic-print-t-shirt-black-size-xs-82768098"
+  },
+  {
+    "id": 350857951,
+    "brand": "Adidas",
+    "name": "adidas Trae Young Basketball Shorts - Glow Blue / Victory Blue | Size: XS",
+    "description": "Dare to be great. Fuel your hoops dreams in these adidas basketball shorts. Designed in collaboration with Trae Young in celebration of his creative drive and always-ready-to-score energy, they're made of soft cotton-blend French terry so you can make your mo...",
+    "price": 14.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FVictory_Blue_-_ViaductClothing_-_-_-287415.jpg%3Fv%3D1717092172&feedId=114294&k=9915af94353cbee390b64800a265210e7a8e53d4",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FVictory_Blue_-_ViaductClothing_-_-_-287415.jpg%3Fv%3D1717092172&feedId=114294&k=9915af94353cbee390b64800a265210e7a8e53d4"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "blue"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325905&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325905&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 73,
+    "compareAtPrice": 38,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-trae-young-basketball-shorts-glow-blue-victory-blue-size-xs-350857951"
+  },
+  {
+    "id": 166656193,
+    "brand": "adidas Originals",
+    "name": "adidas Originals EQT Graphic Tee - Cloud White | Size: 2XL",
+    "description": "This adidas tee is all about the simple yet bold expression. The graphic on the chest pays tribute to the adidas Equipment line while rooting the whole thing in heritage. Made of soft cotton, it delivers the comfort you expect from your new favourite tee.Prod...",
+    "price": 34.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJN4845_01_laydown_1.jpg%3Fv%3D1791278680&feedId=114294&k=770e3a77530fd1ec88fcd1fafebf2f43cc26eb8b",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJN4845_01_laydown_1.jpg%3Fv%3D1791278680&feedId=114294&k=770e3a77530fd1ec88fcd1fafebf2f43cc26eb8b"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "white"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192758&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192758&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 72,
+    "compareAtPrice": 60,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-eqt-graphic-tee-cloud-white-size-2xl-166656193"
+  },
+  {
+    "id": 367635570,
+    "brand": "Adidas",
+    "name": "adidas Trae Young Basketball Shorts - Glow Blue / Victory Blue | Size: S",
+    "description": "Dare to be great. Fuel your hoops dreams in these adidas basketball shorts. Designed in collaboration with Trae Young in celebration of his creative drive and always-ready-to-score energy, they're made of soft cotton-blend French terry so you can make your mo...",
+    "price": 14.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FVictory_Blue_-_ViaductClothing_-_-_-287415.jpg%3Fv%3D1717092172&feedId=114294&k=9915af94353cbee390b64800a265210e7a8e53d4",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FVictory_Blue_-_ViaductClothing_-_-_-287415.jpg%3Fv%3D1717092172&feedId=114294&k=9915af94353cbee390b64800a265210e7a8e53d4"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "blue"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325906&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325906&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 71,
+    "compareAtPrice": 38,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-trae-young-basketball-shorts-glow-blue-victory-blue-size-s-367635570"
+  },
+  {
+    "id": 149878574,
+    "brand": "adidas Originals",
+    "name": "adidas Originals EQT Graphic T-Shirt 1 - Equipment Blue | Size: XS",
+    "description": "A direct response to '80s fashion extravagance, the original adidas Equipment line launched in the 1990 with an eye on minimalism. This adidas EQT Tee is a result of those years, carrying with it the design principle of the line. The loose fit creates an even...",
+    "price": 34.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FEQT_Graphic_T-Shirt_1_Blue_JN4847_01_laydown.jpg%3Fv%3D1791278804&feedId=114294&k=7f9d4a81c05af984c19d36dee8a3078175d6289e",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FEQT_Graphic_T-Shirt_1_Blue_JN4847_01_laydown.jpg%3Fv%3D1791278804&feedId=114294&k=7f9d4a81c05af984c19d36dee8a3078175d6289e"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "blue"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192759&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192759&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 70,
+    "compareAtPrice": 60,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-eqt-graphic-t-shirt-1-equipment-blue-size-xs-149878574"
+  },
+  {
+    "id": 334227427,
+    "brand": "Under Armour",
+    "name": "Under Armour Women's HeatGear Armour Bike Shorts - Pink | Size: XS",
+    "description": "HeatGear® Armour is our original performance baselayer—the one you put on first and take off last. So we made it extra comfortable by wicking sweat and stretching so you can move no matter what.Super-light HeatGear® fabric delivers superior coverage without w...",
+    "price": 22.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Women_s_HeatGear_Armour_Bike_Shorts_-_Pink_-_ViaductClothing_-_-_-300743.jpg%3Fv%3D1717109302&feedId=114294&k=5369ff758ee1062261b0584d3e2d64f8c11b2dc3",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Women_s_HeatGear_Armour_Bike_Shorts_-_Pink_-_ViaductClothing_-_-_-300743.jpg%3Fv%3D1717109302&feedId=114294&k=5369ff758ee1062261b0584d3e2d64f8c11b2dc3"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "pink"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "women",
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325912&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325912&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 99,
+    "compareAtPrice": 30,
+    "brandSlug": "under-armour",
+    "productSlug": "under-armour-under-armour-women-s-heatgear-armour-bike-shorts-pink-size-xs-334227427"
+  },
+  {
+    "id": 133248050,
+    "brand": "adidas Originals",
+    "name": "adidas Originals EQT Graphic T-Shirt 1 - Equipment Blue | Size: XL",
+    "description": "A direct response to '80s fashion extravagance, the original adidas Equipment line launched in the 1990 with an eye on minimalism. This adidas EQT Tee is a result of those years, carrying with it the design principle of the line. The loose fit creates an even...",
+    "price": 34.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FEQT_Graphic_T-Shirt_1_Blue_JN4847_01_laydown.jpg%3Fv%3D1791278804&feedId=114294&k=7f9d4a81c05af984c19d36dee8a3078175d6289e",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FEQT_Graphic_T-Shirt_1_Blue_JN4847_01_laydown.jpg%3Fv%3D1791278804&feedId=114294&k=7f9d4a81c05af984c19d36dee8a3078175d6289e"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "blue"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192760&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192760&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 98,
+    "compareAtPrice": 60,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-eqt-graphic-t-shirt-1-equipment-blue-size-xl-133248050"
+  },
+  {
+    "id": 434893141,
+    "brand": "Under Armour",
+    "name": "Under Armour Women's Mid Crossback Printed Sports Bra - Pink | Size: XS",
+    "description": "Bras shouldn't be complicated. They should be comfortable and they should be supportive. So we went straight to the source and asked real women how to make their favorite UA bra even better. And it worked.Delivers strategic support, tailored for medium-suppor...",
+    "price": 19.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Women_s_Mid_Crossback_Printed_Sports_Bra_-_Pink_-_ViaductClothing_-_-_-300869.jpg%3Fv%3D1717109467&feedId=114294&k=9b43a5ce26e9cf2a0d71d643ec0df0e99cf77a65",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Women_s_Mid_Crossback_Printed_Sports_Bra_-_Pink_-_ViaductClothing_-_-_-300869.jpg%3Fv%3D1717109467&feedId=114294&k=9b43a5ce26e9cf2a0d71d643ec0df0e99cf77a65"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "jewellery",
+    "subcategory": "General Clothing",
+    "colors": [
+      "pink"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "women",
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325914&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325914&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 97,
+    "compareAtPrice": 34,
+    "brandSlug": "under-armour",
+    "productSlug": "under-armour-under-armour-women-s-mid-crossback-printed-sports-bra-pink-size-xs-434893141"
+  },
+  {
+    "id": 66137574,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Adicolor Woven Firebird Track Top - Trace Brown | Size: XS",
+    "description": "This adidas track top ushers in a new era of casual style. A reimagined classic, it features a loose, relaxed silhouette for an easygoing vibe whether lounging or on the go. Subtle branding provides an understated nod to adidas' athletic heritage. Wear it for...",
+    "price": 44.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FAdicolor_Woven_Firebird_Track_Top_Brown_JP1023_01_laydown.jpg%3Fv%3D1791279309&feedId=114294&k=3229bb1fc6fa0bdf85fbde397d9e9bfb13564493",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FAdicolor_Woven_Firebird_Track_Top_Brown_JP1023_01_laydown.jpg%3Fv%3D1791279309&feedId=114294&k=3229bb1fc6fa0bdf85fbde397d9e9bfb13564493"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "brown"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192764&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192764&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 96,
+    "compareAtPrice": 70,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-adicolor-woven-firebird-track-top-trace-brown-size-xs-66137574"
   },
   {
     "id": 401337903,
@@ -21183,8 +21296,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325916&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -21192,30 +21305,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 95,
     "compareAtPrice": 42,
     "brandSlug": "under-armour",
     "productSlug": "under-armour-under-armour-women-s-heatgear-armour-no-slip-waistband-printed-leggings-tights-size-xs-401337903"
   },
   {
-    "id": 82768098,
+    "id": 234060859,
     "brand": "adidas Originals",
-    "name": "adidas Originals 90s Graphic Print T-Shirt - Black | Size: XS",
-    "description": "We're bringing back the '90s one gritty, grunge-worthy style at a time. This adidas graphic tee digs deep through the archives for a look that's begging for recreation. Made from all cotton with a loose, laid-back fit, it has an embroidered Trefoil on the che...",
-    "price": 24.99,
+    "name": "adidas Originals Adicolor Mock Eyelet Vest - Collegiate Green | Size: XS",
+    "description": "Take your casual style to a new level with this adidas vest. A modern wardrobe essential, it is an easy choice for time with friends or weekend errands thanks to the loose fit and stretchy, breathable mesh fabric. Modern colours add standout style, while cont...",
+    "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJN1279_3.jpg%3Fv%3D1791278360&feedId=114294&k=989f5532cb4f3c6de4e55143f384655b69325c79",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FColete_Adicolor_Mock_Eyelet_Verde_JP1096_01_laydown.jpg%3Fv%3D1791279662&feedId=114294&k=bca508f2dd9fe76b06213f8dc3745bb99219584b",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJN1279_3.jpg%3Fv%3D1791278360&feedId=114294&k=989f5532cb4f3c6de4e55143f384655b69325c79"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FColete_Adicolor_Mock_Eyelet_Verde_JP1096_01_laydown.jpg%3Fv%3D1791279662&feedId=114294&k=bca508f2dd9fe76b06213f8dc3745bb99219584b"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "tshirt",
     "subcategory": "General Clothing",
     "colors": [
-      "black"
+      "green"
     ],
     "materials": [
-      "cotton"
+      "mixed material"
     ],
     "vibe": [
       "contemporary"
@@ -21235,83 +21348,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192755&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192770&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192755&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192770&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
-    "compareAtPrice": 38,
+    "popularityScore": 94,
+    "compareAtPrice": 25,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-90s-graphic-print-t-shirt-black-size-xs-82768098"
-  },
-  {
-    "id": 166656193,
-    "brand": "adidas Originals",
-    "name": "adidas Originals EQT Graphic Tee - Cloud White | Size: 2XL",
-    "description": "This adidas tee is all about the simple yet bold expression. The graphic on the chest pays tribute to the adidas Equipment line while rooting the whole thing in heritage. Made of soft cotton, it delivers the comfort you expect from your new favourite tee.Prod...",
-    "price": 34.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJN4845_01_laydown_1.jpg%3Fv%3D1791278680&feedId=114294&k=770e3a77530fd1ec88fcd1fafebf2f43cc26eb8b",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJN4845_01_laydown_1.jpg%3Fv%3D1791278680&feedId=114294&k=770e3a77530fd1ec88fcd1fafebf2f43cc26eb8b"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "white"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192758&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192758&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 95,
-    "compareAtPrice": 60,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-eqt-graphic-tee-cloud-white-size-2xl-166656193"
+    "productSlug": "adidas-originals-adidas-originals-adicolor-mock-eyelet-vest-collegiate-green-size-xs-234060859"
   },
   {
     "id": 502003617,
@@ -21358,8 +21413,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325918&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -21367,27 +21422,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 93,
     "compareAtPrice": 60,
     "brandSlug": "under-armour",
     "productSlug": "under-armour-under-armour-women-s-ua-rush-no-slip-waistband-full-length-leggings-tights-size-xs-502003617"
   },
   {
-    "id": 149878574,
+    "id": 217283240,
     "brand": "adidas Originals",
-    "name": "adidas Originals EQT Graphic T-Shirt 1 - Equipment Blue | Size: XS",
-    "description": "A direct response to '80s fashion extravagance, the original adidas Equipment line launched in the 1990 with an eye on minimalism. This adidas EQT Tee is a result of those years, carrying with it the design principle of the line. The loose fit creates an even...",
-    "price": 34.99,
+    "name": "adidas Originals Adicolor Mock Eyelet Vest - Collegiate Green | Size: S",
+    "description": "Take your casual style to a new level with this adidas vest. A modern wardrobe essential, it is an easy choice for time with friends or weekend errands thanks to the loose fit and stretchy, breathable mesh fabric. Modern colours add standout style, while cont...",
+    "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FEQT_Graphic_T-Shirt_1_Blue_JN4847_01_laydown.jpg%3Fv%3D1791278804&feedId=114294&k=7f9d4a81c05af984c19d36dee8a3078175d6289e",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FColete_Adicolor_Mock_Eyelet_Verde_JP1096_01_laydown.jpg%3Fv%3D1791279662&feedId=114294&k=bca508f2dd9fe76b06213f8dc3745bb99219584b",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FEQT_Graphic_T-Shirt_1_Blue_JN4847_01_laydown.jpg%3Fv%3D1791278804&feedId=114294&k=7f9d4a81c05af984c19d36dee8a3078175d6289e"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FColete_Adicolor_Mock_Eyelet_Verde_JP1096_01_laydown.jpg%3Fv%3D1791279662&feedId=114294&k=bca508f2dd9fe76b06213f8dc3745bb99219584b"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "tshirt",
     "subcategory": "General Clothing",
     "colors": [
-      "blue"
+      "green"
     ],
     "materials": [
       "mixed material"
@@ -21405,30 +21460,30 @@ export const verifiedProducts: Product[] = [
       "all season"
     ],
     "gender": [
-      "men"
+      "unisex"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192759&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192771&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192759&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192771&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
-    "compareAtPrice": 60,
+    "popularityScore": 92,
+    "compareAtPrice": 25,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-eqt-graphic-t-shirt-1-equipment-blue-size-xs-149878574"
+    "productSlug": "adidas-originals-adidas-originals-adicolor-mock-eyelet-vest-collegiate-green-size-s-217283240"
   },
   {
     "id": 468595474,
@@ -21475,8 +21530,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325920&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -21484,68 +21539,10 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 91,
     "compareAtPrice": 55,
     "brandSlug": "under-armour",
     "productSlug": "under-armour-under-armour-women-s-fly-fast-3-0-printed-ankle-tights-black-size-xs-468595474"
-  },
-  {
-    "id": 133248050,
-    "brand": "adidas Originals",
-    "name": "adidas Originals EQT Graphic T-Shirt 1 - Equipment Blue | Size: XL",
-    "description": "A direct response to '80s fashion extravagance, the original adidas Equipment line launched in the 1990 with an eye on minimalism. This adidas EQT Tee is a result of those years, carrying with it the design principle of the line. The loose fit creates an even...",
-    "price": 34.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FEQT_Graphic_T-Shirt_1_Blue_JN4847_01_laydown.jpg%3Fv%3D1791278804&feedId=114294&k=7f9d4a81c05af984c19d36dee8a3078175d6289e",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FEQT_Graphic_T-Shirt_1_Blue_JN4847_01_laydown.jpg%3Fv%3D1791278804&feedId=114294&k=7f9d4a81c05af984c19d36dee8a3078175d6289e"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "blue"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "men"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192760&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192760&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 91,
-    "compareAtPrice": 60,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-eqt-graphic-t-shirt-1-equipment-blue-size-xl-133248050"
   },
   {
     "id": 435040236,
@@ -21592,8 +21589,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325922&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -21607,21 +21604,21 @@ export const verifiedProducts: Product[] = [
     "productSlug": "under-armour-under-armour-women-s-fly-fast-3-0-printed-ankle-tights-leggings-black-size-s-435040236"
   },
   {
-    "id": 66137574,
+    "id": 250838478,
     "brand": "adidas Originals",
-    "name": "adidas Originals Adicolor Woven Firebird Track Top - Trace Brown | Size: XS",
-    "description": "This adidas track top ushers in a new era of casual style. A reimagined classic, it features a loose, relaxed silhouette for an easygoing vibe whether lounging or on the go. Subtle branding provides an understated nod to adidas' athletic heritage. Wear it for...",
+    "name": "adidas Originals Adicolor 2000s Woven Track Pants - Pure Sulfur / Powder Yellow | Size: 4XL",
+    "description": "Adventure calls in these adidas track pants. Straight from the archive, these Adicolor pants offer a colourful new take on brand heritage, with a loose fit and a feel that's just right for the season. Ripstop fabric is lightweight yet durable, and the mid-ris...",
     "price": 44.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FAdicolor_Woven_Firebird_Track_Top_Brown_JP1023_01_laydown.jpg%3Fv%3D1791279309&feedId=114294&k=3229bb1fc6fa0bdf85fbde397d9e9bfb13564493",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FAdicolor_2000s_Woven_Track_Tracksuit_Bottoms_Yellow_JP1133_21_model_1.jpg%3Fv%3D1791279894&feedId=114294&k=e638ea22070501127a665949d8a08a0f98855fdd",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FAdicolor_Woven_Firebird_Track_Top_Brown_JP1023_01_laydown.jpg%3Fv%3D1791279309&feedId=114294&k=3229bb1fc6fa0bdf85fbde397d9e9bfb13564493"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FAdicolor_2000s_Woven_Track_Tracksuit_Bottoms_Yellow_JP1133_21_model_1.jpg%3Fv%3D1791279894&feedId=114294&k=e638ea22070501127a665949d8a08a0f98855fdd"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
+    "category": "hoodie",
     "subcategory": "General Clothing",
     "colors": [
-      "brown"
+      "yellow"
     ],
     "materials": [
       "mixed material"
@@ -21644,15 +21641,15 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192764&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46268192773&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192764&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192773&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
@@ -21660,9 +21657,9 @@ export const verifiedProducts: Product[] = [
     "inStock": true,
     "featured": false,
     "popularityScore": 89,
-    "compareAtPrice": 70,
+    "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-adicolor-woven-firebird-track-top-trace-brown-size-xs-66137574"
+    "productSlug": "adidas-originals-adidas-originals-adicolor-2000s-woven-track-pants-pure-sulfur-powder-yellow-size-4xl-250838478"
   },
   {
     "id": 451817855,
@@ -21709,8 +21706,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325923&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -21722,354 +21719,6 @@ export const verifiedProducts: Product[] = [
     "compareAtPrice": 27,
     "brandSlug": "under-armour",
     "productSlug": "under-armour-under-armour-women-s-heatgear-mesh-shorts-black-size-s-451817855"
-  },
-  {
-    "id": 234060859,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Adicolor Mock Eyelet Vest - Collegiate Green | Size: XS",
-    "description": "Take your casual style to a new level with this adidas vest. A modern wardrobe essential, it is an easy choice for time with friends or weekend errands thanks to the loose fit and stretchy, breathable mesh fabric. Modern colours add standout style, while cont...",
-    "price": 19.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FColete_Adicolor_Mock_Eyelet_Verde_JP1096_01_laydown.jpg%3Fv%3D1791279662&feedId=114294&k=bca508f2dd9fe76b06213f8dc3745bb99219584b",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FColete_Adicolor_Mock_Eyelet_Verde_JP1096_01_laydown.jpg%3Fv%3D1791279662&feedId=114294&k=bca508f2dd9fe76b06213f8dc3745bb99219584b"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "green"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192770&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192770&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 87,
-    "compareAtPrice": 25,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-adicolor-mock-eyelet-vest-collegiate-green-size-xs-234060859"
-  },
-  {
-    "id": 367929760,
-    "brand": "Nike",
-    "name": "Nike Good Vibes Popover \"Have A Nike Day\" Hoodie - Brown | Size: M",
-    "description": "Add some feel-good vibes to your daily line-up with this pecan-brown hoody from Nike. Crafted from cotton and cut to a relaxed fit, it’s fitted with a comfy drawstring hood and a spacious pouch pocket that makes it a perfect piece for your off-duty days. It’s...",
-    "price": 39.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FNike_Good_Vibes_Popover_Have_A_Nike_Day_Hoodie_-_Brown_-_ViaductClothing_-_-_-295141.jpg%3Fv%3D1717102134&feedId=114294&k=07a608e673932cba710ff6a1abd45be27c0ff069",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FNike_Good_Vibes_Popover_Have_A_Nike_Day_Hoodie_-_Brown_-_ViaductClothing_-_-_-295141.jpg%3Fv%3D1717102134&feedId=114294&k=07a608e673932cba710ff6a1abd45be27c0ff069"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "hoodie",
-    "subcategory": "General Clothing",
-    "colors": [
-      "brown"
-    ],
-    "materials": [
-      "cotton"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325926&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325926&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 86,
-    "compareAtPrice": 75,
-    "brandSlug": "nike",
-    "productSlug": "nike-nike-good-vibes-popover-have-a-nike-day-hoodie-brown-size-m-367929760"
-  },
-  {
-    "id": 217283240,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Adicolor Mock Eyelet Vest - Collegiate Green | Size: S",
-    "description": "Take your casual style to a new level with this adidas vest. A modern wardrobe essential, it is an easy choice for time with friends or weekend errands thanks to the loose fit and stretchy, breathable mesh fabric. Modern colours add standout style, while cont...",
-    "price": 19.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FColete_Adicolor_Mock_Eyelet_Verde_JP1096_01_laydown.jpg%3Fv%3D1791279662&feedId=114294&k=bca508f2dd9fe76b06213f8dc3745bb99219584b",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FColete_Adicolor_Mock_Eyelet_Verde_JP1096_01_laydown.jpg%3Fv%3D1791279662&feedId=114294&k=bca508f2dd9fe76b06213f8dc3745bb99219584b"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "green"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192771&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192771&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 85,
-    "compareAtPrice": 25,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-adicolor-mock-eyelet-vest-collegiate-green-size-s-217283240"
-  },
-  {
-    "id": 619594045,
-    "brand": "Under Armour",
-    "name": "Under Armour Essential Fleece Heritage Cargo Pants - Black | Size: S",
-    "description": "Warm-ups aren't just about being comfy before the big game—though this fleece is easily some of the most comfortable you've ever felt—it's about being in the right headspace, getting focused, and keeping your body ready.Loose Fit. Side Pockets. Cuffed Ankles....",
-    "price": 44.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Essential_Fleece_Heritage_Cargo_Pants_-_Black_-_ViaductClothing_-_-_-299806.png%3Fv%3D1717108109&feedId=114294&k=e68c6fefb427a2a913ae8da7d05be1e28952a038",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Essential_Fleece_Heritage_Cargo_Pants_-_Black_-_ViaductClothing_-_-_-299806.png%3Fv%3D1717108109&feedId=114294&k=e68c6fefb427a2a913ae8da7d05be1e28952a038"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "black"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325929&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325929&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 84,
-    "compareAtPrice": 70,
-    "brandSlug": "under-armour",
-    "productSlug": "under-armour-under-armour-essential-fleece-heritage-cargo-pants-black-size-s-619594045"
-  },
-  {
-    "id": 250838478,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Adicolor 2000s Woven Track Pants - Pure Sulfur / Powder Yellow | Size: 4XL",
-    "description": "Adventure calls in these adidas track pants. Straight from the archive, these Adicolor pants offer a colourful new take on brand heritage, with a loose fit and a feel that's just right for the season. Ripstop fabric is lightweight yet durable, and the mid-ris...",
-    "price": 44.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FAdicolor_2000s_Woven_Track_Tracksuit_Bottoms_Yellow_JP1133_21_model_1.jpg%3Fv%3D1791279894&feedId=114294&k=e638ea22070501127a665949d8a08a0f98855fdd",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FAdicolor_2000s_Woven_Track_Tracksuit_Bottoms_Yellow_JP1133_21_model_1.jpg%3Fv%3D1791279894&feedId=114294&k=e638ea22070501127a665949d8a08a0f98855fdd"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "hoodie",
-    "subcategory": "General Clothing",
-    "colors": [
-      "yellow"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46268192773&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192773&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 83,
-    "compareAtPrice": 65,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-adicolor-2000s-woven-track-pants-pure-sulfur-powder-yellow-size-4xl-250838478"
-  },
-  {
-    "id": 417609229,
-    "brand": "Under Armour",
-    "name": "Under Armour Essential Fleece Heritage Cargo Pants - Black | Size: M",
-    "description": "Warm-ups aren't just about being comfy before the big game—though this fleece is easily some of the most comfortable you've ever felt—it's about being in the right headspace, getting focused, and keeping your body ready.Loose Fit. Side Pockets. Cuffed Ankles....",
-    "price": 44.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Essential_Fleece_Heritage_Cargo_Pants_-_Black_-_ViaductClothing_-_-_-299806.png%3Fv%3D1717108109&feedId=114294&k=e68c6fefb427a2a913ae8da7d05be1e28952a038",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Essential_Fleece_Heritage_Cargo_Pants_-_Black_-_ViaductClothing_-_-_-299806.png%3Fv%3D1717108109&feedId=114294&k=e68c6fefb427a2a913ae8da7d05be1e28952a038"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "black"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325936&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325936&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 82,
-    "compareAtPrice": 70,
-    "brandSlug": "under-armour",
-    "productSlug": "under-armour-under-armour-essential-fleece-heritage-cargo-pants-black-size-m-417609229"
   },
   {
     "id": 284393716,
@@ -22115,8 +21764,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192775&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -22124,30 +21773,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
+    "popularityScore": 87,
     "compareAtPrice": 40,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-jabbar-skyhook-tee-carbon-size-2xl-284393716"
   },
   {
-    "id": 182722563,
-    "brand": "Under Armour",
-    "name": "Under Armour Essential Fleece Heritage Cargo Pants - Black | Size: L",
-    "description": "Warm-ups aren't just about being comfy before the big game—though this fleece is easily some of the most comfortable you've ever felt—it's about being in the right headspace, getting focused, and keeping your body ready.Loose Fit. Side Pockets. Cuffed Ankles....",
-    "price": 44.99,
+    "id": 367929760,
+    "brand": "Nike",
+    "name": "Nike Good Vibes Popover \"Have A Nike Day\" Hoodie - Brown | Size: M",
+    "description": "Add some feel-good vibes to your daily line-up with this pecan-brown hoody from Nike. Crafted from cotton and cut to a relaxed fit, it’s fitted with a comfy drawstring hood and a spacious pouch pocket that makes it a perfect piece for your off-duty days. It’s...",
+    "price": 39.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Essential_Fleece_Heritage_Cargo_Pants_-_Black_-_ViaductClothing_-_-_-299806.png%3Fv%3D1717108109&feedId=114294&k=e68c6fefb427a2a913ae8da7d05be1e28952a038",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FNike_Good_Vibes_Popover_Have_A_Nike_Day_Hoodie_-_Brown_-_ViaductClothing_-_-_-295141.jpg%3Fv%3D1717102134&feedId=114294&k=07a608e673932cba710ff6a1abd45be27c0ff069",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Essential_Fleece_Heritage_Cargo_Pants_-_Black_-_ViaductClothing_-_-_-299806.png%3Fv%3D1717108109&feedId=114294&k=e68c6fefb427a2a913ae8da7d05be1e28952a038"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FNike_Good_Vibes_Popover_Have_A_Nike_Day_Hoodie_-_Brown_-_ViaductClothing_-_-_-295141.jpg%3Fv%3D1717102134&feedId=114294&k=07a608e673932cba710ff6a1abd45be27c0ff069"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
+    "category": "hoodie",
     "subcategory": "General Clothing",
     "colors": [
-      "black"
+      "brown"
     ],
     "materials": [
-      "mixed material"
+      "cotton"
     ],
     "vibe": [
       "contemporary"
@@ -22167,25 +21816,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325938&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325926&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325938&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325926&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 80,
-    "compareAtPrice": 70,
-    "brandSlug": "under-armour",
-    "productSlug": "under-armour-under-armour-essential-fleece-heritage-cargo-pants-black-size-l-182722563"
+    "popularityScore": 86,
+    "compareAtPrice": 75,
+    "brandSlug": "nike",
+    "productSlug": "nike-nike-good-vibes-popover-have-a-nike-day-hoodie-brown-size-m-367929760"
   },
   {
     "id": 99839907,
@@ -22231,8 +21880,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192778&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -22240,15 +21889,15 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 79,
+    "popularityScore": 85,
     "compareAtPrice": 25,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-superstar-roller-graphic-t-shirt-blue-size-3xl-99839907"
   },
   {
-    "id": 417756324,
+    "id": 619594045,
     "brand": "Under Armour",
-    "name": "Under Armour Essential Fleece Heritage Cargo Pants - Black | Size: XL",
+    "name": "Under Armour Essential Fleece Heritage Cargo Pants - Black | Size: S",
     "description": "Warm-ups aren't just about being comfy before the big game—though this fleece is easily some of the most comfortable you've ever felt—it's about being in the right headspace, getting focused, and keeping your body ready.Loose Fit. Side Pockets. Cuffed Ankles....",
     "price": 44.99,
     "currency": "GBP",
@@ -22283,25 +21932,83 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325940&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325929&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325940&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325929&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 78,
+    "popularityScore": 84,
     "compareAtPrice": 70,
     "brandSlug": "under-armour",
-    "productSlug": "under-armour-under-armour-essential-fleece-heritage-cargo-pants-black-size-xl-417756324"
+    "productSlug": "under-armour-under-armour-essential-fleece-heritage-cargo-pants-black-size-s-619594045"
+  },
+  {
+    "id": 417609229,
+    "brand": "Under Armour",
+    "name": "Under Armour Essential Fleece Heritage Cargo Pants - Black | Size: M",
+    "description": "Warm-ups aren't just about being comfy before the big game—though this fleece is easily some of the most comfortable you've ever felt—it's about being in the right headspace, getting focused, and keeping your body ready.Loose Fit. Side Pockets. Cuffed Ankles....",
+    "price": 44.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Essential_Fleece_Heritage_Cargo_Pants_-_Black_-_ViaductClothing_-_-_-299806.png%3Fv%3D1717108109&feedId=114294&k=e68c6fefb427a2a913ae8da7d05be1e28952a038",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Essential_Fleece_Heritage_Cargo_Pants_-_Black_-_ViaductClothing_-_-_-299806.png%3Fv%3D1717108109&feedId=114294&k=e68c6fefb427a2a913ae8da7d05be1e28952a038"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "black"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325936&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325936&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 83,
+    "compareAtPrice": 70,
+    "brandSlug": "under-armour",
+    "productSlug": "under-armour-under-armour-essential-fleece-heritage-cargo-pants-black-size-m-417609229"
   },
   {
     "id": 83062288,
@@ -22347,8 +22054,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192779&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -22356,30 +22063,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 77,
+    "popularityScore": 82,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-wabash-tee-black-size-xs-83062288"
   },
   {
-    "id": 468089181,
-    "brand": "Adidas",
-    "name": "adidas Solid Swim Shorts - Solar Gold Yellow | Size: XS",
-    "description": "Stay comfortable while snorkelling in a coral reef or walking on the beach in these adidas swim shorts. The woven material is lightweight and quick-drying as you move between the ocean and your warm towel. Mesh inner briefs provide coverage and support.Drawco...",
-    "price": 11.99,
+    "id": 182722563,
+    "brand": "Under Armour",
+    "name": "Under Armour Essential Fleece Heritage Cargo Pants - Black | Size: L",
+    "description": "Warm-ups aren't just about being comfy before the big game—though this fleece is easily some of the most comfortable you've ever felt—it's about being in the right headspace, getting focused, and keeping your body ready.Loose Fit. Side Pockets. Cuffed Ankles....",
+    "price": 44.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Solid_Swim_Shorts_-_Solar_Gold_Yellow_-_ViaductClothing_-_-_-283656.jpg%3Fv%3D1717087333&feedId=114294&k=e8f13e0d2231cc5f2e56b5241d0e69ba010949b0",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Essential_Fleece_Heritage_Cargo_Pants_-_Black_-_ViaductClothing_-_-_-299806.png%3Fv%3D1717108109&feedId=114294&k=e68c6fefb427a2a913ae8da7d05be1e28952a038",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Solid_Swim_Shorts_-_Solar_Gold_Yellow_-_ViaductClothing_-_-_-283656.jpg%3Fv%3D1717087333&feedId=114294&k=e8f13e0d2231cc5f2e56b5241d0e69ba010949b0"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Essential_Fleece_Heritage_Cargo_Pants_-_Black_-_ViaductClothing_-_-_-299806.png%3Fv%3D1717108109&feedId=114294&k=e68c6fefb427a2a913ae8da7d05be1e28952a038"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "yellow"
+      "black"
     ],
     "materials": [
-      "gold"
+      "mixed material"
     ],
     "vibe": [
       "contemporary"
@@ -22399,25 +22106,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325943&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325938&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325943&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325938&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
-    "compareAtPrice": 22,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-solid-swim-shorts-solar-gold-yellow-size-xs-468089181"
+    "popularityScore": 81,
+    "compareAtPrice": 70,
+    "brandSlug": "under-armour",
+    "productSlug": "under-armour-under-armour-essential-fleece-heritage-cargo-pants-black-size-l-182722563"
   },
   {
     "id": 320279628,
@@ -22463,8 +22170,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192780&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -22472,10 +22179,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 75,
+    "popularityScore": 80,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-wabash-tee-black-size-s-320279628"
+  },
+  {
+    "id": 417756324,
+    "brand": "Under Armour",
+    "name": "Under Armour Essential Fleece Heritage Cargo Pants - Black | Size: XL",
+    "description": "Warm-ups aren't just about being comfy before the big game—though this fleece is easily some of the most comfortable you've ever felt—it's about being in the right headspace, getting focused, and keeping your body ready.Loose Fit. Side Pockets. Cuffed Ankles....",
+    "price": 44.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Essential_Fleece_Heritage_Cargo_Pants_-_Black_-_ViaductClothing_-_-_-299806.png%3Fv%3D1717108109&feedId=114294&k=e68c6fefb427a2a913ae8da7d05be1e28952a038",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FUnder_Armour_Essential_Fleece_Heritage_Cargo_Pants_-_Black_-_ViaductClothing_-_-_-299806.png%3Fv%3D1717108109&feedId=114294&k=e68c6fefb427a2a913ae8da7d05be1e28952a038"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "trousers",
+    "subcategory": "General Clothing",
+    "colors": [
+      "black"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325940&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325940&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 79,
+    "compareAtPrice": 70,
+    "brandSlug": "under-armour",
+    "productSlug": "under-armour-under-armour-essential-fleece-heritage-cargo-pants-black-size-xl-417756324"
   },
   {
     "id": 337057247,
@@ -22521,8 +22286,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192781&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -22530,30 +22295,30 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 74,
+    "popularityScore": 78,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-wabash-tee-black-size-m-337057247"
   },
   {
-    "id": 350645848,
+    "id": 468089181,
     "brand": "Adidas",
-    "name": "adidas Solid Swim Shorts - Power Pink | Size: XS",
+    "name": "adidas Solid Swim Shorts - Solar Gold Yellow | Size: XS",
     "description": "Stay comfortable while snorkelling in a coral reef or walking on the beach in these adidas swim shorts. The woven material is lightweight and quick-drying as you move between the ocean and your warm towel. Mesh inner briefs provide coverage and support.Drawco...",
     "price": 11.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Solid_Swim_Shorts_-_Power_Pink_-_ViaductClothing_-_-_-283632.jpg%3Fv%3D1717087303&feedId=114294&k=5af9095be762d61de4fd12ce226b0845e0c88caa",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Solid_Swim_Shorts_-_Solar_Gold_Yellow_-_ViaductClothing_-_-_-283656.jpg%3Fv%3D1717087333&feedId=114294&k=e8f13e0d2231cc5f2e56b5241d0e69ba010949b0",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Solid_Swim_Shorts_-_Power_Pink_-_ViaductClothing_-_-_-283632.jpg%3Fv%3D1717087303&feedId=114294&k=5af9095be762d61de4fd12ce226b0845e0c88caa"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Solid_Swim_Shorts_-_Solar_Gold_Yellow_-_ViaductClothing_-_-_-283656.jpg%3Fv%3D1717087333&feedId=114294&k=e8f13e0d2231cc5f2e56b5241d0e69ba010949b0"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "pink"
+      "yellow"
     ],
     "materials": [
-      "mixed material"
+      "gold"
     ],
     "vibe": [
       "contemporary"
@@ -22573,25 +22338,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325944&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325943&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325944&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325943&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
+    "popularityScore": 77,
     "compareAtPrice": 22,
     "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-solid-swim-shorts-power-pink-size-xs-350645848"
+    "productSlug": "adidas-adidas-solid-swim-shorts-solar-gold-yellow-size-xs-468089181"
   },
   {
     "id": 353834866,
@@ -22637,8 +22402,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192782&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -22646,27 +22411,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 76,
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-wabash-hoodie-olive-strata-size-s-353834866"
   },
   {
-    "id": 384201086,
+    "id": 350645848,
     "brand": "Adidas",
-    "name": "adidas Summer Legend Basketball Shorts - Purple Tint | Size: XS",
-    "description": "Be ready for the basketball court all summer long. Lightweight and breathable, these adidas basketball shorts will keep you cool and dry on hot days. A loose fit and side pockets let you hit the street in hoops-inspired style.Loose fitElastic waist with drawc...",
-    "price": 14.99,
+    "name": "adidas Solid Swim Shorts - Power Pink | Size: XS",
+    "description": "Stay comfortable while snorkelling in a coral reef or walking on the beach in these adidas swim shorts. The woven material is lightweight and quick-drying as you move between the ocean and your warm towel. Mesh inner briefs provide coverage and support.Drawco...",
+    "price": 11.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Summer_Legend_Basketball_Shorts_-_Purple_Tint_-_ViaductClothing_-_-_-284816.jpg%3Fv%3D1717088804&feedId=114294&k=05bea402a76a3bbfb62ea4e7a91829f09e9119dc",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Solid_Swim_Shorts_-_Power_Pink_-_ViaductClothing_-_-_-283632.jpg%3Fv%3D1717087303&feedId=114294&k=5af9095be762d61de4fd12ce226b0845e0c88caa",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Summer_Legend_Basketball_Shorts_-_Purple_Tint_-_ViaductClothing_-_-_-284816.jpg%3Fv%3D1717088804&feedId=114294&k=05bea402a76a3bbfb62ea4e7a91829f09e9119dc"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Solid_Swim_Shorts_-_Power_Pink_-_ViaductClothing_-_-_-283632.jpg%3Fv%3D1717087303&feedId=114294&k=5af9095be762d61de4fd12ce226b0845e0c88caa"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "purple"
+      "pink"
     ],
     "materials": [
       "mixed material"
@@ -22681,7 +22446,7 @@ export const verifiedProducts: Product[] = [
       "everyday"
     ],
     "season": [
-      "summer"
+      "all season"
     ],
     "gender": [
       "unisex"
@@ -22689,25 +22454,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325946&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325944&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325946&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325944&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
-    "compareAtPrice": 30,
+    "popularityScore": 75,
+    "compareAtPrice": 22,
     "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-summer-legend-basketball-shorts-purple-tint-size-xs-384201086"
+    "productSlug": "adidas-adidas-solid-swim-shorts-power-pink-size-xs-350645848"
   },
   {
     "id": 253169152,
@@ -22753,8 +22518,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192784&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -22762,27 +22527,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 74,
     "compareAtPrice": 80,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-court-24-trainers-aurora-ink-preloved-ink-grey-five-size-9-5-253169152"
   },
   {
-    "id": 300312991,
+    "id": 384201086,
     "brand": "Adidas",
-    "name": "adidas Equipment EQT Tiro Football Jersey - White | Size: XS",
-    "description": "It's been three decades since adidas Equipment style made its indelible mark on football culture. This Tiro jersey celebrates 30 years of bold and brash with a supersized, two-tone adidas Badge of Sport on its back. Smooth fabric and moisture-absorbing AERORE...",
-    "price": 19.99,
+    "name": "adidas Summer Legend Basketball Shorts - Purple Tint | Size: XS",
+    "description": "Be ready for the basketball court all summer long. Lightweight and breathable, these adidas basketball shorts will keep you cool and dry on hot days. A loose fit and side pockets let you hit the street in hoops-inspired style.Loose fitElastic waist with drawc...",
+    "price": 14.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Equipment_EQT_Tiro_Football_Jersey_-_White_-_ViaductClothing_-_-_-223978.jpg%3Fv%3D1717024967&feedId=114294&k=c23b36cbc3271275f3865b424204ed1af70e3b8b",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Summer_Legend_Basketball_Shorts_-_Purple_Tint_-_ViaductClothing_-_-_-284816.jpg%3Fv%3D1717088804&feedId=114294&k=05bea402a76a3bbfb62ea4e7a91829f09e9119dc",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Equipment_EQT_Tiro_Football_Jersey_-_White_-_ViaductClothing_-_-_-223978.jpg%3Fv%3D1717024967&feedId=114294&k=c23b36cbc3271275f3865b424204ed1af70e3b8b"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Summer_Legend_Basketball_Shorts_-_Purple_Tint_-_ViaductClothing_-_-_-284816.jpg%3Fv%3D1717088804&feedId=114294&k=05bea402a76a3bbfb62ea4e7a91829f09e9119dc"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
+    "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "white"
+      "purple"
     ],
     "materials": [
       "mixed material"
@@ -22797,33 +22562,33 @@ export const verifiedProducts: Product[] = [
       "everyday"
     ],
     "season": [
-      "all season"
+      "summer"
     ],
     "gender": [
-      "men"
+      "unisex"
     ],
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325949&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325946&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325949&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325946&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
-    "compareAtPrice": 38,
+    "popularityScore": 73,
+    "compareAtPrice": 30,
     "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-equipment-eqt-tiro-football-jersey-white-size-xs-300312991"
+    "productSlug": "adidas-adidas-summer-legend-basketball-shorts-purple-tint-size-xs-384201086"
   },
   {
     "id": 286724390,
@@ -22870,8 +22635,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192786&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -22879,10 +22644,68 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 72,
     "compareAtPrice": 140,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-crazyquick-boost-padel-trainers-cloud-white-silver-metallic-lucid-pink-size-5-5-286724390"
+  },
+  {
+    "id": 300312991,
+    "brand": "Adidas",
+    "name": "adidas Equipment EQT Tiro Football Jersey - White | Size: XS",
+    "description": "It's been three decades since adidas Equipment style made its indelible mark on football culture. This Tiro jersey celebrates 30 years of bold and brash with a supersized, two-tone adidas Badge of Sport on its back. Smooth fabric and moisture-absorbing AERORE...",
+    "price": 19.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Equipment_EQT_Tiro_Football_Jersey_-_White_-_ViaductClothing_-_-_-223978.jpg%3Fv%3D1717024967&feedId=114294&k=c23b36cbc3271275f3865b424204ed1af70e3b8b",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Equipment_EQT_Tiro_Football_Jersey_-_White_-_ViaductClothing_-_-_-223978.jpg%3Fv%3D1717024967&feedId=114294&k=c23b36cbc3271275f3865b424204ed1af70e3b8b"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "white"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325949&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325949&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 71,
+    "compareAtPrice": 38,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-equipment-eqt-tiro-football-jersey-white-size-xs-300312991"
   },
   {
     "id": 485013895,
@@ -22928,8 +22751,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325952&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -22937,10 +22760,184 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 70,
     "compareAtPrice": 60,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-danketsu-usa-90s-jersey-white-size-m-485013895"
+  },
+  {
+    "id": 301510832,
+    "brand": "adidas Originals",
+    "name": "adidas Originals R.Y.V. Light Padded Utility Vest Gilet - Black | Size: S",
+    "description": "Workwear or fashion? Now you don't have to choose between the two. You can have both when you zip up in this adidas utility vest. Great for layering, it comes in durable ripstop fabric and lightly padded for cosy warmth. The V-neck lets you show off a little...",
+    "price": 34.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_R.Y.V._Light_Padded_Utility_Vest_Gilet_-_Black_-_ViaductClothing_-_-_-253243.jpg%3Fv%3D1741779472&feedId=114294&k=c37d96ddae0446c33051773e2956c6ef851bba8f",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_R.Y.V._Light_Padded_Utility_Vest_Gilet_-_Black_-_ViaductClothing_-_-_-253243.jpg%3Fv%3D1741779472&feedId=114294&k=c37d96ddae0446c33051773e2956c6ef851bba8f"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "jewellery",
+    "subcategory": "General Clothing",
+    "colors": [
+      "black"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325962&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325962&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 99,
+    "compareAtPrice": 75,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-r-y-v-light-padded-utility-vest-gilet-black-size-s-301510832"
+  },
+  {
+    "id": 402176546,
+    "brand": "Adidas",
+    "name": "adidas Tiro Real Madrid CNY Jersey - White | Size: S",
+    "description": "Strength, perseverance and reliability. The ox stands for qualities football players all strive to have. Welcome Chinese New Year in this adidas Real Madrid tee. The graphic on the chest shines with a metallic finish. The 3-Stripes have a mesh overlay for a f...",
+    "price": 19.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Tiro_Real_Madrid_CNY_Jersey_-_White_-_ViaductClothing_-_-_-287086.jpg%3Fv%3D1717091740&feedId=114294&k=5c407895f7c391c6d4b2eb4411743c68898e781d",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Tiro_Real_Madrid_CNY_Jersey_-_White_-_ViaductClothing_-_-_-287086.jpg%3Fv%3D1717091740&feedId=114294&k=5c407895f7c391c6d4b2eb4411743c68898e781d"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "white"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325964&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325964&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 98,
+    "compareAtPrice": 35,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-tiro-real-madrid-cny-jersey-white-size-s-402176546"
+  },
+  {
+    "id": 368621308,
+    "brand": "adidas Originals",
+    "name": "adidas Originals x Pharrell Williams Basics Crew Sweat - Grey | Size: XS",
+    "description": "Fresh off his 48th birthday, Pharrell Williams turns to basic pieces for his latest take on adidas classics. The grey adidas sweater is made of a soft cotton jersey and offers a signature minimalist look.Embroidered logo on the left sleeveRibbed cuffs and hem...",
+    "price": 24.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_x_Pharrell_Williams_Basics_Crew_Sweat_-_Grey_-_ViaductClothing_-_-_-279642.jpg%3Fv%3D1717082624&feedId=114294&k=3676d6e3f07e9aec74f4b780fd224e20922e3c8a",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_x_Pharrell_Williams_Basics_Crew_Sweat_-_Grey_-_ViaductClothing_-_-_-279642.jpg%3Fv%3D1717082624&feedId=114294&k=3676d6e3f07e9aec74f4b780fd224e20922e3c8a"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "hoodie",
+    "subcategory": "General Clothing",
+    "colors": [
+      "grey"
+    ],
+    "materials": [
+      "cotton"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325966&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325966&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 97,
+    "compareAtPrice": 85,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-x-pharrell-williams-basics-crew-sweat-grey-size-xs-368621308"
   },
   {
     "id": 190442264,
@@ -22987,8 +22984,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=47049170823&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -23002,21 +22999,79 @@ export const verifiedProducts: Product[] = [
     "productSlug": "adidas-adidas-women-s-crazyquick-boost-padel-trainers-cloud-white-silver-metallic-lucid-pink-size-6-190442264"
   },
   {
-    "id": 301510832,
+    "id": 469287022,
     "brand": "adidas Originals",
-    "name": "adidas Originals R.Y.V. Light Padded Utility Vest Gilet - Black | Size: S",
-    "description": "Workwear or fashion? Now you don't have to choose between the two. You can have both when you zip up in this adidas utility vest. Great for layering, it comes in durable ripstop fabric and lightly padded for cosy warmth. The V-neck lets you show off a little...",
-    "price": 34.99,
+    "name": "adidas Originals Script Joggers - Beige | Size: XS",
+    "description": "adidas is an expert when it comes to athleisurewear and these sweat pants draw inspiration from the ‘90s. Made from pure French Terry cotton in a loose fit, they’re coloured in oatmeal and detailed with a collegiate-like logo down the leg.100% CottonFrench Te...",
+    "price": 39.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_R.Y.V._Light_Padded_Utility_Vest_Gilet_-_Black_-_ViaductClothing_-_-_-253243.jpg%3Fv%3D1741779472&feedId=114294&k=c37d96ddae0446c33051773e2956c6ef851bba8f",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Script_Joggers_-_Beige_-_ViaductClothing_-_-_-256485.jpg%3Fv%3D1717063142&feedId=114294&k=768864f74599c54dab70f826f7d3a5a3fbc9e6e4",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_R.Y.V._Light_Padded_Utility_Vest_Gilet_-_Black_-_ViaductClothing_-_-_-253243.jpg%3Fv%3D1741779472&feedId=114294&k=c37d96ddae0446c33051773e2956c6ef851bba8f"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Script_Joggers_-_Beige_-_ViaductClothing_-_-_-256485.jpg%3Fv%3D1717063142&feedId=114294&k=768864f74599c54dab70f826f7d3a5a3fbc9e6e4"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "jewellery",
+    "category": "trousers",
     "subcategory": "General Clothing",
     "colors": [
-      "black"
+      "beige"
+    ],
+    "materials": [
+      "cotton"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "unisex"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325968&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325968&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 95,
+    "compareAtPrice": 50,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-script-joggers-beige-size-xs-469287022"
+  },
+  {
+    "id": 486064641,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Adventure Longsleeve Tee - Off White | Size: S",
+    "description": "This Adventure tee from adidas is perfect for exploring anything from the city to lounging about at home. Crafted from pure cotton, it’s cut to a relaxed fit and is printed at the chest with contrasting black branding, along with a mountain-inspired graphic a...",
+    "price": 24.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Adventure_Longsleeve_Tee_-_Off_White_-_ViaductClothing_-_-_-237838.jpg%3Fv%3D1717039987&feedId=114294&k=e39a6b9d4c41f59a3703277ec7a6a6e9cf5a2166",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Adventure_Longsleeve_Tee_-_Off_White_-_ViaductClothing_-_-_-237838.jpg%3Fv%3D1717039987&feedId=114294&k=e39a6b9d4c41f59a3703277ec7a6a6e9cf5a2166"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "tshirt",
+    "subcategory": "General Clothing",
+    "colors": [
+      "white"
     ],
     "materials": [
       "mixed material"
@@ -23039,25 +23094,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325962&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325969&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325962&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325969&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
-    "compareAtPrice": 75,
+    "popularityScore": 94,
+    "compareAtPrice": 45,
     "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-r-y-v-light-padded-utility-vest-gilet-black-size-s-301510832"
+    "productSlug": "adidas-originals-adidas-originals-adventure-longsleeve-tee-off-white-size-s-486064641"
   },
   {
     "id": 370759580,
@@ -23104,8 +23159,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192793&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -23113,27 +23168,27 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 93,
     "compareAtPrice": 120,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-terrex-agravic-3-trail-running-shoes-preloved-fig-size-4-5-370759580"
   },
   {
-    "id": 402176546,
-    "brand": "Adidas",
-    "name": "adidas Tiro Real Madrid CNY Jersey - White | Size: S",
-    "description": "Strength, perseverance and reliability. The ox stands for qualities football players all strive to have. Welcome Chinese New Year in this adidas Real Madrid tee. The graphic on the chest shines with a metallic finish. The 3-Stripes have a mesh overlay for a f...",
+    "id": 435878879,
+    "brand": "adidas Originals",
+    "name": "adidas Originals Adventure Woodwave Tee - Black | Size: S",
+    "description": "You don't have to be in the Great Outdoors to feel its spirit. You don't have to be anywhere near it, in fact. Not with this adidas Adventure t-shirt, which captures the play and energy of exploration with archive-inspired graphics. The graphic on the back pr...",
     "price": 19.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Tiro_Real_Madrid_CNY_Jersey_-_White_-_ViaductClothing_-_-_-287086.jpg%3Fv%3D1717091740&feedId=114294&k=5c407895f7c391c6d4b2eb4411743c68898e781d",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Adventure_Woodwave_Tee_-_Black_-_ViaductClothing_-_-_-238360.jpg%3Fv%3D1717040804&feedId=114294&k=5034f5092f0c3bfc6da3f5dbd54fe4cbeb08f6f9",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Tiro_Real_Madrid_CNY_Jersey_-_White_-_ViaductClothing_-_-_-287086.jpg%3Fv%3D1717091740&feedId=114294&k=5c407895f7c391c6d4b2eb4411743c68898e781d"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Adventure_Woodwave_Tee_-_Black_-_ViaductClothing_-_-_-238360.jpg%3Fv%3D1717040804&feedId=114294&k=5034f5092f0c3bfc6da3f5dbd54fe4cbeb08f6f9"
     ],
     "imageVerificationStatus": "verified-product-image",
     "category": "tshirt",
     "subcategory": "General Clothing",
     "colors": [
-      "white"
+      "black"
     ],
     "materials": [
       "mixed material"
@@ -23156,25 +23211,25 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325964&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=44251325970&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325964&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325970&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
-    "compareAtPrice": 35,
-    "brandSlug": "adidas",
-    "productSlug": "adidas-adidas-tiro-real-madrid-cny-jersey-white-size-s-402176546"
+    "popularityScore": 92,
+    "compareAtPrice": 33,
+    "brandSlug": "adidas-originals",
+    "productSlug": "adidas-originals-adidas-originals-adventure-woodwave-tee-black-size-s-435878879"
   },
   {
     "id": 353981961,
@@ -23221,8 +23276,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192794&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -23230,68 +23285,10 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 91,
     "compareAtPrice": 120,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-terrex-agravic-3-trail-running-shoes-preloved-fig-size-6-353981961"
-  },
-  {
-    "id": 368621308,
-    "brand": "adidas Originals",
-    "name": "adidas Originals x Pharrell Williams Basics Crew Sweat - Grey | Size: XS",
-    "description": "Fresh off his 48th birthday, Pharrell Williams turns to basic pieces for his latest take on adidas classics. The grey adidas sweater is made of a soft cotton jersey and offers a signature minimalist look.Embroidered logo on the left sleeveRibbed cuffs and hem...",
-    "price": 24.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_x_Pharrell_Williams_Basics_Crew_Sweat_-_Grey_-_ViaductClothing_-_-_-279642.jpg%3Fv%3D1717082624&feedId=114294&k=3676d6e3f07e9aec74f4b780fd224e20922e3c8a",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_x_Pharrell_Williams_Basics_Crew_Sweat_-_Grey_-_ViaductClothing_-_-_-279642.jpg%3Fv%3D1717082624&feedId=114294&k=3676d6e3f07e9aec74f4b780fd224e20922e3c8a"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "hoodie",
-    "subcategory": "General Clothing",
-    "colors": [
-      "grey"
-    ],
-    "materials": [
-      "cotton"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325966&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325966&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 91,
-    "compareAtPrice": 85,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-x-pharrell-williams-basics-crew-sweat-grey-size-xs-368621308"
   },
   {
     "id": 337204342,
@@ -23337,8 +23334,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192795&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -23350,64 +23347,6 @@ export const verifiedProducts: Product[] = [
     "compareAtPrice": 100,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-predator-freestyle-cny-indoor-boots-core-black-multicolor-gold-metallic-size-7-337204342"
-  },
-  {
-    "id": 469287022,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Script Joggers - Beige | Size: XS",
-    "description": "adidas is an expert when it comes to athleisurewear and these sweat pants draw inspiration from the ‘90s. Made from pure French Terry cotton in a loose fit, they’re coloured in oatmeal and detailed with a collegiate-like logo down the leg.100% CottonFrench Te...",
-    "price": 39.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Script_Joggers_-_Beige_-_ViaductClothing_-_-_-256485.jpg%3Fv%3D1717063142&feedId=114294&k=768864f74599c54dab70f826f7d3a5a3fbc9e6e4",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Script_Joggers_-_Beige_-_ViaductClothing_-_-_-256485.jpg%3Fv%3D1717063142&feedId=114294&k=768864f74599c54dab70f826f7d3a5a3fbc9e6e4"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "trousers",
-    "subcategory": "General Clothing",
-    "colors": [
-      "beige"
-    ],
-    "materials": [
-      "cotton"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325968&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325968&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 89,
-    "compareAtPrice": 50,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-script-joggers-beige-size-xs-469287022"
   },
   {
     "id": 320426723,
@@ -23453,8 +23392,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192796&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -23462,68 +23401,10 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 88,
+    "popularityScore": 89,
     "compareAtPrice": 100,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-predator-freestyle-cny-indoor-boots-core-black-multicolor-gold-metallic-size-7-5-320426723"
-  },
-  {
-    "id": 486064641,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Adventure Longsleeve Tee - Off White | Size: S",
-    "description": "This Adventure tee from adidas is perfect for exploring anything from the city to lounging about at home. Crafted from pure cotton, it’s cut to a relaxed fit and is printed at the chest with contrasting black branding, along with a mountain-inspired graphic a...",
-    "price": 24.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Adventure_Longsleeve_Tee_-_Off_White_-_ViaductClothing_-_-_-237838.jpg%3Fv%3D1717039987&feedId=114294&k=e39a6b9d4c41f59a3703277ec7a6a6e9cf5a2166",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Adventure_Longsleeve_Tee_-_Off_White_-_ViaductClothing_-_-_-237838.jpg%3Fv%3D1717039987&feedId=114294&k=e39a6b9d4c41f59a3703277ec7a6a6e9cf5a2166"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "white"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325969&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325969&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 87,
-    "compareAtPrice": 45,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-adventure-longsleeve-tee-off-white-size-s-486064641"
   },
   {
     "id": 303649104,
@@ -23570,8 +23451,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192797&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -23579,68 +23460,10 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 86,
+    "popularityScore": 88,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-superstar-messi-shoes-cream-white-semi-blue-burst-gold-metallic-size-12-5-303649104"
-  },
-  {
-    "id": 435878879,
-    "brand": "adidas Originals",
-    "name": "adidas Originals Adventure Woodwave Tee - Black | Size: S",
-    "description": "You don't have to be in the Great Outdoors to feel its spirit. You don't have to be anywhere near it, in fact. Not with this adidas Adventure t-shirt, which captures the play and energy of exploration with archive-inspired graphics. The graphic on the back pr...",
-    "price": 19.99,
-    "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Adventure_Woodwave_Tee_-_Black_-_ViaductClothing_-_-_-238360.jpg%3Fv%3D1717040804&feedId=114294&k=5034f5092f0c3bfc6da3f5dbd54fe4cbeb08f6f9",
-    "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2Fadidas_Originals_Adventure_Woodwave_Tee_-_Black_-_ViaductClothing_-_-_-238360.jpg%3Fv%3D1717040804&feedId=114294&k=5034f5092f0c3bfc6da3f5dbd54fe4cbeb08f6f9"
-    ],
-    "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
-    "subcategory": "General Clothing",
-    "colors": [
-      "black"
-    ],
-    "materials": [
-      "mixed material"
-    ],
-    "vibe": [
-      "contemporary"
-    ],
-    "style": [
-      "everyday"
-    ],
-    "occasion": [
-      "everyday"
-    ],
-    "season": [
-      "all season"
-    ],
-    "gender": [
-      "unisex"
-    ],
-    "fit": [
-      "regular"
-    ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=44251325970&a=2996775&m=125096",
-    "productUrlVerificationStatus": "verified-product-page",
-    "brandUrl": "https://www.awin1.com",
-    "catalogSource": "verified-retailer",
-    "priceStatus": "verified",
-    "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=44251325970&a=2996775&m=125096",
-    "affiliateNetwork": "awin",
-    "affiliateCommissionRate": 0.12,
-    "affiliateCommissionModel": "cps",
-    "retailer": "Viaduct Clothing",
-    "inStock": true,
-    "featured": false,
-    "popularityScore": 85,
-    "compareAtPrice": 33,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-originals-adventure-woodwave-tee-black-size-s-435878879"
   },
   {
     "id": 555313389,
@@ -23686,8 +23509,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192798&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -23695,7 +23518,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
+    "popularityScore": 87,
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-rod-laver-shoes-off-white-off-white-preloved-ruby-size-5-555313389"
@@ -23745,8 +23568,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192799&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -23754,7 +23577,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
+    "popularityScore": 86,
     "compareAtPrice": 111.8,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-originals-women-s-shadow-valley-shoes-off-white-sandy-pink-putty-mauve-size-5-5-538535770"
@@ -23803,8 +23626,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192800&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -23812,7 +23635,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 82,
+    "popularityScore": 85,
     "compareAtPrice": 160,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adistar-hrmy-shoes-flash-orange-grey-six-team-victory-red-size-4-5-232477665"
@@ -23861,8 +23684,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46248282802&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -23870,7 +23693,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
+    "popularityScore": 84,
     "compareAtPrice": 130,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-100-thieves-savage-shoes-core-black-core-black-silver-pebble-size-11-164707393"
@@ -23920,8 +23743,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192801&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -23929,7 +23752,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 80,
+    "popularityScore": 83,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-forum-2000-shoes-alumina-supplier-colour-off-white-size-4-5-215700046"
@@ -23979,8 +23802,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192802&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -23988,7 +23811,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 79,
+    "popularityScore": 82,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-forum-2000-shoes-alumina-supplier-colour-off-white-size-6-198922427"
@@ -24038,8 +23861,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192811&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24047,7 +23870,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 78,
+    "popularityScore": 81,
     "compareAtPrice": 55,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-beckenbauer-track-pants-aurora-ivy-white-size-xl-148442475"
@@ -24097,8 +23920,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192820&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24106,7 +23929,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 77,
+    "popularityScore": 80,
     "compareAtPrice": 110,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-unisex-rasant-cut-line-track-top-collegiate-red-size-m-149787411"
@@ -24155,8 +23978,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192824&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24164,7 +23987,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 79,
     "compareAtPrice": 40,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-firebird-shorts-dark-brown-size-s-216897887"
@@ -24213,8 +24036,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192825&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24222,7 +24045,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 75,
+    "popularityScore": 78,
     "compareAtPrice": 60,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-climacool-track-pants-grey-six-flash-orange-team-victory-red-size-s-200120268"
@@ -24271,8 +24094,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192827&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24280,7 +24103,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 74,
+    "popularityScore": 77,
     "compareAtPrice": 33,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-3-stripes-sprinter-shorts-collegiate-green-size-s-233675506"
@@ -24329,8 +24152,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192829&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24338,7 +24161,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
+    "popularityScore": 76,
     "compareAtPrice": 33,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-3-stripes-sprinter-shorts-collegiate-green-size-2xl-267230744"
@@ -24388,8 +24211,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192832&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24397,7 +24220,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 75,
     "compareAtPrice": 75,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-track-top-powder-yellow-size-m-299735236"
@@ -24447,8 +24270,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192833&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24456,7 +24279,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
+    "popularityScore": 74,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-motorsport-jacket-black-size-xl-316512855"
@@ -24505,8 +24328,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192836&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24514,7 +24337,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 73,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-woven-firebird-track-pants-tech-green-size-l-232624760"
@@ -24563,8 +24386,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192837&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24572,7 +24395,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
+    "popularityScore": 72,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-sunset-trefoil-tee-wonder-white-size-2xl-249402379"
@@ -24621,8 +24444,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192838&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24630,7 +24453,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 71,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-japanese-manga-graphic-t-shirt-grey-one-size-s-199069522"
@@ -24679,8 +24502,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192841&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24688,7 +24511,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 70,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-calm-coffee-bear-graphic-tee-off-white-size-s-334635410"
@@ -24738,8 +24561,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192843&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24747,7 +24570,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
+    "popularityScore": 99,
     "compareAtPrice": 28,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-women-s-3-stripes-t-shirt-preloved-purple-size-s-301080172"
@@ -24796,8 +24619,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192844&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24805,7 +24628,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
+    "popularityScore": 98,
     "compareAtPrice": 23,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-all-szn-t-shirt-yellow-size-2xl-284302553"
@@ -24854,8 +24677,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192845&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24863,7 +24686,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 97,
     "compareAtPrice": 30,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-men-s-grfx-graphic-t-shirt-white-size-2xl-267524934"
@@ -24912,8 +24735,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192846&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24921,7 +24744,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
+    "popularityScore": 96,
     "compareAtPrice": 35,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-premium-essentials-tee-shadow-olive-size-xs-250747315"
@@ -24971,8 +24794,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192848&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -24980,7 +24803,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 95,
     "compareAtPrice": 85,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-originals-women-s-arsenal-terrace-icons-track-pants-blue-size-m-485633981"
@@ -25029,8 +24852,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192850&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25038,7 +24861,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 91,
+    "popularityScore": 94,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-eqt-graphic-tee-cloud-white-size-xs-250600220"
@@ -25087,8 +24910,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192851&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25096,7 +24919,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 90,
+    "popularityScore": 93,
     "compareAtPrice": 60.2,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-essentials-woven-jacket-warm-clay-wonder-taupe-size-2xl-267377839"
@@ -25145,8 +24968,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192854&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25154,7 +24977,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 89,
+    "popularityScore": 92,
     "compareAtPrice": 65,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-wabash-track-pants-black-size-2xl-183489744"
@@ -25203,8 +25026,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46268192855&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25212,7 +25035,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 88,
+    "popularityScore": 91,
     "compareAtPrice": 90,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-forum-2000-shoes-core-black-cloud-white-cloud-white-size-6-5-200267363"
@@ -25261,8 +25084,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46432287066&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25270,7 +25093,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 87,
+    "popularityScore": 90,
     "compareAtPrice": 55,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-classics-firebird-track-pants-brown-size-xs-419888609"
@@ -25319,8 +25142,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46432287072&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25328,7 +25151,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 86,
+    "popularityScore": 89,
     "compareAtPrice": 60,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-woven-firebird-track-pants-bottoms-brown-size-xs-319075800"
@@ -25377,8 +25200,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46432287073&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25386,7 +25209,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 85,
+    "popularityScore": 88,
     "compareAtPrice": 60,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adicolor-woven-firebird-track-pants-bottoms-brown-size-s-335853419"
@@ -25435,8 +25258,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46432287078&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25444,7 +25267,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
+    "popularityScore": 87,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-beckenbauer-peru-retro-football-track-pants-bottoms-red-size-s-218410086"
@@ -25493,8 +25316,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46432287079&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25502,7 +25325,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
+    "popularityScore": 86,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-beckenbauer-peru-retro-football-track-pants-bottoms-red-size-m-235187705"
@@ -25551,8 +25374,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46432287080&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25560,7 +25383,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 82,
+    "popularityScore": 85,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-beckenbauer-peru-retro-football-track-pants-bottoms-red-size-l-115625801"
@@ -25609,8 +25432,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46432287081&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25618,7 +25441,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
+    "popularityScore": 84,
     "compareAtPrice": 85,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-beckenbauer-peru-retro-football-track-pants-bottoms-red-size-xl-98848182"
@@ -25667,8 +25490,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46583777478&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25676,7 +25499,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 80,
+    "popularityScore": 83,
     "compareAtPrice": 230,
     "brandSlug": "nike",
     "productSlug": "nike-nike-acg-cosmic-peaks-men-s-storm-fit-adv-trail-running-jacket-black-size-xs-99974181"
@@ -25725,8 +25548,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46583777479&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25734,7 +25557,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 79,
+    "popularityScore": 82,
     "compareAtPrice": 230,
     "brandSlug": "nike",
     "productSlug": "nike-nike-acg-cosmic-peaks-men-s-storm-fit-adv-trail-running-jacket-black-size-s-83196562"
@@ -25783,8 +25606,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46583777503&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25792,7 +25615,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 78,
+    "popularityScore": 81,
     "compareAtPrice": 230,
     "brandSlug": "nike",
     "productSlug": "nike-nike-acg-cosmic-peaks-men-s-storm-fit-adv-trail-running-jacket-black-size-m-405275156"
@@ -25841,8 +25664,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46583777504&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25850,7 +25673,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 77,
+    "popularityScore": 80,
     "compareAtPrice": 230,
     "brandSlug": "nike",
     "productSlug": "nike-nike-acg-cosmic-peaks-men-s-storm-fit-adv-trail-running-jacket-black-size-l-388497537"
@@ -25899,8 +25722,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46642237559&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25908,7 +25731,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 79,
     "brandSlug": "asics",
     "productSlug": "asics-asics-performance-graphic-logo-beanie-size-s-248957568"
   },
@@ -25956,8 +25779,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46642237560&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -25965,7 +25788,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 75,
+    "popularityScore": 78,
     "brandSlug": "asics",
     "productSlug": "asics-asics-performance-graphic-logo-beanie-size-m-349982480"
   },
@@ -26013,8 +25836,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46642237561&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26022,7 +25845,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 74,
+    "popularityScore": 77,
     "brandSlug": "asics",
     "productSlug": "asics-asics-logo-beanie-unisex-green-running-hat-green-size-one-size-366760099"
   },
@@ -26071,8 +25894,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46642237562&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26080,7 +25903,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
+    "popularityScore": 76,
     "brandSlug": "asics",
     "productSlug": "asics-asics-winter-beanie-unisex-thermal-running-hat-cosmo-pink-size-s-383537718"
   },
@@ -26129,8 +25952,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46642237563&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26138,7 +25961,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 75,
     "brandSlug": "asics",
     "productSlug": "asics-asics-winter-beanie-unisex-thermal-running-hat-cosmo-pink-size-m-400315337"
   },
@@ -26186,8 +26009,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901178&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26195,7 +26018,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
+    "popularityScore": 74,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-aspyre-shoes-white-size-5-780485176"
@@ -26244,8 +26067,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901179&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26253,7 +26076,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 73,
     "compareAtPrice": 100,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-powerphase-shoes-crystal-white-size-5-797262795"
@@ -26302,8 +26125,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901180&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26311,7 +26134,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
+    "popularityScore": 72,
     "compareAtPrice": 100,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-powerphase-shoes-crystal-white-size-6-32430311"
@@ -26360,8 +26183,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901181&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26369,7 +26192,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 71,
     "compareAtPrice": 100,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-powerphase-shoes-crystal-white-size-7-15652692"
@@ -26418,8 +26241,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901182&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26427,7 +26250,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 70,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-court-tourino-shoes-grey-three-night-cargo-cloud-white-size-5-65985549"
@@ -26476,8 +26299,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901183&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26485,7 +26308,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
+    "popularityScore": 99,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-court-tourino-shoes-grey-three-night-cargo-cloud-white-size-7-5-49207930"
@@ -26534,8 +26357,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901184&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26543,7 +26366,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
+    "popularityScore": 98,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-busenitz-pro-shoes-green-size-4-765319835"
@@ -26593,8 +26416,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901185&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26602,7 +26425,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 97,
     "compareAtPrice": 120,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-terrex-soulstride-flow-trail-running-shoes-yellow-size-6-5-748542216"
@@ -26652,8 +26475,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901186&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26661,7 +26484,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
+    "popularityScore": 96,
     "compareAtPrice": 55,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-duramo-sl-shoes-core-black-cloud-white-size-4-798875073"
@@ -26711,8 +26534,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901187&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26720,7 +26543,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 95,
     "compareAtPrice": 55,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-duramo-sl-shoes-core-black-cloud-white-size-4-5-782097454"
@@ -26770,8 +26593,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901188&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26779,7 +26602,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 91,
+    "popularityScore": 94,
     "compareAtPrice": 55,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-duramo-sl-shoes-core-black-cloud-white-size-5-698209359"
@@ -26829,8 +26652,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901192&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26838,7 +26661,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 90,
+    "popularityScore": 93,
     "compareAtPrice": 70,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-questar-3-running-shoes-grey-size-5-150527032"
@@ -26888,8 +26711,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901193&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26897,7 +26720,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 89,
+    "popularityScore": 92,
     "compareAtPrice": 70,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-questar-3-running-shoes-grey-size-7-5-167304651"
@@ -26947,8 +26770,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901194&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -26956,7 +26779,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 88,
+    "popularityScore": 91,
     "compareAtPrice": 100,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-terrex-eastrail-gore-tex-hiking-shoes-grey-five-preloved-fig-size-4-5-251192746"
@@ -27006,8 +26829,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901195&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27015,7 +26838,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 87,
+    "popularityScore": 90,
     "compareAtPrice": 100,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-terrex-eastrail-gore-tex-hiking-shoes-grey-five-preloved-fig-size-5-5-267970365"
@@ -27064,8 +26887,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901196&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27073,7 +26896,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 86,
+    "popularityScore": 89,
     "compareAtPrice": 70,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-crazychaos-2000-shoes-halo-blue-bright-royal-cloud-white-size-4-5-217637508"
@@ -27122,8 +26945,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901198&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27131,7 +26954,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 85,
+    "popularityScore": 88,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-vl-court-base-shoes-core-white-aurora-ink-halo-blue-size-3-5-49861318"
@@ -27180,8 +27003,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901199&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27189,7 +27012,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
+    "popularityScore": 87,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-vl-court-base-shoes-core-white-aurora-ink-halo-blue-size-5-5-66638937"
@@ -27238,8 +27061,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901205&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27247,7 +27070,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
+    "popularityScore": 86,
     "compareAtPrice": 50,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-vl-court-base-shoes-core-white-aurora-ink-halo-blue-size-6-5-488691697"
@@ -27296,8 +27119,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901208&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27305,7 +27128,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 82,
+    "popularityScore": 85,
     "compareAtPrice": 84.99,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-lightblaze-shoes-grey-two-off-white-size-4-404803602"
@@ -27354,8 +27177,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901209&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27363,7 +27186,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
+    "popularityScore": 84,
     "compareAtPrice": 84.99,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-lightblaze-shoes-grey-two-off-white-size-5-5-421581221"
@@ -27413,8 +27236,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901210&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27422,7 +27245,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 80,
+    "popularityScore": 83,
     "compareAtPrice": 94.99,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-samba-og-shoes-alumina-medium-dark-khaki-gum-size-3-5-355521491"
@@ -27472,8 +27295,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901214&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27481,7 +27304,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 79,
+    "popularityScore": 82,
     "compareAtPrice": 75,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-barreda-decode-shoes-flash-aqua-off-white-mint-ton-size-6-422631967"
@@ -27531,8 +27354,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901215&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27540,7 +27363,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 78,
+    "popularityScore": 81,
     "compareAtPrice": 75,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-barreda-decode-shoes-flash-aqua-off-white-mint-ton-size-7-405854348"
@@ -27589,8 +27412,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901219&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27598,7 +27421,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 77,
+    "popularityScore": 80,
     "compareAtPrice": 90,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-originals-top-ten-rb-shoes-core-black-cloud-white-size-6-5-472964824"
@@ -27648,8 +27471,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901221&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27657,7 +27480,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 76,
+    "popularityScore": 79,
     "compareAtPrice": 70,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-advantage-shoes-white-size-4-5-354176555"
@@ -27706,8 +27529,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901222&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27715,7 +27538,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 75,
+    "popularityScore": 78,
     "compareAtPrice": 110,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-adistar-cushion-trainers-white-size-11-5-370954174"
@@ -27765,8 +27588,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901224&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27774,7 +27597,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 74,
+    "popularityScore": 77,
     "compareAtPrice": 75,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-barreda-decode-shoes-pulse-magenta-yellow-bliss-pink-size-5-404509412"
@@ -27823,8 +27646,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901225&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27832,7 +27655,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 73,
+    "popularityScore": 76,
     "compareAtPrice": 90,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-originals-handball-spezial-shoes-white-size-7-5-421287031"
@@ -27881,8 +27704,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901226&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27890,7 +27713,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 72,
+    "popularityScore": 75,
     "compareAtPrice": 90,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-originals-handball-spezial-shoes-white-size-10-5-438064650"
@@ -27940,8 +27763,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901227&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -27949,7 +27772,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 71,
+    "popularityScore": 74,
     "compareAtPrice": 65,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-response-shoes-cloud-white-bliss-lilac-orange-tint-size-5-454842269"
@@ -27999,8 +27822,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901228&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28008,7 +27831,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 70,
+    "popularityScore": 73,
     "compareAtPrice": 80,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-grand-court-alpha-shoes-bliss-pink-semi-impact-orange-gum-size-4-203177984"
@@ -28057,8 +27880,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901230&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28066,7 +27889,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 99,
+    "popularityScore": 72,
     "compareAtPrice": 130,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-adizero-ubersonic-5-clay-tennis-shoes-orange-size-13-438211745"
@@ -28116,8 +27939,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46748901231&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28125,7 +27948,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 98,
+    "popularityScore": 71,
     "compareAtPrice": 80,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-supernova-ease-running-shoes-blue-size-7-421434126"
@@ -28175,8 +27998,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46760803836&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28184,7 +28007,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 97,
+    "popularityScore": 70,
     "compareAtPrice": 90,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-novaflight-2-indoor-shoes-blush-pink-lucid-orange-cloud-white-size-4-177828492"
@@ -28233,8 +28056,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46760803837&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28242,7 +28065,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 96,
+    "popularityScore": 99,
     "compareAtPrice": 100,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-d-o-n-issue-7-trainers-lucid-red-core-black-cloud-white-size-9-5-194606111"
@@ -28291,8 +28114,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46760803838&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28300,7 +28123,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 95,
+    "popularityScore": 98,
     "compareAtPrice": 100,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-d-o-n-issue-7-trainers-lucid-red-core-black-cloud-white-size-10-5-278494206"
@@ -28349,8 +28172,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46760803841&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28358,7 +28181,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 94,
+    "popularityScore": 97,
     "compareAtPrice": 130,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-men-s-adistar-cold-rdy-trainers-sand-strata-size-10-5-160212230"
@@ -28408,8 +28231,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46760803842&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28417,7 +28240,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 93,
+    "popularityScore": 96,
     "compareAtPrice": 139.99,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-adizero-boston-11-running-shoes-grey-six-coral-fusion-blue-dawn-size-5-143434611"
@@ -28466,8 +28289,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46760803843&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28475,7 +28298,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 92,
+    "popularityScore": 95,
     "compareAtPrice": 80,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-ny-90-trainers-cloud-white-core-black-size-5-126656992"
@@ -28525,8 +28348,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46760803844&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28534,7 +28357,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 91,
+    "popularityScore": 94,
     "compareAtPrice": 139.99,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-adizero-boston-12-running-shoes-carbon-silver-dawn-lucid-blue-size-5-244100325"
@@ -28584,8 +28407,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46760803847&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28593,7 +28416,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 90,
+    "popularityScore": 93,
     "compareAtPrice": 70,
     "brandSlug": "adidas-originals",
     "productSlug": "adidas-originals-adidas-originals-stan-smith-cs-trainers-core-white-alumina-silver-metallic-size-4-5-193767468"
@@ -28642,8 +28465,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46760803848&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28651,7 +28474,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 89,
+    "popularityScore": 92,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-run-50s-trainers-halo-blue-cloud-white-gum-size-7-16243505"
   },
@@ -28700,8 +28523,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349298&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28709,7 +28532,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 88,
+    "popularityScore": 91,
     "compareAtPrice": 90,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-supernova-stride-2-0-trainers-cloud-white-wonder-quartz-lucid-pink-size-5-436301004"
@@ -28759,8 +28582,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349299&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28768,7 +28591,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 87,
+    "popularityScore": 90,
     "compareAtPrice": 90,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-supernova-stride-2-0-trainers-cloud-white-silver-metallic-cobalt-blue-size-5-453078623"
@@ -28818,8 +28641,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349300&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28827,7 +28650,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 86,
+    "popularityScore": 89,
     "compareAtPrice": 110,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-pureboost-5-trainers-powder-coral-grey-lucid-pink-size-7-5-396416938"
@@ -28876,8 +28699,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349301&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28885,7 +28708,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 85,
+    "popularityScore": 88,
     "compareAtPrice": 100,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-originals-zponge-trainers-orbit-grey-iron-metallic-utility-yellow-size-5-5-413194557"
@@ -28934,8 +28757,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349302&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -28943,7 +28766,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 84,
+    "popularityScore": 87,
     "compareAtPrice": 70,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-dame-certified-3-basketball-shoes-core-black-lucid-red-grey-two-size-8-5-362861700"
@@ -28994,8 +28817,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349303&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -29003,7 +28826,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 83,
+    "popularityScore": 86,
     "compareAtPrice": 80,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-grand-court-alpha-00s-trainers-collegiate-green-wonder-quartz-linen-green-size-5-5-379639319"
@@ -29052,8 +28875,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349304&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -29061,7 +28884,7 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 82,
+    "popularityScore": 85,
     "compareAtPrice": 65,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-park-st-trainers-alumina-beige-off-white-size-11-329306462"
@@ -29112,8 +28935,8 @@ export const verifiedProducts: Product[] = [
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
     "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349306&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
@@ -29121,29 +28944,148 @@ export const verifiedProducts: Product[] = [
     "retailer": "Viaduct Clothing",
     "inStock": true,
     "featured": false,
-    "popularityScore": 81,
+    "popularityScore": 84,
     "compareAtPrice": 60,
     "brandSlug": "adidas",
     "productSlug": "adidas-adidas-women-s-hoops-4-0-mid-trainers-cloud-white-cloud-white-core-black-size-7-295751224"
   },
   {
-    "id": 262195986,
-    "brand": "adidas Originals",
-    "name": "adidas Women's Adimule Slides - Aurora Ink / Wonder Beige / Shadow Brown | Size: 4",
-    "description": "The Adimule slides from adidas Originals merge premium details with the comfort you crave. A real cork midsole is paired with a suede footbed and soft suede upper for a look that's right on trend. No matter where the day takes you, these mules will have you s...",
-    "price": 49.99,
+    "id": 507881171,
+    "brand": "Adidas",
+    "name": "adidas Women's Adizero Adios Og Running Shoes - Brown | Size: 6.5",
+    "description": "The adidas ADIZERO ADIOS OG SHOES are back, bringing the legendary performance of the ADIZERO collection to your everyday, laidback style. Originally crafted to break records, these shoes now blend casual comfort and iconic design. With a colour-faded two-lay...",
+    "price": 64.99,
     "currency": "GBP",
-    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJP8729_01.jpg%3Fv%3D1794481411&feedId=114294&k=3ab9fe57f008bc2431506e7b37bb0bccfac788eb",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJQ1786_01.jpg%3Fv%3D1794481423&feedId=114294&k=f5c5f793c94f0a690e0a0919d941be245e0b5f30",
     "images": [
-      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJP8729_01.jpg%3Fv%3D1794481411&feedId=114294&k=3ab9fe57f008bc2431506e7b37bb0bccfac788eb"
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJQ1786_01.jpg%3Fv%3D1794481423&feedId=114294&k=f5c5f793c94f0a690e0a0919d941be245e0b5f30"
     ],
     "imageVerificationStatus": "verified-product-image",
-    "category": "tshirt",
+    "category": "footwear",
     "subcategory": "General Clothing",
     "colors": [
-      "blue"
+      "brown"
     ],
     "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "women",
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46776349310&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349310&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 83,
+    "compareAtPrice": 108,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-women-s-adizero-adios-og-running-shoes-brown-size-6-5-507881171"
+  },
+  {
+    "id": 491103552,
+    "brand": "Adidas",
+    "name": "adidas Women's Breaknet 3.0 Trainers - White | Size: 4.5",
+    "description": "adidas Breaknet 3.0 shoes combine a classic court look with versatile everyday styling.Product colour: White. Article number: JQ4642",
+    "price": 44.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJQ4642_01.jpg%3Fv%3D1794481430&feedId=114294&k=d742aa5bc639191fd0c9ca2dcc86ffb4bcb30184",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJQ4642_01.jpg%3Fv%3D1794481430&feedId=114294&k=d742aa5bc639191fd0c9ca2dcc86ffb4bcb30184"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "footwear",
+    "subcategory": "General Clothing",
+    "colors": [
+      "white"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "women",
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46776349311&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349311&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 82,
+    "compareAtPrice": 50,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-women-s-breaknet-3-0-trainers-white-size-4-5-491103552"
+  },
+  {
+    "id": 524658790,
+    "brand": "Adidas",
+    "name": "adidas Women's Hoops 4.0 Trainers - Cloud White / Shock Pink / Lucid Pink | Size: 3.5",
+    "description": "Inspired by classic basketball models, these adidas shoes are a versatile addition to your daily rotation. The low-profile silhouette, synthetic leather upper and suede toe cap make them totally wearable. The rubber cupsole takes its design cues from classic...",
+    "price": 44.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJQ5370_01.jpg%3Fv%3D1794481444&feedId=114294&k=76f7d1cc9d1758dcee3a8a0bbb220dba90b7a972",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FJQ5370_01.jpg%3Fv%3D1794481444&feedId=114294&k=76f7d1cc9d1758dcee3a8a0bbb220dba90b7a972"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "footwear",
+    "subcategory": "General Clothing",
+    "colors": [
+      "white"
+    ],
+    "materials": [
+      "leather",
       "suede"
     ],
     "vibe": [
@@ -29165,15 +29107,73 @@ export const verifiedProducts: Product[] = [
     "fit": [
       "regular"
     ],
-    "productUrl": "https://www.awin1.com/pclick.php?p=46776349308&a=2996775&m=125096",
+    "productUrl": "https://www.awin1.com/pclick.php?p=46776349313&a=2996775&m=125096",
     "productUrlVerificationStatus": "verified-product-page",
     "brandUrl": "https://www.awin1.com",
     "catalogSource": "verified-retailer",
     "priceStatus": "verified",
     "sourceLabel": "Awin product feed",
-    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-10T18:00:22.073Z. Product URL and image are feed-supplied.",
-    "verifiedAt": "2026-12-10T18:00:22.073Z",
-    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349308&a=2996775&m=125096",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349313&a=2996775&m=125096",
+    "affiliateNetwork": "awin",
+    "affiliateCommissionRate": 0.12,
+    "affiliateCommissionModel": "cps",
+    "retailer": "Viaduct Clothing",
+    "inStock": true,
+    "featured": false,
+    "popularityScore": 81,
+    "compareAtPrice": 55,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-women-s-hoops-4-0-trainers-cloud-white-shock-pink-lucid-pink-size-3-5-524658790"
+  },
+  {
+    "id": 625324504,
+    "brand": "Adidas",
+    "name": "adidas Men's Solematch Control 2 Clay Tennis Shoes - Navy | Size: 12.5",
+    "description": "adidas SoleMatch Control 2 clay tennis shoes provide a stable, supportive platform for lateral movement on clay courts.Product colour: Navy. Article number: KI3737",
+    "price": 54.99,
+    "currency": "GBP",
+    "image": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FKI3737_01.jpg%3Fv%3D1794484884&feedId=114294&k=9a18ad52b936cda4e429c5cbdc05d950b25a20f0",
+    "images": [
+      "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0300%2F6631%2F1261%2Ffiles%2FKI3737_01.jpg%3Fv%3D1794484884&feedId=114294&k=9a18ad52b936cda4e429c5cbdc05d950b25a20f0"
+    ],
+    "imageVerificationStatus": "verified-product-image",
+    "category": "footwear",
+    "subcategory": "General Clothing",
+    "colors": [
+      "navy"
+    ],
+    "materials": [
+      "mixed material"
+    ],
+    "vibe": [
+      "contemporary"
+    ],
+    "style": [
+      "everyday"
+    ],
+    "occasion": [
+      "everyday"
+    ],
+    "season": [
+      "all season"
+    ],
+    "gender": [
+      "men"
+    ],
+    "fit": [
+      "regular"
+    ],
+    "productUrl": "https://www.awin1.com/pclick.php?p=46776349319&a=2996775&m=125096",
+    "productUrlVerificationStatus": "verified-product-page",
+    "brandUrl": "https://www.awin1.com",
+    "catalogSource": "verified-retailer",
+    "priceStatus": "verified",
+    "sourceLabel": "Awin product feed",
+    "sourceNote": "Imported from a Awin retailer product feed on 2026-12-11T19:22:33.398Z. Product URL and image are feed-supplied.",
+    "verifiedAt": "2026-12-11T19:22:33.398Z",
+    "affiliateUrl": "https://www.awin1.com/pclick.php?p=46776349319&a=2996775&m=125096",
     "affiliateNetwork": "awin",
     "affiliateCommissionRate": 0.12,
     "affiliateCommissionModel": "cps",
@@ -29181,8 +29181,8 @@ export const verifiedProducts: Product[] = [
     "inStock": true,
     "featured": false,
     "popularityScore": 80,
-    "compareAtPrice": 85,
-    "brandSlug": "adidas-originals",
-    "productSlug": "adidas-originals-adidas-women-s-adimule-slides-aurora-ink-wonder-beige-shadow-brown-size-4-262195986"
+    "compareAtPrice": 110,
+    "brandSlug": "adidas",
+    "productSlug": "adidas-adidas-men-s-solematch-control-2-clay-tennis-shoes-navy-size-12-5-625324504"
   }
 ];
